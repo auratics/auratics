@@ -26,7 +26,8 @@ by **auratics**.
 ## 1. What stays on your phone
 
 - Your answer to the daily question ("Did you keep your rule today?") and
-  any craving you beat, with the day and time.
+  any craving you beat, with the day and time; on a day you had sugar, what
+  you had, if you write it down.
 - The rule you chose (for example "no added sugar", or your own words) and
   your challenge length.
 - Your settings, such as the theme and the daily reminder.
@@ -59,8 +60,9 @@ phone you sign in on.
 
 **What we store, on Supabase in Frankfurt, Germany:** your
 answer to the daily question and any craving you beat, each with the calendar
-day, the time and when it reached our server; and the rule you chose and your
-challenge length.
+day, the time and when it reached our server; what you had on a day you had
+sugar, if you wrote it down; and the rule you chose and your challenge
+length.
 
 **What for:** only to keep a copy of your logs and to show the same streak on
 every phone you sign in on. Every account can read only its own logs.
