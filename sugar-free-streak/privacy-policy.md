@@ -5,7 +5,7 @@ title: Privacy Policy
 
 # Sugar Free Streak Privacy Policy
 
-Last updated: 27 November 2026
+Last updated: 30 November 2026
 
 This policy applies to the **Sugar Free Streak: Quit Sugar** app for Android
 and iOS, named Sugar Free on the home screen and published in the app stores
@@ -17,9 +17,8 @@ by **auratics**.
 **In short**
 - To use the app you create an account with Apple, Google or an email
   address, right after the first setup screens.
-- What you log is backed up with your account on our server in the European
-  Union, so you get it back on a new phone. You can turn backup off in
-  Settings; then new logs stay on your phone only.
+- What you log is stored with your account on our server in the European
+  Union, so you get it back on a new phone.
 - There are no ads and no analytics, and we do not sell your data.
 
 ---
@@ -30,8 +29,7 @@ by **auratics**.
   any craving you beat, with the day and time.
 - The rule you chose (for example "no added sugar", or your own words) and
   your challenge length.
-- Whether backup is on, and your settings, such as the theme and the daily
-  reminder.
+- Your settings, such as the theme and the daily reminder.
 
 Uninstalling the app deletes this from the phone.
 
@@ -54,13 +52,12 @@ the app you turn it into your account in one of these ways:
 We use these only to sign you in. We do not receive your Apple or Google
 password, contacts or anything else from those accounts.
 
-## 3. Backup of your logs
+## 3. Your logs on our server
 
-The sign-in screen tells you, before your account is created, that your
-streak and logs are stored with it. Backup is then on, and you can turn it
-off in Settings at any time.
+Your logs are stored with your account, so the same streak shows on every
+phone you sign in on.
 
-**What we store with backup on, on Supabase in Frankfurt, Germany:** your
+**What we store, on Supabase in Frankfurt, Germany:** your
 answer to the daily question and any craving you beat, each with the calendar
 day, the time and when it reached our server; and the rule you chose and your
 challenge length.
@@ -68,8 +65,7 @@ challenge length.
 **What for:** only to keep a copy of your logs and to show the same streak on
 every phone you sign in on. Every account can read only its own logs.
 
-**Turning backup off** stops new logs from being sent. Logs already backed up
-stay with your account until you delete them (section 10).
+They stay with your account until you delete it (section 10).
 
 ## 4. Friend challenges (optional, currently switched off)
 
@@ -92,9 +88,9 @@ same for every challenge you are in.
 ## 5. Your health
 
 What you eat can say something about your health, which the GDPR treats as a
-special category of data. We store your logs only because you created your
-account after being told they are kept with it, and you can stop this by
-turning backup off. We never share them with anyone else.
+special category of data. We store your logs only to provide the app you
+signed up for, based on your explicit consent, which you can withdraw by
+deleting your account. We never share them with anyone else.
 
 Sugar Free Streak is a habit tool. It gives no medical advice and is not a
 medical device. If you have diabetes, an eating disorder or another medical
@@ -111,20 +107,18 @@ You can turn it off in Settings or in your phone's settings.
 
 | Provider | Purpose | What it receives | Location |
 |---|---|---|---|
-| Supabase, Inc. | Your account; backup if you turn it on; friend challenges if you join one; checking whether a newer version of the app is needed | As described in sections 2, 3 and 4 | Germany (Frankfurt) |
+| Supabase, Inc. | Your account and your logs; friend challenges if you join one; checking whether a newer version of the app is needed | As described in sections 2, 3 and 4 | Germany (Frankfurt) |
 | Expo (650 Industries, Inc.) | Downloading app updates | Device type, app version and a random installation ID | United States |
 | Apple or Google | Installing the app, showing notifications, and Sign in with Apple or Google if you choose it | As described in section 2 and in their own policies | United States |
 
 Like any request over the internet, each of these also reaches the provider
-with your IP address. None of them receives your logs except Supabase, and
-only with backup on.
+with your IP address. None of them receives your logs except Supabase.
 
 ## 8. Legal bases (EEA and UK)
 
-- **Backup of your logs:** your explicit consent, given by creating your
-  account after the notice on the sign-in screen (GDPR Articles 6(1)(a) and
-  9(2)(a)). You can withdraw it at any time by turning backup off and deleting
-  your data.
+- **Your logs:** your explicit consent, given by creating your account
+  (GDPR Articles 6(1)(a) and 9(2)(a)). You can withdraw it at any time by
+  deleting your account.
 - **Friend challenges:** what is needed to provide the challenge you started or
   joined (Article 6(1)(b)). Your answer to the daily question is shared with
   the members only because you chose to join; leave the challenge to stop it.
