@@ -40,9 +40,9 @@ h1 em, h2 em { font-style: normal; color: var(--sky); }
 /* Masthead */
 .masthead { position: absolute; inset: 0 0 auto; z-index: 5; padding-top: 22px; }
 .masthead .wrap { display: flex; align-items: center; justify-content: space-between; }
-.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 800; font-size: 20px; letter-spacing: -0.02em; }
+.brand { min-width: 0; white-space: nowrap; display: flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 800; font-size: 20px; letter-spacing: -0.02em; }
 .brand img { width: 38px; height: 38px; border-radius: 10px; }
-.masthead nav a { text-decoration: none; font-weight: 700; font-size: 14.5px; padding: 10px 18px; border-radius: 999px; border: 1px solid var(--line); background: rgba(255, 255, 255, 0.04); }
+.masthead nav a { white-space: nowrap; text-decoration: none; font-weight: 700; font-size: 14.5px; padding: 10px 18px; border-radius: 999px; border: 1px solid var(--line); background: rgba(255, 255, 255, 0.04); }
 .masthead nav a:hover { border-color: var(--sky); }
 
 /* Hero */
@@ -208,6 +208,10 @@ footer p { margin: 0; }
 }
 @media (max-width: 560px) {
   body { font-size: 16px; }
+  .masthead .wrap { gap: 12px; }
+  .brand { font-size: 17px; gap: 10px; }
+  .brand img { width: 32px; height: 32px; }
+  .masthead nav a { padding: 8px 14px; font-size: 13.5px; }
   .lead { font-size: 17px; }
   .badges img { height: 46px; }
   .toast { top: auto; bottom: 2%; left: 0; }
