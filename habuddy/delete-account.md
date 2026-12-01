@@ -26,7 +26,8 @@ Email **support@auratics.app** from your account's email address, with the subje
 - Your account: email address, sign-in and name.
 - Your profile photo and check-in photos.
 - Your habits, check-ins and reminders.
-- Your friendships, your memberships in shared habits and your check-ins in them. A habit you own that others share is deleted for them too.
+- Your memberships in shared habits and your check-ins and photos in them.
+- A habit you own that others share is not deleted for them: it passes to the person who joined it first, without your check-ins, your photos or its cover photo.
 - Reports made by you or about you.
 
 ## What is kept
