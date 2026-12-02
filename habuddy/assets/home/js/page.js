@@ -7,10 +7,10 @@ const FACES = 'assets/home/img/faces/';
 
 // What a crew's phones light up with during a week.
 const EVENTS = [
-  ['jessi', 'Jessi checked in', '5K before coffee. Worth it.'],
+  ['noah-2', 'Noah checked in', '5K before coffee. Worth it.'],
   ['mia', 'Mia nudged you 👋', 'Move 30 minutes'],
   ['zoe', 'Zoe: Race day with 4,000 people', 'Move 30 minutes'],
-  ['noah', 'Noah commented', 'Okay, I’m going tomorrow. Promise.'],
+  ['ella', 'Ella commented', 'Okay, I’m going tomorrow. Promise.'],
   ['ava', 'Ava checked in', 'Weekend energy ☀️'],
   ['liam', 'Liam checked in', 'Leg day, no excuses'],
 ];

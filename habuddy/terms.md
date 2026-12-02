@@ -25,7 +25,7 @@ Your habits and photos stay yours. You allow us to store them and show them to t
 
 ## Premium
 
-Premium is a subscription, sold through the App Store or Google Play and billed to your store account. It renews automatically until you cancel, at least 24 hours before the current period ends, in your store account's settings. Refunds are handled by the store. If Premium ends, you keep your habits, but you cannot add more than the free limit or see weeks before the current one; your check-ins and photos are kept.
+Premium is a subscription, sold through the App Store or Google Play and billed to your store account. It renews automatically until you cancel, at least 24 hours before the current period ends, in your store account's settings. Refunds are handled by the store. A new account has every feature for its first 7 days, free and with nothing to cancel. After that week, or if Premium ends, you keep your habits, check-ins and photos, but you cannot add photos to new check-ins or go over the free limits (3 habits of your own, 10 people in a habit).
 
 ## The service
 

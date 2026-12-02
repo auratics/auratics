@@ -8,9 +8,9 @@ import * as THREE from './three.module.min.js';
 
 const BASE = 'assets/home/img/';
 const MOVES = [1, 2, 3, 4, 5, 7, 8, 9, 12, 14, 15, 16, 17, 18, 19, 20];
-const FACES = ['jessi', 'zoe', 'noah', 'ava', 'ella'];
-const SKY = 0xa8ccE6;
-const CELL = '#22364A';
+const FACES = ['noah-2', 'zoe', 'mia', 'ava', 'ella'];
+const SKY = 0xff8a5c;
+const CELL = '#2E2C33';
 
 const art = document.querySelector('.hero .art');
 const canvas = art && art.querySelector('canvas.scene');
@@ -95,13 +95,13 @@ function bellCell() {
   return canvasTexture(256, (ctx, S) => {
     ctx.setLineDash([22, 16]);
     ctx.lineWidth = 7;
-    ctx.strokeStyle = '#7FB3DA';
+    ctx.strokeStyle = '#FF6A3A';
     roundedPath(ctx, 14, 14, S - 28, S - 28, 50);
     ctx.stroke();
     ctx.setLineDash([]);
     ctx.lineWidth = 9;
     ctx.lineJoin = ctx.lineCap = 'round';
-    ctx.strokeStyle = '#A8CCE6';
+    ctx.strokeStyle = '#FF8A5C';
     ctx.beginPath();
     ctx.moveTo(S * 0.34, S * 0.62);
     ctx.lineTo(S * 0.38, S * 0.56);
@@ -129,7 +129,7 @@ function faceTexture(src) {
       ctx.drawImage(img, 14, 14, S - 28, S - 28);
       ctx.restore();
       ctx.lineWidth = 8;
-      ctx.strokeStyle = 'rgba(168,204,230,0.9)';
+      ctx.strokeStyle = 'rgba(255,138,92,0.9)';
       ctx.beginPath();
       ctx.arc(S / 2, S / 2, S / 2 - 8, 0, Math.PI * 2);
       ctx.stroke();
@@ -181,7 +181,7 @@ function start() {
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 100);
   scene.add(new THREE.AmbientLight(0xffffff, 0.7));
-  const key = new THREE.DirectionalLight(0xe6f1fa, 1.5);
+  const key = new THREE.DirectionalLight(0xfff1ea, 1.5);
   key.position.set(4, 6, 8);
   scene.add(key);
   const rim = new THREE.PointLight(SKY, 30, 20);
@@ -202,7 +202,7 @@ function start() {
   });
   bodyGeo.computeBoundingBox();
   bodyGeo.translate(0, 0, -bodyGeo.boundingBox.max.z);
-  phone.add(new THREE.Mesh(bodyGeo, new THREE.MeshStandardMaterial({ color: 0x070b10, metalness: 0.6, roughness: 0.3 })));
+  phone.add(new THREE.Mesh(bodyGeo, new THREE.MeshStandardMaterial({ color: 0x0b0a0d, metalness: 0.6, roughness: 0.3 })));
 
   const texture = new THREE.TextureLoader().load(art.dataset.screen, () => {
     art.classList.add('is-3d');

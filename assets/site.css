@@ -410,11 +410,11 @@ h1 em {
   --app-border: #26314f;
 }
 .habuddy {
-  --app-bg: linear-gradient(160deg, #2c4257, #0d1823 70%);
-  --app-text: #eef3f7;
-  --app-muted: #a3b4c3;
-  --app-accent: #a9cbe6;
-  --app-border: #2a3d50;
+  --app-bg: linear-gradient(160deg, #2e2a30, #141316 70%);
+  --app-text: #f5f2f7;
+  --app-muted: #aba6b2;
+  --app-accent: #ff8a5c;
+  --app-border: #38333b;
 }
 
 footer {

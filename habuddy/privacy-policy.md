@@ -5,79 +5,53 @@ title: Privacy Policy
 
 # Habuddy Privacy Policy
 
-Last updated: December 1, 2026
+Last updated: November 17, 2026
 
 This policy applies to the **Habuddy** app. The app is published on the App Store and Google Play under the developer name **auratics**.
 
 **Data controller:** Feyza Can, trading as auratics\
 **Contact:** support@auratics.app
 
-Habuddy is a habit tracker you can use alone or with friends. This page explains what the app collects, why, on what legal basis, who helps us run it, how long we keep it, and what you can do about it.
+Habuddy is a habit tracker you can use alone or with friends. This page explains what the app collects, why, and what you can do about it.
 
 ## What we collect
 
 - **Your account:** your email address, and your sign-in with Apple or Google if you use one. If you sign in with email, your password is stored in hashed form. Older versions of the app could also be used as a guest, with an anonymous ID and no email.
 - **Your profile:** the name you choose and your profile photo, if you add one.
-- **Your habits:** their names, notes, icons, colors, schedules and reminder times, and each day you check in.
-- **Check-in photos:** any photo you add to a check-in or as a habit's cover, its caption, and the comments and reactions people leave on it. Location and other metadata are removed on your phone before the photo is sent.
-- **Friends and shared habits:** the habits you share and who is in them, invitations, nudges, and anyone you have blocked or muted.
+- **Your habits:** their names, notes, icons, schedules and reminder times, and each day you check in.
+- **Check-in photos:** any photo you add to a check-in, its caption, and the comments and likes people leave on it. Location and other metadata are removed on your phone before the photo is sent. A photo you take with the in-app camera is also saved to your phone's own photo library; that copy stays on your phone.
+- **Friends and shared habits:** who you are friends with, the habits you share, nudges, and anyone you have blocked.
 - **Reports:** if you report a photo or a person, or someone reports yours, the report and its outcome.
-- **Photo checks:** the result of the automatic check on each photo (approved or not, and the scores the check returned). The photo itself is not kept if it is not approved.
 - **Notifications:** a token that lets us send notifications to your phone.
-- **Your device and app:** whether you use iOS or Android, the app version and build, and the region chosen in your phone's settings (for example "HU"). This is a setting, not your location; we do not look up your location from your IP address.
 - **Purchases:** whether you have Premium, and which plan. Apple or Google handle the payment; we never see your card.
-- **Usage data and error reports:** which screens you open and which features you use, and reports of errors in the app, linked to your account ID and the name you chose, to improve the app and fix problems. You can turn this off in Settings → Share usage data.
+- **Usage data:** which screens you open and which features you use, with your account ID, to improve the app. You can turn this off in Settings → Share usage data.
 
 We do not sell your data, show ads, or track you across other companies' apps.
 
-## Why we use it, and on what legal basis
-
-- **To provide Habuddy** (your account, habits, check-ins, reminders, shared habits, invitations, comments, notifications, and Premium): because it is necessary to provide the service you signed up for (GDPR Art. 6(1)(b)).
-- **To keep Habuddy safe** (checking photos automatically, handling reports and blocks, closing accounts that break our rules): our legitimate interest, and yours and other people's, in a service free of illegal and harmful content (Art. 6(1)(f)).
-- **To improve the app and fix errors** (usage data and error reports): our legitimate interest in understanding how the app is used and keeping it working (Art. 6(1)(f)). You can object at any time by turning off Settings → Share usage data.
-- **To keep records the law requires** (for example purchase records): a legal obligation (Art. 6(1)(c)).
-
 ## Who can see what
 
-Your email is never shown to other people. People in a habit you share see your name, profile photo and that habit's check-ins, photos, captions, comments and reactions. Anyone who opens an invite link you send sees your name, your profile photo and the habit's title, before they accept. Everything else is visible only to you. Your photos are private files, reachable only by the people above.
+Your email is never shown to other people. Friends see your name and profile photo, and so does anyone you send an invite to, before they accept it. People in a habit you share also see that habit's check-ins, photos, captions and comments. Everything else is visible only to you. Your photos are private files, reachable only by the people above.
 
 ## Who processes it for us
 
-These companies process data on our behalf, only to run Habuddy:
-
-- **Supabase** stores your account and data, your photos, and runs our servers.
-- **OpenAI** checks each uploaded photo for content our rules do not allow. The photo is sent to its moderation service; it is not used to identify you. Under OpenAI's API terms, data sent through its API is not used to train its models.
-- **RevenueCat** tracks the state of your subscription, with your account ID and the name you chose.
-- **Expo, Apple and Google** deliver notifications. A notification can contain a friend's name, a habit's title and, on iOS, the check-in photo it is about.
+- **Supabase** stores your account and data and runs our servers.
+- **OpenAI** checks each uploaded photo for content our rules do not allow. The photo is sent to its moderation service; it is not used to identify you.
+- **RevenueCat** tracks the state of your subscription.
+- **Expo, Apple and Google** deliver notifications.
 - **Apple and Google** handle sign-in with them, and purchases.
-- **PostHog** receives usage data and error reports, unless you turn them off. We use its EU cloud.
-- **Resend** delivers emails to us about reports and new members, which contain the name and region involved.
-
-Some of these companies are based in the United States and may process data there.
+- **PostHog** receives usage data, unless you turn it off.
 
 ## How long we keep it
 
-- **Your account, profile, habits, check-ins and photos:** until you delete them or your account.
-- **A photo, habit or comment you remove:** deleted for good at once, with its caption and comments.
-- **Leaving a shared habit:** your check-ins and photos in it are deleted.
-- **A photo that fails the automatic check:** deleted at once.
-- **Sent notifications:** deleted from our queue 30 days after they are sent.
-- **Backups:** we keep a weekly backup copy of the data for 8 weeks, on an encrypted disk, to recover from mistakes or failures. Data you delete disappears from the backups within 8 weeks.
-- **When you delete your account:** everything above is deleted at once. Records we must keep for accounting (purchases) and the results of photo checks are kept without any link to you.
+We keep your data until you delete it or your account. A photo you remove, with its caption and comments, or a habit you delete, is deleted for good, and removing yourself from a shared habit deletes your check-ins and photos in it.
 
-## Security
+## Your choices
 
-Data travels encrypted between the app and our servers. Each person's data is protected by access rules on the server, so you can reach only your own data and what has been shared with you. Photos are stored privately and shown only through short-lived links.
-
-## Your choices and your rights
-
-You can change or remove your name and photo in the app, and turn off usage data and streak alerts in Settings. You can delete your account in Settings → Delete account, which permanently removes your data; [Delete your account](delete-account) has the steps, including what to do without the app.
-
-You have the right to access your data, to correct it, to have it deleted, to restrict or object to how we use it, and to receive a copy of it in a portable format. Write to support@auratics.app from your account's email address, and we will answer within one month. If you think we handle your data unlawfully, you can also complain to a data protection authority, for example the one where you live.
+You can change or remove your name and photo in the app, and turn off usage data and streak alerts in Settings. You can delete your account in Settings → Delete account, which permanently removes your data; [Delete your account](delete-account) has the steps, including what to do without the app. You can also ask us to access, correct or delete your data by writing to the address below.
 
 ## Children
 
-Habuddy is not meant for children under 13, and we do not knowingly collect their data. If you believe a child under 13 has an account, write to us and we will delete it.
+Habuddy is not meant for children under 13, and we do not knowingly collect their data.
 
 ## Changes
 
