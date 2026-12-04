@@ -57,7 +57,8 @@ Some of these companies are based in the United States and may process data ther
 
 ## How long we keep it
 
-- **Your account, profile, habits, check-ins and photos:** until you delete them or your account.
+- **Your account, profile, habits and check-ins:** until you delete them or your account.
+- **Check-in photos:** without Premium, 30 days from the check-in, then deleted with their caption (the check-in stays); with Premium, until you delete them or your account.
 - **A photo, habit or comment you remove:** deleted for good at once, with its caption and comments.
 - **Leaving a shared habit:** your check-ins and photos in it are deleted.
 - **A photo that fails the automatic check:** deleted at once.

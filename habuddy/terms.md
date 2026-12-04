@@ -25,7 +25,7 @@ Your habits and photos stay yours. You allow us to store them and show them to t
 
 ## Premium
 
-Premium is a subscription, sold through the App Store or Google Play and billed to your store account. It renews automatically until you cancel, at least 24 hours before the current period ends, in your store account's settings. Refunds are handled by the store. A new account has every feature for its first 7 days, free and with nothing to cancel. After that week, or if Premium ends, you keep your habits, check-ins and photos, but you cannot add photos to new check-ins or go over the free limits (3 habits of your own, 10 people in a habit).
+Premium is a subscription, sold through the App Store or Google Play and billed to your store account. It renews automatically until you cancel, at least 24 hours before the current period ends, in your store account's settings. Refunds are handled by the store. Without Premium, Habuddy is free within these limits: 3 habits of your own and 10 people in a habit, and the photos on your check-ins are kept for 30 days from the check-in, then deleted (the check-ins themselves stay). Premium takes the limits off and keeps your photos. If Premium ends, you keep your habits and check-ins, but you cannot go over those limits, and photos older than 30 days are deleted.
 
 ## The service
 
