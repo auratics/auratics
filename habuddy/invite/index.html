@@ -39,16 +39,46 @@
 <body>
 <main>
   <img class="icon" src="../assets/icon-192.png?v=3" alt="Habuddy">
-  <p class="kicker">You're invited</p>
-  <h1>Habits stick better <em>together.</em></h1>
-  <p>Someone wants to do a habit with you on Habuddy. Check in with a photo, see each other's week, keep the streak alive.</p>
+  <p class="kicker" data-t="kicker">You're invited</p>
+  <h1 data-t="title">Habits stick better <em>together.</em></h1>
+  <p data-t="text">Someone wants to do a habit with you on Habuddy. Check in with a photo, see each other's week, keep the streak alive.</p>
   <div class="badges">
     <a href="https://apps.apple.com/app/id6800276408" aria-label="Download on the App Store"><img src="../assets/home/img/appstore-badge.svg" alt="Download on the App Store"></a>
     <a href="https://play.google.com/store/apps/details?id=com.auratics.habitual" aria-label="Get it on Google Play"><img src="../assets/home/img/googleplay-badge.png" alt="Get it on Google Play"></a>
   </div>
-  <p class="have" id="have" hidden>Already have Habuddy? <a id="open" href="habuddy://">Open your invite</a></p>
+  <p class="have" id="have" hidden><span data-t="have">Already have Habuddy?</span> <a id="open" href="habuddy://" data-t="open">Open your invite</a></p>
 </main>
 <script>
+  // The page speaks the browser's language when the app does; the store badges stay as they are.
+  var WORDS = {
+    tr: { doc: 'Habuddy’ye davet edildin', kicker: 'Davet edildin', title: 'Alışkanlıklar birlikte <em>daha kalıcı.</em>',
+      text: 'Biri Habuddy’de seninle bir alışkanlık yapmak istiyor. Fotoğrafla bugünü tamamla, birbirinizin haftasını görün, seriyi canlı tutun.',
+      have: 'Habuddy zaten yüklü mü?', open: 'Davetini aç' },
+    es: { doc: 'Te han invitado a Habuddy', kicker: 'Te han invitado', title: 'Los hábitos duran más <em>juntos.</em>',
+      text: 'Alguien quiere hacer un hábito contigo en Habuddy. Registren su día con una foto, vean la semana del otro y mantengan viva la racha.',
+      have: '¿Ya tienes Habuddy?', open: 'Abre tu invitación' },
+    pt: { doc: 'Um convite para o Habuddy', kicker: 'Você recebeu um convite', title: 'Hábitos duram mais <em>juntos.</em>',
+      text: 'Alguém quer fazer um hábito com você no Habuddy. Registrem o dia com uma foto, vejam a semana um do outro e mantenham a sequência viva.',
+      have: 'Já tem o Habuddy?', open: 'Abra seu convite' },
+    fr: { doc: 'Une invitation sur Habuddy', kicker: 'Une invitation pour toi', title: 'Les habitudes tiennent mieux <em>ensemble.</em>',
+      text: 'Quelqu’un veut faire une habitude avec toi sur Habuddy. Validez votre journée avec une photo, voyez la semaine de l’autre et gardez la série en vie.',
+      have: 'Tu as déjà Habuddy\u00a0?', open: 'Ouvre ton invitation' },
+    de: { doc: 'Eine Einladung zu Habuddy', kicker: 'Du bist eingeladen', title: 'Gewohnheiten halten <em>gemeinsam</em> besser.',
+      text: 'Jemand möchte auf Habuddy eine Gewohnheit mit dir machen. Checkt mit einem Foto ein, seht die Woche des anderen und haltet die Serie am Leben.',
+      have: 'Habuddy schon installiert?', open: 'Einladung öffnen' }
+  };
+  var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+  for (var i = 0; i < langs.length; i++) {
+    var l = String(langs[i]).slice(0, 2).toLowerCase();
+    if (l === 'en') break;
+    var w = WORDS[l];
+    if (!w) continue;
+    document.documentElement.lang = l;
+    document.title = w.doc;
+    document.querySelectorAll('[data-t]').forEach(function (el) { el.innerHTML = w[el.getAttribute('data-t')]; });
+    break;
+  }
+
   // Only ever a well-formed code goes anywhere: the page takes it from the address.
   var code = (new URLSearchParams(location.search).get('c') || '').toUpperCase();
   var ua = navigator.userAgent;
@@ -77,7 +107,6 @@
     // Android tries the app straight away; on iPhone that would greet everyone without it with an error.
     if (android) location.href = target;
   }
-</script>
 </script>
 </body>
 </html>
