@@ -5,7 +5,7 @@ title: Privacy Policy
 
 # Habuddy Privacy Policy
 
-Last updated: December 1, 2026
+Last updated: December 10, 2026
 
 This policy applies to the **Habuddy** app. The app is published on the App Store and Google Play under the developer name **auratics**.
 
@@ -27,14 +27,16 @@ Habuddy is a habit tracker you can use alone or with friends. This page explains
 - **Your device and app:** whether you use iOS or Android, the app version and build, and the region chosen in your phone's settings (for example "HU"). This is a setting, not your location; we do not look up your location from your IP address.
 - **Purchases:** whether you have Premium, and which plan. Apple or Google handle the payment; we never see your card.
 - **Usage data and error reports:** which screens you open and which features you use, and reports of errors in the app, linked to your account ID and the name you chose, to improve the app and fix problems. You can turn this off in Settings → Share usage data.
+- **Ad measurement:** we advertise Habuddy on Facebook and Instagram. To learn which of those ads bring people to the app, the app includes Meta's SDK, which tells Meta that the app was installed and opened, and RevenueCat tells Meta when a free trial starts or Premium is bought or renewed. These events carry your device's advertising identifier where we may use it, and RevenueCat's ID for your account, never your email, name, habits, photos or friends. On iPhone the advertising identifier is used only if you choose **Allow** when the app asks to track; if you do not, Meta receives only Apple's anonymous, aggregated counts. On Android, Google's advertising ID is used; you can reset or delete it in your phone's settings (Google → Ads).
 
-We do not sell your data, show ads, or track you across other companies' apps.
+We do not sell your data and do not show ads in the app. Apart from the ad measurement above, we do not track you across other companies' apps or websites.
 
 ## Why we use it, and on what legal basis
 
 - **To provide Habuddy** (your account, habits, check-ins, reminders, shared habits, invitations, comments, notifications, and Premium): because it is necessary to provide the service you signed up for (GDPR Art. 6(1)(b)).
 - **To keep Habuddy safe** (checking photos automatically, handling reports and blocks, closing accounts that break our rules): our legitimate interest, and yours and other people's, in a service free of illegal and harmful content (Art. 6(1)(f)).
 - **To improve the app and fix errors** (usage data and error reports): our legitimate interest in understanding how the app is used and keeping it working (Art. 6(1)(f)). You can object at any time by turning off Settings → Share usage data.
+- **To measure our ads** (ad measurement): on iPhone, your consent through Apple's tracking question (Art. 6(1)(a)), which you can withdraw at any time in Settings → Privacy & Security → Tracking; on Android, our legitimate interest in knowing which of our ads work (Art. 6(1)(f)), which you can object to by deleting your advertising ID or by writing to us.
 - **To keep records the law requires** (for example purchase records): a legal obligation (Art. 6(1)(c)).
 
 ## Who can see what
@@ -51,6 +53,7 @@ These companies process data on our behalf, only to run Habuddy:
 - **Expo, Apple and Google** deliver notifications. A notification can contain a friend's name, a habit's title and, on iOS, the check-in photo it is about.
 - **Apple and Google** handle sign-in with them, and purchases.
 - **PostHog** receives usage data and error reports, unless you turn them off. We use its EU cloud.
+- **Meta** (Meta Platforms Ireland) receives the ad measurement events above and tells us, in aggregated reports, which ads led to installs and purchases. Meta also handles this data under its own privacy policy.
 - **Resend** delivers emails to us about reports and new members, which contain the name and region involved.
 
 Some of these companies are based in the United States and may process data there.
