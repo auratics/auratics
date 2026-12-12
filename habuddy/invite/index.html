@@ -43,30 +43,49 @@
   <h1 data-t="title">Habits stick better <em>together.</em></h1>
   <p data-t="text">Someone wants to do a habit with you on Habuddy. Check in with a photo, see each other's week, keep the streak alive.</p>
   <div class="badges">
-    <a href="https://apps.apple.com/app/id6800276408" aria-label="Download on the App Store"><img src="../assets/home/img/appstore-badge.svg" alt="Download on the App Store"></a>
-    <a href="https://play.google.com/store/apps/details?id=com.auratics.habitual" aria-label="Get it on Google Play"><img src="../assets/home/img/googleplay-badge.png" alt="Get it on Google Play"></a>
+    <a href="https://apps.apple.com/app/id6800276408" aria-label="Download on the App Store" data-badge="appstore"><img src="../assets/home/img/appstore-badge.svg" alt="Download on the App Store"></a>
+    <a href="https://play.google.com/store/apps/details?id=com.auratics.habitual" aria-label="Get it on Google Play" data-badge="googleplay"><img src="../assets/home/img/googleplay-badge.png" alt="Get it on Google Play"></a>
   </div>
   <p class="have" id="have" hidden><span data-t="have">Already have Habuddy?</span> <a id="open" href="habuddy://" data-t="open">Open your invite</a></p>
 </main>
 <script>
-  // The page speaks the browser's language when the app does; the store badges stay as they are.
+  // The page speaks the browser's language when the app does, its store badges too.
   var WORDS = {
     tr: { doc: 'Habuddy’ye davet edildin', kicker: 'Davet edildin', title: 'Alışkanlıklar birlikte <em>daha kalıcı.</em>',
       text: 'Biri Habuddy’de seninle bir alışkanlık paylaşmak istiyor. İlerlemenizi fotoğraflarla gösterin, birbirinizin haftasını görün, seriyi canlı tutun.',
       have: 'Habuddy zaten yüklü mü?', open: 'Davetini aç' },
     es: { doc: 'Te han invitado a Habuddy', kicker: 'Te han invitado', title: 'Los hábitos duran más <em>juntos.</em>',
-      text: 'Alguien quiere hacer un hábito contigo en Habuddy. Registren su día con una foto, vean la semana del otro y mantengan viva la racha.',
+      text: 'Alguien quiere compartir un hábito contigo en Habuddy. Muestren su progreso con fotos, vean la semana del otro y mantengan viva la racha.',
       have: '¿Ya tienes Habuddy?', open: 'Abre tu invitación' },
     pt: { doc: 'Um convite para o Habuddy', kicker: 'Você recebeu um convite', title: 'Hábitos duram mais <em>juntos.</em>',
-      text: 'Alguém quer fazer um hábito com você no Habuddy. Registrem o dia com uma foto, vejam a semana um do outro e mantenham a sequência viva.',
+      text: 'Alguém quer compartilhar um hábito com você no Habuddy. Mostrem o progresso com fotos, vejam a semana um do outro e mantenham a sequência viva.',
       have: 'Já tem o Habuddy?', open: 'Abra seu convite' },
     fr: { doc: 'Une invitation sur Habuddy', kicker: 'Une invitation pour toi', title: 'Les habitudes tiennent mieux <em>ensemble.</em>',
-      text: 'Quelqu’un veut faire une habitude avec toi sur Habuddy. Validez votre journée avec une photo, voyez la semaine de l’autre et gardez la série en vie.',
+      text: 'Quelqu’un veut partager une habitude avec toi sur Habuddy. Montrez vos progrès en photos, voyez la semaine de l’autre et gardez la série en vie.',
       have: 'Tu as déjà Habuddy\u00a0?', open: 'Ouvre ton invitation' },
     de: { doc: 'Eine Einladung zu Habuddy', kicker: 'Du bist eingeladen', title: 'Gewohnheiten halten <em>gemeinsam</em> besser.',
-      text: 'Jemand möchte auf Habuddy eine Gewohnheit mit dir machen. Checkt mit einem Foto ein, seht die Woche des anderen und haltet die Serie am Leben.',
+      text: 'Jemand möchte auf Habuddy eine Gewohnheit mit dir teilen. Zeigt eure Fortschritte mit Fotos, seht die Woche des anderen und haltet die Serie am Leben.',
       have: 'Habuddy schon installiert?', open: 'Einladung öffnen' }
   };
+  // Apple's and Google's own badges in each language, from their badge pages.
+  var BADGES = {
+    tr: ['App Store’dan İndirin', 'Google Play’den Alın'],
+    es: ['Descárgalo en el App Store', 'Disponible en Google Play'],
+    pt: ['Baixar na App Store', 'Disponível no Google Play'],
+    fr: ['Télécharger dans l’App Store', 'Disponible sur Google Play'],
+    de: ['Laden im App Store', 'Jetzt bei Google Play']
+  };
+  function localBadges(dir, l) {
+    var b = BADGES[l];
+    if (!b) return;
+    document.querySelectorAll('[data-badge]').forEach(function (a) {
+      var apple = a.getAttribute('data-badge') === 'appstore';
+      var img = a.querySelector('img');
+      img.src = dir + (apple ? 'appstore-' + l + '.svg' : 'googleplay-' + l + '.png');
+      img.alt = b[apple ? 0 : 1];
+      a.setAttribute('aria-label', b[apple ? 0 : 1]);
+    });
+  }
   var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
   for (var i = 0; i < langs.length; i++) {
     var l = String(langs[i]).slice(0, 2).toLowerCase();
@@ -76,6 +95,7 @@
     document.documentElement.lang = l;
     document.title = w.doc;
     document.querySelectorAll('[data-t]').forEach(function (el) { el.innerHTML = w[el.getAttribute('data-t')]; });
+    localBadges('../assets/home/img/badges/', l);
     break;
   }
 
