@@ -87,6 +87,14 @@
   var APP_STORE = 'https://apps.apple.com/app/id6800276408';
   var PLAY = 'https://play.google.com/store/apps/details?id=com.auratics.habitual';
   if (/^[A-Z2-9]{8}$/.test(code)) {
+    // Kept for an hour, under a hash of this phone's address and never the
+    // address itself, so the app finds the invite after it is installed.
+    if ((ios || android) && navigator.sendBeacon) {
+      try {
+        navigator.sendBeacon('https://bmuqgohaczhbcwiohtna.supabase.co/functions/v1/invite-match',
+          JSON.stringify({ action: 'click', code: code, platform: ios ? 'ios' : 'android' }));
+      } catch (e) {}
+    }
     var scheme = 'habuddy://invite/' + code;
     // Android opens the app if it is there and Play if it is not, with no error in between.
     var target = android
