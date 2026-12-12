@@ -40,10 +40,10 @@
           <h1>Habits stick better <em>with friends.</em></h1>
           <p class="lead">Pick a habit, invite your people with one link and check in every day with a photo. Everyone sees the week fill up, and nobody wants to be the empty square.</p>
           <div class="badges">
-            <a href="https://apps.apple.com/app/id6800276408" aria-label="Download on the App Store">
+            <a href="https://apps.apple.com/app/id6800276408" aria-label="Download on the App Store" data-badge="appstore">
               <img src="assets/home/img/appstore-badge.svg" alt="Download on the App Store">
             </a>
-            <a href="https://play.google.com/store/apps/details?id=com.auratics.habitual" aria-label="Get it on Google Play">
+            <a href="https://play.google.com/store/apps/details?id=com.auratics.habitual" aria-label="Get it on Google Play" data-badge="googleplay">
               <img src="assets/home/img/googleplay-badge.png" alt="Get it on Google Play">
             </a>
           </div>
@@ -207,10 +207,10 @@
         <h2>Bring a buddy. <em>Start a habit.</em></h2>
         <p>Habuddy is free to start.</p>
         <div class="badges">
-          <a href="https://apps.apple.com/app/id6800276408" aria-label="Download on the App Store">
+          <a href="https://apps.apple.com/app/id6800276408" aria-label="Download on the App Store" data-badge="appstore">
             <img src="assets/home/img/appstore-badge.svg" alt="Download on the App Store">
           </a>
-          <a href="https://play.google.com/store/apps/details?id=com.auratics.habitual" aria-label="Get it on Google Play">
+          <a href="https://play.google.com/store/apps/details?id=com.auratics.habitual" aria-label="Get it on Google Play" data-badge="googleplay">
             <img src="assets/home/img/googleplay-badge.png" alt="Get it on Google Play">
           </a>
         </div>
@@ -230,5 +230,32 @@
     </div>
   </footer>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4456f492a72d49e4a4ff403dd1aab6a4"}'></script><!-- End Cloudflare Web Analytics -->
+<script>
+  // The store badges in the browser's language: Apple's and Google's own, from their badge pages.
+  (function () {
+    var BADGES = {
+      tr: ['App Store’dan İndirin', 'Google Play’den Alın'],
+      es: ['Descárgalo en el App Store', 'Disponible en Google Play'],
+      pt: ['Baixar na App Store', 'Disponível no Google Play'],
+      fr: ['Télécharger dans l’App Store', 'Disponible sur Google Play'],
+      de: ['Laden im App Store', 'Jetzt bei Google Play']
+    };
+    var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
+    for (var i = 0; i < langs.length; i++) {
+      var l = String(langs[i]).slice(0, 2).toLowerCase();
+      if (l === 'en') return;
+      var b = BADGES[l];
+      if (!b) continue;
+      document.querySelectorAll('[data-badge]').forEach(function (a) {
+        var apple = a.getAttribute('data-badge') === 'appstore';
+        var img = a.querySelector('img');
+        img.src = 'assets/home/img/badges/' + (apple ? 'appstore-' + l + '.svg' : 'googleplay-' + l + '.png');
+        img.alt = b[apple ? 0 : 1];
+        a.setAttribute('aria-label', b[apple ? 0 : 1]);
+      });
+      return;
+    }
+  })();
+</script>
 </body>
 </html>
