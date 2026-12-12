@@ -5,7 +5,7 @@ title: Privacy Policy
 
 # Habuddy Privacy Policy
 
-Last updated: December 10, 2026
+Last updated: December 12, 2026
 
 This policy applies to the **Habuddy** app. The app is published on the App Store and Google Play under the developer name **auratics**.
 
@@ -23,6 +23,7 @@ Habuddy is a habit tracker you can use alone or with friends. This page explains
 - **Friends and shared habits:** the habits you share and who is in them, invitations, nudges, and anyone you have blocked or muted.
 - **Reports:** if you report a photo or a person, or someone reports yours, the report and its outcome.
 - **Photo checks:** the result of the automatic check on each photo (approved or not, and the scores the check returned). The photo itself is not kept if it is not approved.
+- **Invite links opened before installing:** if an invite link opens the invite page in your phone's browser (as it does when Habuddy is not installed yet), the invite's code is kept together with a one-way hash of your IP address and whether the phone is an iPhone or Android, so the app can open that invite once you have installed it. Your IP address itself is never stored.
 - **Notifications:** a token that lets us send notifications to your phone.
 - **Your device and app:** whether you use iOS or Android, the app version and build, and the region chosen in your phone's settings (for example "HU"). This is a setting, not your location; we do not look up your location from your IP address.
 - **Purchases:** whether you have Premium, and which plan. Apple or Google handle the payment; we never see your card.
@@ -33,7 +34,7 @@ We do not sell your data and do not show ads in the app. Apart from the ad measu
 
 ## Why we use it, and on what legal basis
 
-- **To provide Habuddy** (your account, habits, check-ins, reminders, shared habits, invitations, comments, notifications, and Premium): because it is necessary to provide the service you signed up for (GDPR Art. 6(1)(b)).
+- **To provide Habuddy** (your account, habits, check-ins, reminders, shared habits, invitations (including one you opened before installing the app), comments, notifications, and Premium): because it is necessary to provide the service you signed up for (GDPR Art. 6(1)(b)).
 - **To keep Habuddy safe** (checking photos automatically, handling reports and blocks, closing accounts that break our rules): our legitimate interest, and yours and other people's, in a service free of illegal and harmful content (Art. 6(1)(f)).
 - **To improve the app and fix errors** (usage data and error reports): our legitimate interest in understanding how the app is used and keeping it working (Art. 6(1)(f)). You can object at any time by turning off Settings → Share usage data.
 - **To measure our ads** (ad measurement): on iPhone, your consent through Apple's tracking question (Art. 6(1)(a)), which you can withdraw at any time in Settings → Privacy & Security → Tracking; on Android, where no advertising identifier is used, our legitimate interest in knowing which of our ads work (Art. 6(1)(f)), which you can object to by writing to us.
@@ -65,6 +66,7 @@ Some of these companies are based in the United States and may process data ther
 - **A photo, habit or comment you remove:** deleted for good at once, with its caption and comments.
 - **Leaving a shared habit:** your check-ins and photos in it are deleted.
 - **A photo that fails the automatic check:** deleted at once.
+- **An invite link opened before installing:** deleted as soon as the app picks it up, and after one hour at most.
 - **Sent notifications:** deleted from our queue 30 days after they are sent.
 - **Backups:** we keep a weekly backup copy of the data for 8 weeks, on an encrypted disk, to recover from mistakes or failures. Data you delete disappears from the backups within 8 weeks.
 - **When you delete your account:** everything above is deleted at once. Records we must keep for accounting (purchases) and the results of photo checks are kept without any link to you.
