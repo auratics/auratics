@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="tr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Get Maaş Metre</title>
+<title>Maaş Metre'yi indir</title>
 <link rel="icon" href="../assets/img/favicon.png">
 <style>
   @font-face { font-family: "DM Sans"; src: url(../assets/fonts/DMSans-Medium.ttf) format("truetype"); font-weight: 500; font-display: swap; }
@@ -34,11 +34,11 @@
   <img class="icon" src="../assets/img/icon-192.png" alt="Maaş Metre">
   <h1>Maaş Metre</h1>
   <p class="tag">Maaşın gerçekte <em>ne kadar?</em></p>
-  <p class="status"><span class="spin" aria-hidden="true"></span><span id="status">Taking you to the store…</span></p>
-  <a class="btn" id="go" href="../">Open the store</a>
+  <p class="status"><span class="spin" aria-hidden="true"></span><span id="status">Mağazaya yönlendiriliyorsun…</span></p>
+  <a class="btn" id="go" href="../">Mağazayı aç</a>
 </main>
 <script>
-  // One short link for a profile (auratics.app/maas-metre/get): the store this
+  // One short link for a profile (auratics.app/maas-metre/indir, also /get): the store this
   // phone uses, tagged with where the tap came from, so App Store Connect
   // (Campaigns) and Google Play count each source apart. ?from= names the
   // source (social when none), ?to=ios|android picks the store outright.
@@ -53,13 +53,16 @@
     var appStore = 'https://apps.apple.com/app/apple-store/id6805462052?pt=129285950&ct=' + encodeURIComponent(from) + '&mt=8';
     var play = 'https://play.google.com/store/apps/details?id=com.auratics.maasmetre&referrer=' +
       encodeURIComponent('utm_source=' + from + '&utm_medium=social&utm_campaign=profile');
-    var store = ios ? 'the App Store' : android ? 'Google Play' : null;
+    // Turkish suffixes differ per store: App Store'a / Google Play'e, App Store'u / Google Play'i.
+    var store = ios ? 'App Store' : android ? 'Google Play' : null;
+    var to_ = ios ? "App Store'a" : "Google Play'e";
+    var open_ = ios ? "App Store'u aç" : "Google Play'i aç";
     var target = ios ? appStore : android ? play : '../';
     if (store) {
-      document.getElementById('status').textContent = 'Taking you to ' + store + '…';
+      document.getElementById('status').textContent = to_ + ' yönlendiriliyorsun…';
       var go = document.getElementById('go');
       go.href = target;
-      go.textContent = 'Open ' + store;
+      go.textContent = open_;
       // Only if the store hasn't taken over by now.
       setTimeout(function () { go.classList.add('show'); }, 2500);
     }
