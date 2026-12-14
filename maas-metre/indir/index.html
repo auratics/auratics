@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Maaş Metre'yi indir</title>
+<link rel="icon" href="../assets/img/favicon.png">
+<style>
+  @font-face { font-family: "DM Sans"; src: url(../assets/fonts/DMSans-Medium.ttf) format("truetype"); font-weight: 500; font-display: swap; }
+  @font-face { font-family: "DM Sans"; src: url(../assets/fonts/DMSans-Bold.ttf) format("truetype"); font-weight: 700; font-display: swap; }
+  @font-face { font-family: "Headline"; src: url(../assets/fonts/BricolageGrotesque-CondensedExtraBold.ttf) format("truetype"); font-weight: 800; font-display: swap; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; min-height: 100dvh; display: flex; align-items: center; justify-content: center;
+    font-weight: 500; font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; color: #B9A88F;
+    background: radial-gradient(700px 500px at 80% 0%, rgba(233,182,76,.14), transparent 70%), radial-gradient(600px 500px at 0% 100%, rgba(238,132,99,.08), transparent 70%), #15110D; }
+  main { text-align: center; padding: 32px 24px; max-width: 420px; }
+  .icon { width: 96px; height: 96px; border-radius: 23px; margin: 0 auto 24px; display: block; box-shadow: 0 20px 50px rgba(0,0,0,.5); animation: pop .5s cubic-bezier(.2,1.4,.4,1) both; }
+  h1 { margin: 0 0 8px; font-family: "Headline", sans-serif; font-size: 38px; line-height: 1.1; letter-spacing: 0.01em; font-weight: 800; color: #F5EAD8; text-transform: uppercase; }
+  .tag { margin: 0 0 36px; font-size: 16.5px; line-height: 1.5; }
+  .tag em { font-style: normal; color: #E9B64C; }
+  .status { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 32px; font-size: 15px; color: #F5EAD8; }
+  .spin { width: 18px; height: 18px; border-radius: 50%; border: 2.5px solid rgba(233,182,76,.25); border-top-color: #E9B64C; animation: spin .8s linear infinite; }
+  .btn { display: inline-block; padding: 14px 26px; border-radius: 999px; background: #E9B64C; color: #15110D; font-weight: 700; font-size: 16px; text-decoration: none;
+    box-shadow: 0 10px 30px rgba(233,182,76,.25); opacity: 0; transform: translateY(6px); transition: opacity .3s, transform .3s; pointer-events: none; }
+  .btn.show { opacity: 1; transform: none; pointer-events: auto; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes pop { from { transform: scale(.7); opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .icon, .spin { animation: none; } }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="../assets/img/icon-192.png" alt="Maaş Metre">
+  <h1>Maaş Metre</h1>
+  <p class="tag">Maaşın gerçekte <em>ne kadar?</em></p>
+  <p class="status"><span class="spin" aria-hidden="true"></span><span id="status">Mağazaya yönlendiriliyorsun…</span></p>
+  <a class="btn" id="go" href="../">Mağazayı aç</a>
+</main>
+<script>
+  // One short link for a profile (auratics.app/maas-metre/indir, also /get): the store this
+  // phone uses, tagged with where the tap came from, so App Store Connect
+  // (Campaigns) and Google Play count each source apart. ?from= names the
+  // source (social when none), ?to=ios|android picks the store outright.
+  (function () {
+    var q = new URLSearchParams(location.search);
+    var from = (q.get('from') || 'social').toLowerCase();
+    if (!/^[a-z0-9_-]{1,30}$/.test(from)) from = 'social';
+    var to = q.get('to');
+    var ua = navigator.userAgent;
+    var ios = to === 'ios' || (to !== 'android' && (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)));
+    var android = !ios && (to === 'android' || /Android/i.test(ua));
+    var appStore = 'https://apps.apple.com/app/apple-store/id6805462052?pt=129285950&ct=' + encodeURIComponent(from) + '&mt=8';
+    var play = 'https://play.google.com/store/apps/details?id=com.auratics.maasmetre&referrer=' +
+      encodeURIComponent('utm_source=' + from + '&utm_medium=social&utm_campaign=profile');
+    // Turkish suffixes differ per store: App Store'a / Google Play'e, App Store'u / Google Play'i.
+    var store = ios ? 'App Store' : android ? 'Google Play' : null;
+    var to_ = ios ? "App Store'a" : "Google Play'e";
+    var open_ = ios ? "App Store'u aç" : "Google Play'i aç";
+    var target = ios ? appStore : android ? play : '../';
+    if (store) {
+      document.getElementById('status').textContent = to_ + ' yönlendiriliyorsun…';
+      var go = document.getElementById('go');
+      go.href = target;
+      go.textContent = open_;
+      // Only if the store hasn't taken over by now.
+      setTimeout(function () { go.classList.add('show'); }, 2500);
+    }
+    location.replace(target);
+  })();
+</script>
+</body>
+</html>
