@@ -20,8 +20,9 @@
   .tag em { font-style: normal; color: #FF8A5C; }
   .status { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 32px; font-size: 15px; color: #F5F2F7; }
   .spin { width: 18px; height: 18px; border-radius: 50%; border: 2.5px solid rgba(255,138,92,.25); border-top-color: #FF8A5C; animation: spin .8s linear infinite; }
-  .badges { display: flex; gap: 12px; justify-content: center; align-items: center; flex-wrap: wrap; }
-  .badges img { height: 44px; width: auto; display: block; }
+  .btn { display: inline-block; padding: 14px 26px; border-radius: 999px; background: #FF6A3A; color: #fff; font-weight: 800; font-size: 16px; text-decoration: none;
+    box-shadow: 0 10px 30px rgba(255,106,58,.3); opacity: 0; transform: translateY(6px); transition: opacity .3s, transform .3s; pointer-events: none; }
+  .btn.show { opacity: 1; transform: none; pointer-events: auto; }
   @keyframes spin { to { transform: rotate(360deg); } }
   @keyframes pop { from { transform: scale(.7); opacity: 0; } }
   @media (prefers-reduced-motion: reduce) { .icon, .spin { animation: none; } }
@@ -32,11 +33,8 @@
   <img class="icon" src="../assets/icon-192.png?v=3" alt="Habuddy">
   <h1>Habuddy</h1>
   <p class="tag">Habits stick better with <em>friends</em>.</p>
-  <p class="status"><span class="spin" aria-hidden="true"></span><span id="status">Opening the store…</span></p>
-  <div class="badges">
-    <a id="ios" href="https://apps.apple.com/app/id6800276408"><img src="../assets/home/img/appstore-badge.svg" alt="Download on the App Store"></a>
-    <a id="android" href="https://play.google.com/store/apps/details?id=com.auratics.habitual"><img src="../assets/home/img/googleplay-badge.png" alt="Get it on Google Play"></a>
-  </div>
+  <p class="status"><span class="spin" aria-hidden="true"></span><span id="status">Taking you to the store…</span></p>
+  <a class="btn" id="go" href="../">Open the store</a>
 </main>
 <script>
   // One short link for a profile (auratics.app/habuddy/get): the store this
@@ -54,10 +52,17 @@
     var appStore = 'https://apps.apple.com/app/apple-store/id6800276408?pt=129285950&ct=' + encodeURIComponent(from) + '&mt=8';
     var play = 'https://play.google.com/store/apps/details?id=com.auratics.habitual&referrer=' +
       encodeURIComponent('utm_source=' + from + '&utm_medium=social&utm_campaign=profile');
-    document.getElementById('ios').href = appStore;
-    document.getElementById('android').href = play;
-    document.getElementById('status').textContent = ios ? 'Opening the App Store…' : android ? 'Opening Google Play…' : 'Opening Habuddy…';
-    location.replace(ios ? appStore : android ? play : '../');
+    var store = ios ? 'the App Store' : android ? 'Google Play' : null;
+    var target = ios ? appStore : android ? play : '../';
+    if (store) {
+      document.getElementById('status').textContent = 'Taking you to ' + store + '…';
+      var go = document.getElementById('go');
+      go.href = target;
+      go.textContent = 'Open ' + store;
+      // Only if the store hasn't taken over by now.
+      setTimeout(function () { go.classList.add('show'); }, 2500);
+    }
+    location.replace(target);
   })();
 </script>
 </body>
