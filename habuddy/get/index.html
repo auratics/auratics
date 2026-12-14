@@ -22,11 +22,11 @@
   // One short link for a profile (auratics.app/habuddy/get): the store this
   // phone uses, tagged with where the tap came from, so App Store Connect
   // (Campaigns) and Google Play count each source apart. ?from= names the
-  // source (instagram when none), ?to=ios|android picks the store outright.
+  // source (social when none), ?to=ios|android picks the store outright.
   (function () {
     var q = new URLSearchParams(location.search);
-    var from = (q.get('from') || 'instagram').toLowerCase();
-    if (!/^[a-z0-9_-]{1,30}$/.test(from)) from = 'instagram';
+    var from = (q.get('from') || 'social').toLowerCase();
+    if (!/^[a-z0-9_-]{1,30}$/.test(from)) from = 'social';
     var to = q.get('to');
     var ua = navigator.userAgent;
     var ios = to === 'ios' || (to !== 'android' && (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)));
