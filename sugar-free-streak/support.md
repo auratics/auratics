@@ -21,15 +21,27 @@ It is the number of days since you last logged sugar. A day with sugar starts
 it again from 0; your best streak stays.
 
 **I tapped "I had sugar" by mistake.**
-Tap **Undo** in the message that appears right after.
+Tap **Change** on the Today screen, or tap the day in the calendar.
 
 **Does beating a craving change my streak?**
 No. It is counted on its own, so you can see how many you got through.
 
 **Will my streak move to a new phone?**
-Yes, if **Back up my logs** is on and you have added an email. Sign in with the
-same email on the new phone. Without backup, your logs are only on the phone
-you use now, and uninstalling the app deletes them.
+Yes. Your logs are kept with your account, so sign in the same way on the new
+phone.
+
+**What is free, and what is Premium?**
+Check-ins, your streak, the calendar, stats, the craving timer and the first
+week of the body timeline are free. Premium, from version 2.1.0, opens the full
+100-day timeline.
+
+**How do I cancel Premium?**
+On iPhone: Settings → your name → Subscriptions. On Android: Google Play → your
+picture → Payments & subscriptions. You keep Premium until the period ends.
+
+**I paid but do not see Premium.**
+Sign in with the account you bought it on, open Settings → Premium and tap
+**Restore purchase**. If that does not help, write to us.
 
 **Does the app work offline?**
 Yes. What you log is saved on the phone and sent when you are back online.
