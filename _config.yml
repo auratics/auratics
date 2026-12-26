@@ -17,10 +17,16 @@ defaults:
   - scope: { path: "sablegelato" }
     values: { sitemap: false }
   # Habuddy is out (2026-11-18): its pages are listed, but not the invite
-  # links or the deletion form.
+  # links, the store redirects or the deletion form.
   - scope: { path: "habuddy/invite" }
     values: { sitemap: false }
   - scope: { path: "habuddy/delete-account.md" }
+    values: { sitemap: false }
+  - scope: { path: "habuddy/get" }
+    values: { sitemap: false }
+  - scope: { path: "habuddy/ios" }
+    values: { sitemap: false }
+  - scope: { path: "habuddy/android" }
     values: { sitemap: false }
   # Sugar Free Streak is out: its pages are listed, but not the store redirects
   # or the deletion form.
