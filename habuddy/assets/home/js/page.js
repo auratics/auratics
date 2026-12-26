@@ -3,10 +3,13 @@
 // every part of the page is already there.
 
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const FACES = 'assets/home/img/faces/';
+const FACES = new URL('../img/faces/', import.meta.url).href;
+// The pages in other languages bring their own words.
+const own = document.getElementById('words');
+const WORDS = own ? JSON.parse(own.textContent) : null;
 
 // What a crew's phones light up with during a week.
-const EVENTS = [
+const EVENTS = WORDS?.events ?? [
   ['noah-2', 'Noah checked in', '5K before coffee. Worth it.'],
   ['mia', 'Mia nudged you 👋', 'Move 30 minutes'],
   ['zoe', 'Zoe: Race day with 4,000 people', 'Move 30 minutes'],
@@ -43,28 +46,29 @@ if (demo) {
   const bell = demo.querySelector('[data-nudge]');
   let checked = false;
   let nudged = false;
+  const line = WORDS ?? {
+    both: 'You’re in, and Liam got his nudge. Now it’s on him.',
+    you: 'You’re in. Liam is the only one left.',
+    liam: 'Liam got “Mia nudged you 👋”. Your square is still empty.',
+    status: 'Two of you are still out.',
+    checked: 'Checked in today',
+    nudged: 'Liam nudged',
+  };
   const say = () => {
-    status.textContent =
-      checked && nudged
-        ? 'You’re in, and Liam got his nudge. Now it’s on him.'
-        : checked
-          ? 'You’re in. Liam is the only one left.'
-          : nudged
-            ? 'Liam got “Mia nudged you 👋”. Your square is still empty.'
-            : 'Two of you are still out.';
+    status.textContent = checked && nudged ? line.both : checked ? line.you : nudged ? line.liam : line.status;
   };
   slot.addEventListener('click', () => {
     if (checked) return;
     checked = true;
     slot.classList.add('done');
-    slot.setAttribute('aria-label', 'Checked in today');
+    slot.setAttribute('aria-label', line.checked);
     say();
   });
   bell.addEventListener('click', () => {
     if (nudged) return;
     nudged = true;
     bell.classList.add('sent');
-    bell.setAttribute('aria-label', 'Liam nudged');
+    bell.setAttribute('aria-label', line.nudged);
     say();
   });
 }

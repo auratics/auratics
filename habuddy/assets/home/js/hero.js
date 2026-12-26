@@ -6,7 +6,7 @@
 
 import * as THREE from './three.module.min.js';
 
-const BASE = 'assets/home/img/';
+const BASE = new URL('../img/', import.meta.url).href;
 const MOVES = [1, 2, 3, 4, 5, 7, 8, 9, 12, 14, 15, 16, 17, 18, 19, 20];
 const FACES = ['noah-2', 'zoe', 'mia', 'ava', 'ella'];
 const SKY = 0xff8a5c;

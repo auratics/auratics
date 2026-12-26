@@ -15,11 +15,18 @@
   <meta property="og:url" content="https://auratics.app/habuddy/">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="assets/home/fonts/PlusJakartaSans_800ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="assets/home/home.css?v=3">
+  <link rel="stylesheet" href="assets/home/home.css?v=4">
   <script>document.documentElement.classList.add("js")</script>
-  <script type="module" src="assets/home/js/hero.js?v=4"></script>
-  <script type="module" src="assets/home/js/page.js?v=4"></script>
+  <script type="module" src="assets/home/js/hero.js?v=5"></script>
+  <script type="module" src="assets/home/js/page.js?v=5"></script>
   <link rel="canonical" href="https://auratics.app/habuddy/">
+  <link rel="alternate" hreflang="en" href="https://auratics.app/habuddy/">
+  <link rel="alternate" hreflang="tr" href="https://auratics.app/habuddy/tr/">
+  <link rel="alternate" hreflang="es" href="https://auratics.app/habuddy/es/">
+  <link rel="alternate" hreflang="pt" href="https://auratics.app/habuddy/pt/">
+  <link rel="alternate" hreflang="de" href="https://auratics.app/habuddy/de/">
+  <link rel="alternate" hreflang="fr" href="https://auratics.app/habuddy/fr/">
+  <link rel="alternate" hreflang="x-default" href="https://auratics.app/habuddy/">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "@id": "https://auratics.app/habuddy/#app", "name": "Habuddy", "alternateName": "Habuddy: Habits with Friends", "url": "https://auratics.app/habuddy/", "description": "A habit tracker you do with friends: photo check-ins, a shared weekly grid, nudges, streaks and a scoreboard.", "applicationCategory": "HealthApplication", "operatingSystem": "iOS, Android", "image": "https://auratics.app/habuddy/assets/icon-192.png", "installUrl": ["https://apps.apple.com/app/id6800276408", "https://play.google.com/store/apps/details?id=com.auratics.habitual"], "sameAs": ["https://apps.apple.com/app/id6800276408", "https://play.google.com/store/apps/details?id=com.auratics.habitual"], "publisher": {"@type": "Organization", "name": "auratics", "url": "https://auratics.app/"}, "offers": [{"@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Premium, monthly", "price": "2.99", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Premium, yearly", "price": "14.99", "priceCurrency": "USD"}]}</script>
 </head>
 <body>
@@ -232,11 +239,13 @@
         <a href="delete-account">Delete your account</a>
       </nav>
       <p>© 2026 auratics</p>
+      <nav class="langs" aria-label="Language"><span aria-current="page">English</span><a href="/habuddy/tr/" hreflang="tr" lang="tr">Türkçe</a><a href="/habuddy/es/" hreflang="es" lang="es">Español</a><a href="/habuddy/pt/" hreflang="pt" lang="pt">Português</a><a href="/habuddy/de/" hreflang="de" lang="de">Deutsch</a><a href="/habuddy/fr/" hreflang="fr" lang="fr">Français</a></nav>
     </div>
   </footer>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4456f492a72d49e4a4ff403dd1aab6a4"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
   // The store badges in the browser's language: Apple's and Google's own, from their badge pages.
+  // And a way to this page in that language.
   (function () {
     var BADGES = {
       tr: ['App Store’dan İndirin', 'Google Play’den İndirin'],
@@ -251,6 +260,8 @@
       if (l === 'en') return;
       var b = BADGES[l];
       if (!b) continue;
+      var own = document.querySelector('.langs [hreflang="' + l + '"]');
+      if (own) document.querySelector('.masthead nav').prepend(own.cloneNode(true));
       document.querySelectorAll('[data-badge]').forEach(function (a) {
         var apple = a.getAttribute('data-badge') === 'appstore';
         var img = a.querySelector('img');

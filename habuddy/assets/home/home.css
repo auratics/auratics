@@ -185,6 +185,9 @@ footer nav { display: flex; flex-wrap: wrap; gap: 8px 22px; }
 footer a { text-decoration: none; }
 footer a:hover { color: var(--ink); }
 footer p { margin: 0; }
+footer .langs { width: 100%; padding-top: 14px; }
+footer .langs span { color: var(--ink); }
+.masthead nav { display: flex; gap: 10px; }
 
 /* Rising in */
 .js .reveal { opacity: 0; transform: translateY(34px); transition: opacity 0.8s ease, transform 0.8s cubic-bezier(.2, .7, .2, 1); }
