@@ -176,6 +176,14 @@ h1 { font-size: clamp(46px, 6.4vw, 84px); line-height: 1.02; }
 .faq details[open] summary::after { content: "\2212"; }
 .faq summary:focus-visible { outline: 2px solid var(--sky); outline-offset: 4px; border-radius: 8px; }
 .faq details p { margin: 0 0 20px; color: var(--muted); font-size: 15.5px; max-width: 68ch; }
+/* Guides: four links to the articles */
+.guides ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
+.guides a { display: grid; gap: 4px; height: 100%; padding: 22px; border-radius: 20px; background: var(--card); border: 1px solid var(--line); text-decoration: none; }
+.guides a:hover { border-color: var(--sky); }
+.guides a:focus-visible { outline: 2px solid var(--sky); outline-offset: 3px; }
+.guides b { font-size: 17.5px; letter-spacing: -0.01em; }
+.guides span { color: var(--muted); font-size: 15.5px; }
+@media (max-width: 700px) { .guides ul { grid-template-columns: 1fr; } }
 .cta { padding: 110px 0 120px; text-align: center; }
 .cta .wrap { display: flex; flex-direction: column; align-items: center; }
 .cta-icon { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5); margin-bottom: 26px; }

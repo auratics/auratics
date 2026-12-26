@@ -182,6 +182,9 @@ a {
 .orbit li:nth-child(4) {
   translate: calc(-50% - 120px) calc(-50% + 120px);
 }
+.orbit li:nth-child(5) {
+  translate: calc(-50% + 0px) calc(-50% - 175px);
+}
 .orbit img {
   width: 88px;
   height: 88px;
@@ -417,6 +420,14 @@ h1 em {
   --app-border: #38333b;
 }
 
+.sugar {
+  --app-bg: linear-gradient(160deg, #35204f, #140b26 70%);
+  --app-text: #f2effa;
+  --app-muted: #b8b0cf;
+  --app-accent: #ff9a63;
+  --app-border: #3a2c5a;
+}
+
 footer {
   padding: 32px 0 48px;
   border-top: 1px solid var(--border);
@@ -454,6 +465,12 @@ footer a {
 }
 .apps li.reveal:nth-child(4) {
   transition-delay: 0.24s;
+}
+/* With an odd number of apps, the last card fills its row. */
+@media (min-width: 961px) {
+  .apps li:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -524,6 +541,9 @@ footer a {
   }
   .orbit li:nth-child(4) {
     translate: calc(-50% - 95px) calc(-50% + 90px);
+  }
+  .orbit li:nth-child(5) {
+    translate: calc(-50% + 0px) calc(-50% - 135px);
   }
   .orbit img {
     width: 68px;
