@@ -5,7 +5,7 @@ title: Terms of Use
 
 # Sugar Free Streak Terms of Use
 
-Last updated: 25 December 2026
+Last updated: 26 December 2026
 
 These terms apply to the **Sugar Free Streak: Quit Sugar** app, published on
 the App Store and Google Play by **auratics**. By using the app you agree to
@@ -14,28 +14,7 @@ them.
 ## The app
 
 Sugar Free Streak helps you keep track of days without sugar. It is free to
-use, with no ads. Premium is optional.
-
-## Premium
-
-From version 2.1.0, Premium opens the full body timeline, from day 1 to day
-100. The first week of the timeline and everything else in the app stay free.
-
-- **Plans.** Premium is a subscription, by the month or by the year, sold
-  through the App Store or Google Play. The app shows the price in your
-  currency before you buy, and the payment is charged to your store account.
-- **Free trial.** The yearly plan starts with a 7-day free trial if you have
-  not had one before. Cancel at least 24 hours before it ends and you pay
-  nothing.
-- **Renewal.** The subscription renews automatically until you cancel, at least
-  24 hours before the current period ends, in your store account's settings.
-  You keep Premium until the end of the period you paid for.
-- **Deleting the app or your account does not cancel the subscription.** Cancel
-  it in your store account.
-- **Refunds** are handled by the App Store or Google Play, under their rules.
-  Your rights as a consumer where you live stay the same.
-
-You can restore a purchase on the Premium screen.
+use, with no ads.
 
 ## Not medical advice
 
@@ -47,8 +26,8 @@ changing what you eat.
 ## Your account
 
 You need an account to use the app: sign in with Apple, Google or an email
-address, and your streak is kept with it on any phone. You must be at least 13. Keep your sign-in safe; you are responsible
-for what happens under your account.
+address, and your streak is kept with it on any phone. You must be at least 13.
+Keep your sign-in safe; you are responsible for what happens under your account.
 
 ## Your data
 
@@ -69,8 +48,7 @@ terms, and Apple is not responsible for the app or its support.
 
 ## Ending
 
-You can stop using the app and delete your data at any time in Settings. If you
-have Premium, cancel the subscription in your store account too.
+You can stop using the app and delete your data at any time in Settings.
 
 ## Changes
 

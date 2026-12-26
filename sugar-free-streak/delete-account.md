@@ -18,9 +18,6 @@ Quit Sugar** (Sugar Free on the home screen), an app by **auratics**.
 Your account and every log stored with it are deleted from our server and
 from the phone right away.
 
-**If you have Premium,** cancel the subscription in your App Store or Google
-Play account as well. Deleting your account does not cancel it.
-
 ## Without the app
 
 Email **support@auratics.app** from your account's email address, with the
@@ -38,12 +35,7 @@ email within 30 days.
 
 ## What is kept
 
-If you bought Premium, the record of the purchase stays with Apple or Google and
-with RevenueCat, which runs the subscription for us, under an account ID that no
-longer leads to anything else. To have it deleted at RevenueCat too, write to
-**support@auratics.app**.
-
-Nothing else is kept. Deleted data cannot be recovered.
+Nothing. Deleted data cannot be recovered.
 
 ---
 

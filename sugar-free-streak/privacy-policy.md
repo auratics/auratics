@@ -5,7 +5,7 @@ title: Privacy Policy
 
 # Sugar Free Streak Privacy Policy
 
-Last updated: 25 December 2026
+Last updated: 26 December 2026
 
 This policy applies to the **Sugar Free Streak: Quit Sugar** app for Android
 and iOS, named Sugar Free on the home screen and published in the app stores
@@ -111,16 +111,10 @@ You can turn it off in Settings or in your phone's settings.
 |---|---|---|---|
 | Supabase, Inc. | Your account and your logs; friend challenges if you join one; checking whether a newer version of the app is needed | As described in sections 2, 3 and 4 | Germany (Frankfurt) |
 | Expo (650 Industries, Inc.) | Downloading app updates | Device type, app version and a random installation ID | United States |
-| Apple or Google | Installing the app, showing notifications, Sign in with Apple or Google if you choose it, and selling Premium | As described in section 2 and in their own policies | United States |
-| RevenueCat, Inc. | From version 2.1.0: showing the Premium plans and knowing whether your account has Premium | Your account ID, your Premium purchases and their state, and basic device details such as the system, its version, the app's version, the language and the country of your store | United States |
+| Apple or Google | Installing the app, showing notifications, and Sign in with Apple or Google if you choose it | As described in section 2 and in their own policies | United States |
 
 Like any request over the internet, each of these also reaches the provider
 with your IP address. None of them receives your logs except Supabase.
-
-**If you buy Premium,** you pay Apple or Google. We never see your card or
-payment details; we learn from RevenueCat which plan your account has, and
-when it started, renews or ends. RevenueCat receives nothing you log, and not
-your name or email address.
 
 ## 8. Legal bases (EEA and UK)
 
@@ -130,8 +124,6 @@ your name or email address.
 - **Friend challenges:** what is needed to provide the challenge you started or
   joined (Article 6(1)(b)). Your answer to the daily question is shared with
   the members only because you chose to join; leave the challenge to stop it.
-- **Premium:** what is needed to give you the subscription you bought (Article
-  6(1)(b)), and to keep the records tax law asks for (Article 6(1)(c)).
 - **Your account and update checks:** what is needed to provide the app you
   asked for (Article 6(1)(b)), and our legitimate interest in keeping it
   working and secure (Article 6(1)(f)).
@@ -140,9 +132,6 @@ your name or email address.
 
 - On your phone: until you delete it or uninstall the app.
 - Your account and its logs on our server: until you delete them.
-- Premium purchases: RevenueCat keeps them under your account ID, also after
-  you delete the account. Write to **support@auratics.app** to have them
-  deleted there.
 - Expo, Apple and Google keep the data they receive according to their own
   policies.
 
@@ -152,8 +141,7 @@ your name or email address.
 - **Your account and everything stored with it:** Settings → **Delete
   account**. This deletes the account and every log on our server and on the
   phone, right away. If you signed in with Apple, it also ends the app's
-  access to your Apple ID. It does not cancel a Premium subscription: do that in
-  your App Store or Google Play account.
+  access to your Apple ID.
 - **Without the app:** write to **support@auratics.app** from the email
   address of your account, and we delete it within 30 days.
 
