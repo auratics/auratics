@@ -11,7 +11,7 @@
 <meta property="og:site_name" content="Habuddy">
 <meta property="og:title" content="You're invited to Habuddy">
 <meta property="og:description" content="Do your habits together. Open your invite in Habuddy.">
-<meta property="og:image" content="https://auratics.app/habuddy/assets/home/img/share.jpg?v=3">
+<meta property="og:image" content="https://auratics.app/habuddy/assets/home/img/invite/en.jpg?v=1">
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="500">
 <meta property="og:image:alt" content="Habuddy: habits stick better with friends">
@@ -61,7 +61,12 @@
 </main>
 <script>
   // The page speaks the browser's language when the app does, its store badges too.
+  // It comes in the language of whoever sent it (invite/tr/ and so on, made from
+  // this page): the preview in a chat is read by a server that knows no browser.
   var WORDS = {
+    en: { doc: 'You\u2019re invited to Habuddy', kicker: 'You\u2019re invited', title: 'Habits stick better <em>together.</em>',
+      text: 'Someone wants to share a habit with you on Habuddy. Show your progress with photos, see each other\u2019s week, keep the streak alive.',
+      have: 'Already have Habuddy?', open: 'Open your invite' },
     tr: { doc: 'Habuddy’ye davet edildin', kicker: 'Davet edildin', title: 'Alışkanlıklar birlikte <em>daha kalıcı.</em>',
       text: 'Biri Habuddy’de seninle bir alışkanlık paylaşmak istiyor. İlerlemenizi fotoğraflarla gösterin, birbirinizin haftasını görün, seriyi canlı tutun.',
       have: 'Habuddy zaten yüklü mü?', open: 'Davetini aç' },
@@ -80,6 +85,7 @@
   };
   // Apple's and Google's own badges in each language, from their badge pages.
   var BADGES = {
+    en: ['Download on the App Store', 'Get it on Google Play'],
     tr: ['App Store’dan İndirin', 'Google Play’den İndirin'],
     es: ['Descárgalo en el App Store', 'Disponible en Google Play'],
     pt: ['Baixar na App Store', 'Disponível no Google Play'],
@@ -100,7 +106,7 @@
   var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'];
   for (var i = 0; i < langs.length; i++) {
     var l = String(langs[i]).slice(0, 2).toLowerCase();
-    if (l === 'en') break;
+    if (l === document.documentElement.lang) break;
     var w = WORDS[l];
     if (!w) continue;
     document.documentElement.lang = l;
