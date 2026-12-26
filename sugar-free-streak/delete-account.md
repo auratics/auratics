@@ -35,7 +35,11 @@ email within 30 days.
 
 ## What is kept
 
-Nothing. Deleted data cannot be recovered.
+Nothing on our server. We take a daily backup of the database in case
+something goes wrong, and each one is deleted within 30 days, so your data is
+gone from the backups by then too.
+
+You cannot undo deleting your account.
 
 ---
 

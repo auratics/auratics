@@ -132,6 +132,9 @@ with your IP address. None of them receives your logs except Supabase.
 
 - On your phone: until you delete it or uninstall the app.
 - Your account and its logs on our server: until you delete them.
+- Backups: we take a daily copy of the server's database, so that your logs
+  can be recovered if something goes wrong. Each copy is deleted within 30
+  days, and what you delete is gone from all of them by then.
 - Expo, Apple and Google keep the data they receive according to their own
   policies.
 
@@ -141,7 +144,8 @@ with your IP address. None of them receives your logs except Supabase.
 - **Your account and everything stored with it:** Settings → **Delete
   account**. This deletes the account and every log on our server and on the
   phone, right away. If you signed in with Apple, it also ends the app's
-  access to your Apple ID.
+  access to your Apple ID. Copies in our backups are gone within 30 days
+  (section 9).
 - **Without the app:** write to **support@auratics.app** from the email
   address of your account, and we delete it within 30 days.
 
@@ -166,11 +170,8 @@ server, row level security limits every account to its own data.
 ## 13. If you used Portföy Takip
 
 Sugar Free Streak replaces auratics' earlier Portföy Takip app. The portfolio
-records of its users are kept, unchanged and unused, for about 30 days after
-Sugar Free Streak's release so that copies of the old app keep working, and are
-deleted by 31 December 2026 at the latest. To get a copy
-before then, or to have them deleted sooner, write to
-**support@auratics.app**.
+records of its users were deleted from our server on 26 December 2026, and are
+gone from our backups within 30 days of that.
 
 ## 14. Children
 
