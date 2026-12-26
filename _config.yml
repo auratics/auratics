@@ -22,9 +22,17 @@ defaults:
     values: { sitemap: false }
   - scope: { path: "habuddy/delete-account.md" }
     values: { sitemap: false }
-  # Apps not announced yet (2026-11-15): their pages stay up for the stores.
-  - scope: { path: "sugar-free-streak" }
+  # Sugar Free Streak is out: its pages are listed, but not the store redirects
+  # or the deletion form.
+  - scope: { path: "sugar-free-streak/get" }
     values: { sitemap: false }
+  - scope: { path: "sugar-free-streak/ios" }
+    values: { sitemap: false }
+  - scope: { path: "sugar-free-streak/android" }
+    values: { sitemap: false }
+  - scope: { path: "sugar-free-streak/delete-account.md" }
+    values: { sitemap: false }
+  # The cancelled app: its pages stay up for the stores.
   - scope: { path: "portfoy-takip" }
     values: { sitemap: false }
   # Account deletion forms: there for the stores, not for search.
