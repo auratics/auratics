@@ -5,7 +5,7 @@ title: Privacy Policy
 
 # Sugar Free Streak Privacy Policy
 
-Last updated: 26 December 2026
+Last updated: 27 December 2026
 
 This policy applies to the **Sugar Free Streak: Quit Sugar** app for Android
 and iOS, named Sugar Free on the home screen and published in the app stores
@@ -19,7 +19,9 @@ by **auratics**.
   address, right after the first setup screens.
 - What you log is stored with your account on our server in the European
   Union, so you get it back on a new phone.
-- There are no ads and no analytics, and we do not sell your data.
+- There are no ads, and we do not sell your data.
+- Versions after 2.1.0 send usage data and error reports, never what you
+  log. You can turn this off in Settings (section 7).
 
 ---
 
@@ -67,7 +69,7 @@ length.
 **What for:** only to keep a copy of your logs and to show the same streak on
 every phone you sign in on. Every account can read only its own logs.
 
-They stay with your account until you delete it (section 10).
+They stay with your account until you delete it (section 11).
 
 ## 4. Friend challenges (optional, currently switched off)
 
@@ -92,7 +94,9 @@ same for every challenge you are in.
 What you eat can say something about your health, which the GDPR treats as a
 special category of data. We store your logs only to provide the app you
 signed up for, based on your explicit consent, which you can withdraw by
-deleting your account. We never share them with anyone else.
+deleting your account. We never share your
+daily answers or what you had with anyone else. Usage data leaves them out
+(section 7).
 
 Sugar Free Streak is a habit tool. It gives no medical advice and is not a
 medical device. If you have diabetes, an eating disorder or another medical
@@ -105,18 +109,48 @@ scheduled on your phone. Nothing is sent to us or to another server to
 deliver it. Answering it from the notification saves the answer in the app.
 You can turn it off in Settings or in your phone's settings.
 
-## 7. Services the app connects to
+## 7. Usage data and error reports
+
+This applies to versions of the app after 2.1.0. Earlier versions send none
+of it.
+
+To see how the app is used and to fix errors, the app sends usage data to
+PostHog, a US company, which stores it for us in the European Union. It is sent
+under your account ID, without your name or email address.
+
+**What is sent:**
+- the screens you open and what you do on them, for example that you answered
+  a day, added a rule or changed the reminder time;
+- the kind of rule you follow (for example "no added sugar"), how many rules
+  you have, your challenge length and whether you completed it;
+- how long you have had your account, and which plan you are on;
+- your phone's model and system version, the app version, and the language,
+  region and time zone set on the phone;
+- reports of crashes and errors in the app.
+
+**What is never sent:** whether you kept your rule on a day, your streak, what
+you had or when, the words of a rule you wrote yourself, your name and your
+email address. Your IP address reaches PostHog with each request, but is not
+stored with the data. We do not use the data for advertising, and do not
+combine it with data from other companies.
+
+**To turn it off:** Settings → **Share usage data**. The app then stops
+sending it. The app works the same without it.
+
+## 8. Services the app connects to
 
 | Provider | Purpose | What it receives | Location |
 |---|---|---|---|
 | Supabase, Inc. | Your account and your logs; friend challenges if you join one; checking whether a newer version of the app is needed | As described in sections 2, 3 and 4 | Germany (Frankfurt) |
+| PostHog, Inc. | Usage data and error reports, unless you turn them off | As described in section 7 | Germany (Frankfurt) |
 | Expo (650 Industries, Inc.) | Downloading app updates | Device type, app version and a random installation ID | United States |
 | Apple or Google | Installing the app, showing notifications, and Sign in with Apple or Google if you choose it | As described in section 2 and in their own policies | United States |
 
 Like any request over the internet, each of these also reaches the provider
-with your IP address. None of them receives your logs except Supabase.
+with your IP address. None of them receives your
+daily answers or what you had except Supabase.
 
-## 8. Legal bases (EEA and UK)
+## 9. Legal bases (EEA and UK)
 
 - **Your logs:** your explicit consent, given by creating your account
   (GDPR Articles 6(1)(a) and 9(2)(a)). You can withdraw it at any time by
@@ -127,31 +161,38 @@ with your IP address. None of them receives your logs except Supabase.
 - **Your account and update checks:** what is needed to provide the app you
   asked for (Article 6(1)(b)), and our legitimate interest in keeping it
   working and secure (Article 6(1)(f)).
+- **Usage data and error reports:** our legitimate interest in understanding
+  how the app is used and fixing it (Article 6(1)(f)). You can object at any
+  time by turning them off in Settings.
 
-## 9. How long data is kept
+## 10. How long data is kept
 
 - On your phone: until you delete it or uninstall the app.
 - Your account and its logs on our server: until you delete them.
 - Backups: we take a daily copy of the server's database, so that your logs
   can be recovered if something goes wrong. Each copy is deleted within 30
   days, and what you delete is gone from all of them by then.
+- Usage data and error reports: up to one year.
 - Expo, Apple and Google keep the data they receive according to their own
   policies.
 
-## 10. Deleting your data
+## 11. Deleting your data
 
 - **Today's answer:** tap **Change** on the home screen.
 - **Your account and everything stored with it:** Settings → **Delete
   account**. This deletes the account and every log on our server and on the
   phone, right away. If you signed in with Apple, it also ends the app's
   access to your Apple ID. Copies in our backups are gone within 30 days
-  (section 9).
+  (section 10).
+- **Usage data:** deleting your account stops it, and what was already sent
+  is no longer tied to an account. To have it deleted earlier than
+  section 10 says, write to us, if possible before you delete the account.
 - **Without the app:** write to **support@auratics.app** from the email
   address of your account, and we delete it within 30 days.
 
 Step by step: [Deleting your data](delete-account)
 
-## 11. Your rights
+## 12. Your rights
 
 If you are in the EEA or the UK, you have the right to access, correct and
 delete your personal data, to restrict or object to its processing, to data
@@ -161,29 +202,29 @@ your local data protection authority.
 For a copy of what we store about your account, or any other request, write
 to **support@auratics.app** and we will reply within 30 days.
 
-## 12. Security
+## 13. Security
 
 Your logs are stored in the app's private storage on your phone, which other
 apps cannot read. Every connection the app makes is encrypted (TLS). On our
 server, row level security limits every account to its own data.
 
-## 13. If you used Portföy Takip
+## 14. If you used Portföy Takip
 
 Sugar Free Streak replaces auratics' earlier Portföy Takip app. The portfolio
 records of its users were deleted from our server on 26 December 2026, and are
 gone from our backups within 30 days of that.
 
-## 14. Children
+## 15. Children
 
 Sugar Free Streak is not directed at children under 13, or under 16 in
 countries where that is the age of digital consent. We do not knowingly
 collect data from children.
 
-## 15. Changes
+## 16. Changes
 
 We may update this policy. The current version is always on this page, with
 the date at the top.
 
-## 16. Contact
+## 17. Contact
 
 support@auratics.app

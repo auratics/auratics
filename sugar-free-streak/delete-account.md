@@ -35,7 +35,13 @@ email within 30 days.
 
 ## What is kept
 
-Nothing on our server. We take a daily backup of the database in case
+Nothing on our server. Usage data the app sent before (which screens were
+used, never your answers) stays with our analytics provider for up to one
+year, under the ID of an account that no longer exists. Write to us, if
+possible before you delete the account, and we delete it earlier. See
+[section 7 of the Privacy Policy](privacy-policy#7-usage-data-and-error-reports).
+
+We take a daily backup of the database in case
 something goes wrong, and each one is deleted within 30 days, so your data is
 gone from the backups by then too.
 
