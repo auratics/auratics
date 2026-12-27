@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zam Endeksi 2027: Sektörlere göre özel sektör zam oranları — Maaş Metre</title>
+  <meta name="description" content="2027 zam oranları sektör sektör: çalışanların anonim olarak eklediği zamların ortancası, enflasyon ve asgari ücret artışıyla yan yana.">
+  <meta name="theme-color" content="#15110d">
+  <link rel="icon" href="../assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/img/icon-192.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Zam Endeksi 2027: Sektörlere göre özel sektör zam oranları — Maaş Metre">
+  <meta property="og:description" content="2027 zam oranları sektör sektör: çalışanların anonim olarak eklediği zamların ortancası, enflasyon ve asgari ücret artışıyla yan yana.">
+  <meta property="og:image" content="https://auratics.app/maas-metre/assets/img/paylasim.jpg">
+  <meta property="og:url" content="https://auratics.app/maas-metre/zam-endeksi/">
+  <link rel="canonical" href="https://auratics.app/maas-metre/zam-endeksi/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/arac.css">
+  <script type="module" src="../assets/js/zam-endeksi.js"></script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4456f492a72d49e4a4ff403dd1aab6a4"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <a class="brand" href="../">
+        <img src="../assets/img/icon-192.png" alt="">
+        <span>MAAŞ METRE</span>
+      </a>
+      <nav><a href="../indir/?from=arac">İndir</a></nav>
+    </div>
+  </header>
+
+  <main class="tool">
+    <div class="wrap">
+      <p class="kicker">Anonim, sektör sektör</p>
+      <h1>Zam Endeksi <em data-year>2027</em></h1>
+      <hr class="rule">
+      <p class="lead">Bu yıl kim yüzde kaç zam aldı? Oranını ve sektörünü ekle, sektörünün ortancasını gör. Maaşını sormuyoruz.</p>
+
+      <dl class="stats">
+        <div class="lead-stat"><dt>Ortanca zam</dt><dd class="big" id="ortanca">–</dd><dd class="small" id="ortanca-not"></dd></div>
+        <div><dt>Kayıt sayısı</dt><dd class="big" id="sayi">–</dd></div>
+        <div><dt id="enflasyon-ad">Yıllık enflasyon</dt><dd class="big" id="enflasyon">–</dd></div>
+        <div hidden><dt>Net asgari ücret artışı</dt><dd class="big" id="asgari">–</dd></div>
+      </dl>
+      <p data-error id="hata" role="alert"></p>
+
+      <div class="tool-grid">
+        <div class="panel">
+          <form id="form-endeks" novalidate>
+            <div class="field">
+              <label for="sektor">Sektörün</label>
+              <select id="sektor"><option value="">Seç</option></select>
+            </div>
+            <div class="field">
+              <label for="oran"><span data-year>2027</span> zam oranın (%) <small>zam almadıysan 0 yaz</small></label>
+              <input type="text" id="oran" inputmode="decimal" autocomplete="off" placeholder="32,5">
+            </div>
+            <button class="button" type="submit">Endekse ekle</button>
+            <p data-error role="alert"></p>
+            <p class="private">Yalnızca sektörün, zam oranın ve bugünün tarihi kaydedilir; adın, maaşın ya da hesabın istenmez. Kayıt sana bağlanmadığı için sonradan bulunup silinemez. Ayrıntılar <a href="../privacy-policy">gizlilik politikasında</a>.</p>
+          </form>
+          <div id="tesekkur" hidden>
+            <h2>Kaydın eklendi</h2>
+            <p class="lead">Teşekkürler. Daha çok kayıt, daha doğru bir ortanca demek; iş arkadaşlarına da gönderebilirsin.</p>
+            <p><a class="button" href="../hesapla/#zam">Zammın enflasyonu geçti mi?</a></p>
+          </div>
+        </div>
+        <section class="panel">
+          <h2>Sektörler</h2>
+          <p class="mark-key" id="cizgi" hidden>Yıllık enflasyon: <span id="cizgi-deger"></span></p>
+          <ul class="bars" id="cubuklar"></ul>
+          <p id="bos" class="lead" hidden>Henüz kayıt yok. İlk zammı sen ekle.</p>
+          <p class="small" id="bekleyen"></p>
+        </section>
+      </div>
+
+      <section class="notes">
+        <h2>Bu sayılar ne anlatıyor?</h2>
+        <p>Endeks, bu sayfaya yazılan zam oranlarından oluşur. Resmi bir istatistik ya da temsili bir anket değildir; kayıtlar doğrulanmaz. Uç değerler sonucu bozmasın diye ortalama yerine ortanca kullanılır ve bir sektörün ortancası en az 5 kayıtla gösterilir.</p>
+        <p>Aralık ayında eklenen zamlar gelecek yılın endeksine yazılır.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <nav>
+        <a href="../">Ana sayfa</a>
+        <a href="../hesapla/">Maaş hesapla</a>
+        <a href="../zam-endeksi/">Zam Endeksi</a>
+        <a href="../privacy-policy">Gizlilik politikası</a>
+        <a href="../support">Destek</a>
+      </nav>
+      <p>© 2026 auratics. Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir.</p>
+    </div>
+  </footer>
+</body>
+</html>

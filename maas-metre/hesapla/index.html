@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>İlk maaşım bugün ne eder? Zam ve enflasyon hesaplama — Maaş Metre</title>
+  <meta name="description" content="İlk maaşının bugünkü karşılığını ve zammının enflasyonu geçip geçmediğini hesapla. TÜİK enflasyonu, TCMB kurları ve gram altınla. Üyelik gerekmez.">
+  <meta name="theme-color" content="#15110d">
+  <link rel="icon" href="../assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/img/icon-192.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="İlk maaşım bugün ne eder? Zam ve enflasyon hesaplama — Maaş Metre">
+  <meta property="og:description" content="İlk maaşının bugünkü karşılığını ve zammının enflasyonu geçip geçmediğini hesapla. TÜİK enflasyonu, TCMB kurları ve gram altınla. Üyelik gerekmez.">
+  <meta property="og:image" content="https://auratics.app/maas-metre/assets/img/paylasim.jpg">
+  <meta property="og:url" content="https://auratics.app/maas-metre/hesapla/">
+  <link rel="canonical" href="https://auratics.app/maas-metre/hesapla/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/arac.css">
+  <script type="module" src="../assets/js/hesapla.js"></script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4456f492a72d49e4a4ff403dd1aab6a4"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <a class="brand" href="../">
+        <img src="../assets/img/icon-192.png" alt="">
+        <span>MAAŞ METRE</span>
+      </a>
+      <nav><a href="../indir/?from=arac">İndir</a></nav>
+    </div>
+  </header>
+
+  <main class="tool">
+    <div class="wrap">
+      <p class="kicker">TÜİK ve TCMB verileriyle</p>
+      <h1>Maaş ve zam <em>hesaplama</em></h1>
+      <div class="tabs" role="tablist" aria-label="Hesap türü">
+        <button type="button" role="tab" data-tab="ilk-maas" id="tab-ilk" aria-controls="ilk" aria-selected="true">İlk maaşım bugün ne eder?</button>
+        <button type="button" role="tab" data-tab="zam" id="tab-zam" aria-controls="zam-paneli" aria-selected="false" tabindex="-1">Zammım enflasyonu geçti mi?</button>
+      </div>
+
+      <div id="ilk" role="tabpanel" aria-labelledby="tab-ilk">
+        <div class="tool-grid">
+          <form class="panel" id="form-ilk" novalidate>
+            <div class="field">
+              <label for="ilk-tutar">İlk maaşın (net, TL)</label>
+              <input type="text" id="ilk-tutar" inputmode="decimal" autocomplete="off" placeholder="8.500">
+            </div>
+            <fieldset class="field" id="ilk-ay">
+              <legend>Ne zaman başladın?</legend>
+              <div class="pair">
+                <select aria-label="Ay"></select>
+                <select aria-label="Yıl"></select>
+              </div>
+            </fieldset>
+            <div class="field">
+              <label for="bugun-tutar">Bugünkü maaşın (net, TL) <small>isteğe bağlı</small></label>
+              <input type="text" id="bugun-tutar" inputmode="decimal" autocomplete="off" placeholder="60.000">
+            </div>
+            <button class="button" type="submit">Hesapla</button>
+            <p data-error role="alert"></p>
+            <p class="private">Hesap tarayıcında yapılır. Yazdıkların hiçbir yere gönderilmez.</p>
+          </form>
+          <section class="panel result" id="sonuc-ilk" aria-live="polite" hidden>
+            <p class="kicker" data-kicker></p>
+            <h2></h2>
+            <p data-summary></p>
+            <ul class="rows" data-rows></ul>
+            <div class="actions">
+              <button class="button" type="button" data-share>Sonucu paylaş</button>
+              <a class="button quiet" href="../indir/?from=arac">Uygulamada takip et</a>
+            </div>
+            <p class="small" data-share-note role="status"></p>
+            <p class="small">Paylaşılan görselde maaşın yazmaz; yalnızca yüzdeler, katlar ve tarihler olur.</p>
+            <p class="small" data-note></p>
+          </section>
+        </div>
+      </div>
+
+      <div id="zam-paneli" role="tabpanel" aria-labelledby="tab-zam" hidden>
+        <div class="tool-grid">
+          <form class="panel" id="form-zam" novalidate>
+            <fieldset class="field">
+              <legend>Zammını nasıl yazacaksın?</legend>
+              <div class="radios">
+                <label><input type="radio" name="tur" value="yuzde" checked> Yüzde olarak</label>
+                <label><input type="radio" name="tur" value="tutar"> Maaş olarak</label>
+              </div>
+            </fieldset>
+            <div id="alan-yuzde">
+            <div class="field">
+              <label for="zam-yuzde">Zam oranın (%)</label>
+              <input type="text" id="zam-yuzde" inputmode="decimal" autocomplete="off" placeholder="32,5">
+            </div>
+            </div>
+            <div id="alan-tutar" hidden>
+            <div class="field">
+              <label for="eski-tutar">Zamdan önceki maaşın (net, TL)</label>
+              <input type="text" id="eski-tutar" inputmode="decimal" autocomplete="off" placeholder="45.000">
+            </div>
+            <div class="field">
+              <label for="yeni-tutar">Zamdan sonraki maaşın (net, TL)</label>
+              <input type="text" id="yeni-tutar" inputmode="decimal" autocomplete="off" placeholder="60.000">
+            </div>
+            </div>
+            <fieldset class="field" id="eski-ay">
+              <legend>Önceki maaşın ne zaman başladı?</legend>
+              <div class="pair">
+                <select aria-label="Ay"></select>
+                <select aria-label="Yıl"></select>
+              </div>
+            </fieldset>
+            <fieldset class="field" id="zam-ay">
+              <legend>Zam hangi ay geçerli?</legend>
+              <div class="pair">
+                <select aria-label="Ay"></select>
+                <select aria-label="Yıl"></select>
+              </div>
+            </fieldset>
+            <button class="button" type="submit">Hesapla</button>
+            <p data-error role="alert"></p>
+            <p class="private">Hesap tarayıcında yapılır. Yazdıkların hiçbir yere gönderilmez.</p>
+          </form>
+          <section class="panel result" id="sonuc-zam" aria-live="polite" hidden>
+            <p class="kicker" data-kicker></p>
+            <h2></h2>
+            <p data-summary></p>
+            <ul class="rows" data-rows></ul>
+            <div class="actions">
+              <button class="button" type="button" data-share>Sonucu paylaş</button>
+              <a class="button quiet" id="endekse" href="../zam-endeksi/">Zam Endeksi&#39;ne ekle</a>
+              <a class="button quiet" href="../indir/?from=arac">Uygulamada takip et</a>
+            </div>
+            <p class="small" data-share-note role="status"></p>
+            <p class="small">Paylaşılan görselde maaşın yazmaz; yalnızca yüzdeler, katlar ve tarihler olur.</p>
+            <p class="small" data-note></p>
+          </section>
+        </div>
+      </div>
+
+      <section class="notes">
+        <h2>Nasıl hesaplanıyor?</h2>
+        <p>Enflasyon için TÜİK'in tüketici fiyat endeksi (TÜFE), dolar ve euro için TCMB'nin aylık ortalama kuru, gram altın için Borsa İstanbul fiyatının aylık ortalaması kullanılır. Maaşın başladığı aydan önceki ayın endeksi temel alınır; yılbaşında başlayan maaşta hesap aralık ayından yapılır. İleriye dönük tahmin yoktur.</p>
+        <p>TÜİK bir ayın enflasyonunu sonraki ayın 3'ünde, hafta sonuna gelirse izleyen pazartesi açıklar. O güne kadar sonuçlar bir önceki ayın verisine göredir.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <nav>
+        <a href="../">Ana sayfa</a>
+        <a href="../hesapla/">Maaş hesapla</a>
+        <a href="../zam-endeksi/">Zam Endeksi</a>
+        <a href="../privacy-policy">Gizlilik politikası</a>
+        <a href="../support">Destek</a>
+      </nav>
+      <p>© 2026 auratics. Bilgilendirme amaçlıdır, yatırım tavsiyesi değildir.</p>
+    </div>
+  </footer>
+</body>
+</html>

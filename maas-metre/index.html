@@ -17,6 +17,7 @@
   <link rel="canonical" href="https://auratics.app/maas-metre/">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/arac.css">
   <script>document.documentElement.classList.add("js")</script>
   <script type="module" src="assets/js/hero.js"></script>
   <script type="module" src="assets/js/page.js"></script>
@@ -29,7 +30,7 @@
         <img src="assets/img/icon-192.png" alt="">
         <span>MAAŞ METRE</span>
       </a>
-      <nav><a href="#indir">İndir</a></nav>
+      <nav><a href="hesapla/">Hesapla</a><a href="zam-endeksi/">Zam Endeksi</a><a href="#indir">İndir</a></nav>
     </div>
   </header>
 
@@ -110,6 +111,18 @@
       </div>
     </section>
 
+    <div class="demo" id="hesapla">
+      <div class="wrap">
+        <p class="kicker">İndirmeden dene</p>
+        <h2>Maaşını <em>şimdi hesapla</em></h2>
+        <div class="choices">
+          <a class="choice" href="hesapla/"><strong>İlk maaşın bugün ne eder?</strong><span>Enflasyon, dolar, euro ve altınla bugünkü karşılığı.</span></a>
+          <a class="choice" href="hesapla/#zam"><strong>Zammın enflasyonu geçti mi?</strong><span>Oranını yaz, alım gücünün ne kadar değiştiğini gör.</span></a>
+          <a class="choice" href="zam-endeksi/"><strong>Zam Endeksi 2027</strong><span>Sektörlere göre zam oranları. Anonim, maaş sorulmaz.</span></a>
+        </div>
+      </div>
+    </div>
+
     <div class="demo" id="dene">
       <div class="wrap">
         <div class="demo-card reveal" data-demo data-salary="50850" data-needed="0.144">
@@ -172,7 +185,7 @@
           </li>
           <li class="reveal">
             <h3>Ay kapanınca hatırlatma</h3>
-            <p>Her ayın 1'inde, geçen ayın kuru kesinleşince kısa bir bildirim.</p>
+            <p>Her ayın 1'inde geçen ayın kuru, birkaç gün sonra da enflasyon açıklanınca kısa bir bildirim.</p>
           </li>
           <li class="reveal">
             <h3>Hesap açmadan başla</h3>
@@ -206,6 +219,8 @@
   <footer>
     <div class="wrap">
       <nav>
+        <a href="hesapla/">Maaş hesapla</a>
+        <a href="zam-endeksi/">Zam Endeksi</a>
         <a href="privacy-policy">Gizlilik politikası</a>
         <a href="terms">Kullanım koşulları</a>
         <a href="support">Destek</a>

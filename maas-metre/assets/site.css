@@ -108,6 +108,10 @@ img {
   letter-spacing: 0.01em;
   line-height: 1;
 }
+.masthead nav {
+  display: flex;
+  gap: 22px;
+}
 .masthead nav a {
   font-weight: 600;
   font-size: 15px;

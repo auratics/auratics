@@ -5,9 +5,10 @@ title: Gizlilik Politikası
 
 # Maaş Metre Gizlilik Politikası ve Aydınlatma Metni
 
-Son güncelleme: 4 Aralık 2026
+Son güncelleme: 27 Aralık 2026
 
-Bu metin **Maaş Metre** uygulaması için geçerlidir. Uygulama, mağazalarda
+Bu metin **Maaş Metre** uygulaması ve auratics.app/maas-metre altındaki web
+araçları için geçerlidir. Uygulama, mağazalarda
 **auratics** geliştirici adıyla yayımlanır.
 
 **Veri sorumlusu:** Feyza Can\
@@ -61,8 +62,8 @@ aydınlatma metni olarak da hazırlanmıştır.
 - Oturum bilgin, hatırlatma ve güncelleme tercihlerin.
 
 **Bildirimler**
-- Aylık hatırlatmalar (her ayın 1'inde kurlar, 3'ünde enflasyon) telefonunda
-  planlanır. Bunun için bize ya da başka bir sunucuya hiçbir bilgi
+- Aylık hatırlatmalar (her ayın 1'inde kurlar, birkaç gün sonra enflasyon)
+  telefonunda planlanır. Bunun için bize ya da başka bir sunucuya hiçbir bilgi
   gönderilmez.
 
 **Paylaşım kartları**
@@ -70,6 +71,22 @@ aydınlatma metni olarak da hazırlanmıştır.
   telefonunda oluşturulur. Kartta maaş tutarın yer almaz; yalnızca yüzdeler
   ve tarihler vardır. Neyi, nereye paylaşacağına sen karar verirsin; bize bir
   şey gönderilmez.
+
+**Web araçları** (auratics.app/maas-metre)
+- **Maaş ve zam hesaplama:** yazdığın maaş, oran ve tarihler tarayıcında
+  hesaplanır; bize ya da başka bir sunucuya gönderilmez.
+- **Zam Endeksi:** eklersen yalnızca zam oranın, sektörün ve ekleme günü
+  saklanır. Adın, e-postan, maaşın ya da uygulamadaki hesabın istenmez ve
+  kayda bağlanmaz; bu yüzden kayıt kime ait olduğu bilinmeden, anonim olarak
+  tutulur ve sonradan bulunup silinemez. Endekste yalnızca sektörlerin
+  ortancası ve kayıt sayısı gösterilir.
+- Endeksin otomatik kayıtlarla doldurulmasını önlemek için IP adresin kayıt
+  anında 65.536 gruptan birine çevrilir ve o grubun günlük kayıt sayısı
+  tutulur. IP adresin bu sayaca yazılmaz; sayaç zam kaydına bağlanmaz ve
+  ertesi günün ilk kaydıyla silinir.
+- Kaydını bir kez eklediğin, yalnızca kendi tarayıcında not edilir.
+- Sayfa ziyaretleri Cloudflare Web Analytics ile, çerez kullanılmadan toplu
+  olarak sayılır.
 
 **Kullanım istatistikleri**
 - Uygulamayı geliştirmek için hangi ekranların açıldığını ve bazı işlemlerin
@@ -116,7 +133,8 @@ için bakarız.
   seçilebilir. KVKK md. 5/1 (açık rıza): cevap vermen bu amaca rızan
   anlamına gelir ve cevabını istediğin zaman "Belirtmek istemiyorum" olarak
   değiştirerek geri alabilirsin.
-- **Güvenlik** — giriş kayıtları, kötüye kullanımın önlenmesi. KVKK md. 5/2-f
+- **Güvenlik** — giriş kayıtları, kötüye kullanımın önlenmesi (Zam
+  Endeksi'nin günlük sayacı dahil). KVKK md. 5/2-f
   (meşru menfaat).
 - **Uygulamayı geliştirmek** — kullanım istatistikleri; Ayarlar'dan
   kapatılabilir. KVKK md. 5/2-f (meşru menfaat).
@@ -133,10 +151,12 @@ olduğu gibi yalnızca IP adresin TCMB sunucularına ulaşır.
 
 | Sağlayıcı | Ne için | Nerede |
 |---|---|---|
-| Supabase, Inc. | Veritabanı ve giriş | Almanya (Frankfurt) |
+| Supabase, Inc. | Veritabanı ve giriş; Zam Endeksi kayıtları | Almanya (Frankfurt) |
 | Apple Inc. | Apple ile giriş (seçersen) | ABD |
 | Google LLC | Google ile giriş (seçersen) | ABD |
 | Expo (650 Industries, Inc.) | Uygulama güncellemelerinin indirilmesi | ABD |
+| GitHub, Inc. | Web sayfalarının yayımlanması | ABD |
+| Cloudflare, Inc. | Web sayfalarının ziyaret sayımı | ABD |
 | PostHog, Inc. | Kullanım istatistikleri | Almanya (Frankfurt) |
 | Google (AdMob) | Reklamlar, yalnızca 1.1.0'dan önceki sürümlerde | ABD |
 
@@ -165,6 +185,7 @@ Aktarımları yalnızca gereken veriyle sınırlı tutuyoruz:
   sunucudaki kayıtları silmez (7. bölüm).
 - Giriş kayıtları: güvenlik için sınırlı bir süre.
 - Kullanım istatistikleri: en fazla bir yıl.
+- Zam Endeksi kayıtları: anonim oldukları için süresiz.
 - Telefonundaki bilgiler: uygulamayı silince telefonundan da silinir.
 
 ## 7. Verilerini silmek
