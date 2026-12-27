@@ -32,7 +32,8 @@ by **auratics**.
   you had, if you write it down.
 - The rule you chose (for example "no added sugar", or your own words) and
   your challenge length.
-- Your settings, such as the theme and the daily reminder.
+- Your settings, such as the theme, the language and the daily reminder.
+  Your language and reminder are also saved to your account (section 3).
 
 Uninstalling the app deletes this from the phone.
 
@@ -66,8 +67,15 @@ day, the time and when it reached our server; what you had on a day you had
 sugar, if you wrote it down; and the rule you chose and your challenge
 length.
 
-**What for:** only to keep a copy of your logs and to show the same streak on
-every phone you sign in on. Every account can read only its own logs.
+We also store with your account the language of the app, whether the daily
+reminder is on and at what time, and the time zone set on your phone.
+
+**What for:** your logs, only to keep a copy of them and to show the same
+streak on every phone you sign in on. The language is there so that the emails
+with a code reach you in it, and the reminder so that a new phone has your
+time. The reminder and the time zone also show us how many people use the
+reminder and which parts of the world they are in. Every account can read only
+its own data.
 
 They stay with your account until you delete it (section 11).
 
