@@ -4,13 +4,20 @@
 
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// What the phone lights up with over a few weeks.
-const EVENTS = [
-  ['Did you keep your rule today?', 'Tap to answer. It takes a second.'],
-  ['23 days sugar free 🔥', 'Your longest streak yet.'],
-  ['Craving beaten', 'Five minutes, and it passed.'],
-  ['Day 23 of 30', 'One week left in your challenge.'],
-];
+// English, unless the page brings its own words (ja/index.html).
+const own = document.getElementById('page-texts');
+const TEXTS = own ? JSON.parse(own.textContent) : {
+  // What the phone lights up with over a few weeks.
+  events: [
+    ['Did you keep your rule today?', 'Tap to answer. It takes a second.'],
+    ['23 days sugar free 🔥', 'Your longest streak yet.'],
+    ['Craving beaten', 'Five minutes, and it passed.'],
+    ['Day 23 of 30', 'One week left in your challenge.'],
+  ],
+  kept: '23 days. Your longest streak yet.',
+  slip: 'It happens. What did you have?',
+  noted: 'Noted: {note}. Your stats keep every sugar-free day, and show what tempts you most.',
+};
 
 const toast = document.querySelector('.toast');
 if (toast && !still) {
@@ -21,8 +28,8 @@ if (toast && !still) {
     if (document.hidden) return;
     toast.classList.add('out');
     setTimeout(() => {
-      i = (i + 1) % EVENTS.length;
-      [title.textContent, body.textContent] = EVENTS[i];
+      i = (i + 1) % TEXTS.events.length;
+      [title.textContent, body.textContent] = TEXTS.events[i];
       toast.classList.remove('out');
     }, 450);
   }, 3400);
@@ -52,19 +59,19 @@ if (demo) {
   yes.addEventListener('click', () => {
     set(23);
     done();
-    status.textContent = '23 days. Your longest streak yet.';
+    status.textContent = TEXTS.kept;
   });
   no.addEventListener('click', () => {
     set(0);
     done();
     chips.hidden = false;
-    status.textContent = 'It happens. What did you have?';
+    status.textContent = TEXTS.slip;
   });
   chips.addEventListener('click', (event) => {
     const chip = event.target.closest('button');
     if (!chip) return;
     chips.hidden = true;
-    status.textContent = `Noted: ${chip.textContent}. Your stats keep every sugar-free day, and show what tempts you most.`;
+    status.textContent = TEXTS.noted.replace('{note}', chip.textContent);
   });
 }
 

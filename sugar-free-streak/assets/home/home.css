@@ -232,3 +232,17 @@ footer p { margin: 0; }
   .ticker-track { animation: none; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
 }
+
+/* The languages, under the footer's links. */
+.langs [aria-current] { color: var(--ink, inherit); font-weight: 700; }
+
+/* Japanese: the visitor's own Japanese font, whole phrases kept on one line,
+   and more air than Latin headings need. Manrope still draws the Latin. */
+html:lang(ja) { --font: "Manrope", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", "Yu Gothic", Meiryo, sans-serif; }
+html:lang(ja) :is(h1, h2, h3) { letter-spacing: -0.02em; line-height: 1.25; word-break: auto-phrase; }
+html:lang(ja) :is(h1, h2) em { display: inline-block; }
+html:lang(ja) h1 { font-size: clamp(38px, 5vw, 66px); }
+html:lang(ja) .feature h2 { font-size: clamp(30px, 3.7vw, 46px); }
+html:lang(ja) .cta h2 { font-size: clamp(32px, 4.2vw, 54px); }
+html:lang(ja) .kicker { letter-spacing: 0.08em; }
+html:lang(ja) p { line-height: 1.8; }
