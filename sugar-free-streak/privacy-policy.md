@@ -23,8 +23,8 @@ Turkish and **砂糖断ちデイズ** in Japanese.
 - What you log is stored with your account on our server in the European
   Union, so you get it back on a new phone.
 - There are no ads, and we do not sell your data.
-- Versions after 2.1.0 send usage data and error reports, never what you
-  log. You can turn this off in Settings (section 7).
+- From version 2.1.0 on, the app sends usage data and error reports, never
+  what you log. You can turn this off in Settings (section 7).
 
 ---
 
@@ -73,6 +73,10 @@ length.
 
 We also store with your account the language of the app, whether the daily
 reminder is on and at what time, and the time zone set on your phone.
+
+From version 2.1.0 on, we also keep the moment your free first days began and
+whether the app has shown you the look back on your first week, so that neither
+starts over on a new phone.
 
 **What for:** your logs, only to keep a copy of them and to show the same
 streak on every phone you sign in on. The language is there so that the emails
@@ -123,8 +127,8 @@ You can turn it off in Settings or in your phone's settings.
 
 ## 7. Usage data and error reports
 
-This applies to versions of the app after 2.1.0. Earlier versions send none
-of it.
+This applies from version 2.1.0 of the app on. Earlier versions send none of
+it.
 
 To see how the app is used and to fix errors, the app sends usage data to
 PostHog, a US company, which stores it for us in the European Union. It is sent
@@ -156,11 +160,17 @@ sending it. The app works the same without it.
 | Supabase, Inc. | Your account and your logs; friend challenges if you join one; checking whether a newer version of the app is needed | As described in sections 2, 3 and 4 | Germany (Frankfurt) |
 | PostHog, Inc. | Usage data and error reports, unless you turn them off | As described in section 7 | Germany (Frankfurt) |
 | Expo (650 Industries, Inc.) | Downloading app updates | Device type, app version and a random installation ID | United States |
-| Apple or Google | Installing the app, showing notifications, and Sign in with Apple or Google if you choose it | As described in section 2 and in their own policies | United States |
+| Apple or Google | Installing the app, showing notifications, Sign in with Apple or Google if you choose it, and selling Premium | As described in section 2 and in their own policies | United States |
+| RevenueCat, Inc. | From version 2.1.0: showing the Premium plans and knowing whether your account has Premium | Your account ID, your Premium purchases and their state, and basic device details such as the system and its version, the app’s version, the language and the country of your store | United States |
 
 Like any request over the internet, each of these also reaches the provider
 with your IP address. None of them receives your
 daily answers or what you had except Supabase.
+
+**If you buy Premium,** you pay Apple or Google. We never see your card or
+payment details. RevenueCat tells us which plan your account has, and when it
+started, renews or ends. RevenueCat receives nothing you log, and not your name
+or email address.
 
 ## 9. Legal bases (EEA and UK)
 
@@ -176,6 +186,8 @@ daily answers or what you had except Supabase.
 - **Usage data and error reports:** our legitimate interest in understanding
   how the app is used and fixing it (Article 6(1)(f)). You can object at any
   time by turning them off in Settings.
+- **Premium:** what is needed to give you the subscription you bought (Article
+  6(1)(b)), and to keep the records tax law asks for (Article 6(1)(c)).
 
 ## 10. How long data is kept
 
@@ -185,6 +197,9 @@ daily answers or what you had except Supabase.
   can be recovered if something goes wrong. Each copy is deleted within 30
   days, and what you delete is gone from all of them by then.
 - Usage data and error reports: up to one year.
+- Premium purchases: RevenueCat keeps them under your account ID, also after
+  you delete the account. Write to **support@auratics.app** to have them
+  deleted there.
 - Expo, Apple and Google keep the data they receive according to their own
   policies.
 
@@ -199,6 +214,8 @@ daily answers or what you had except Supabase.
 - **Usage data:** deleting your account stops it, and what was already sent
   is no longer tied to an account. To have it deleted earlier than
   section 10 says, write to us, if possible before you delete the account.
+- **Premium:** deleting your account does not cancel a subscription. Cancel it
+  in your App Store or Google Play account.
 - **Without the app:** write to **support@auratics.app** from the email
   address of your account, and we delete it within 30 days.
 

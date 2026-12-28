@@ -21,7 +21,7 @@ diferença, vale a versão em inglês, a menos que a lei do seu país diga outra
 - O que você registra fica guardado com sua conta em nosso servidor na União Europeia, para você
   recuperar em um celular novo.
 - Não há anúncios, e não vendemos seus dados.
-- Versões posteriores à 2.1.0 enviam dados de uso e relatórios de erros, nunca o que você registra. Você
+- A partir da versão 2.1.0, o app envia dados de uso e relatórios de erros, nunca o que você registra. Você
   pode desativar isso em Ajustes (seção 7).
 
 ---
@@ -65,6 +65,9 @@ escolheu e a duração do seu desafio.
 Também guardamos com sua conta o idioma do app, se o lembrete diário está ligado e em que horário, e o fuso
 horário do seu celular.
 
+A partir da versão 2.1.0, também guardamos quando seus primeiros dias grátis começaram e se o app já mostrou o
+resumo da sua primeira semana, para que nada disso recomece em um celular novo.
+
 **Para quê:** seus registros, só para manter uma cópia e mostrar a mesma sequência em todo celular em que
 você entrar. O idioma serve para que os e-mails com código cheguem nele, e o lembrete para que um celular
 novo tenha o seu horário. O lembrete e o fuso horário também nos mostram quantas pessoas usam o lembrete e
@@ -107,7 +110,7 @@ pode desligá-la em Ajustes ou nos ajustes do celular.
 
 ## 7. Dados de uso e relatórios de erros {#usage-data}
 
-Isto vale para versões do app posteriores à 2.1.0. As anteriores não enviam nada disso.
+Isto vale a partir da versão 2.1.0 do app. As anteriores não enviam nada disso.
 
 Para ver como o app é usado e corrigir erros, o app envia dados de uso à PostHog, uma empresa dos EUA, que
 os guarda para nós na União Europeia. Eles são enviados com o identificador da sua conta, sem seu nome nem
@@ -138,10 +141,15 @@ eles.
 | Supabase, Inc. | Sua conta e seus registros; desafios com amigos se você entrar em um; verificar se é preciso uma versão mais nova do app | O descrito nas seções 2, 3 e 4 | Alemanha (Frankfurt) |
 | PostHog, Inc. | Dados de uso e relatórios de erros, a menos que você os desative | O descrito na seção 7 | Alemanha (Frankfurt) |
 | Expo (650 Industries, Inc.) | Baixar atualizações do app | Tipo de aparelho, versão do app e um identificador de instalação aleatório | Estados Unidos |
-| Apple ou Google | Instalar o app, mostrar notificações e entrar com Apple ou Google, se você escolher | O descrito na seção 2 e nas políticas deles | Estados Unidos |
+| Apple ou Google | Instalar o app, mostrar notificações, entrar com Apple ou Google, se você escolher, e vender o Premium | O descrito na seção 2 e nas políticas deles | Estados Unidos |
+| RevenueCat, Inc. | A partir da versão 2.1.0: mostrar os planos Premium e saber se sua conta tem Premium | O identificador da sua conta, suas compras do Premium e a situação delas, e dados básicos do aparelho, como o sistema e a versão dele, a versão do app, o idioma e o país da sua loja | Estados Unidos |
 
 Como em qualquer solicitação pela internet, cada um deles também recebe seu endereço IP. Nenhum recebe suas
 respostas diárias nem o que você comeu, exceto a Supabase.
+
+**Se você comprar o Premium,** o pagamento é feito à Apple ou ao Google. Nunca vemos seu cartão nem seus dados de
+pagamento. A RevenueCat nos informa qual plano sua conta tem e quando ele começou, renova ou termina. Ela não recebe
+nada do que você registra, nem seu nome ou e-mail.
 
 ## 9. Bases legais (EEE e Reino Unido) {#legal-bases}
 
@@ -154,6 +162,8 @@ respostas diárias nem o que você comeu, exceto a Supabase.
   e nosso interesse legítimo em mantê-lo funcionando e seguro (artigo 6(1)(f)).
 - **Dados de uso e relatórios de erros:** nosso interesse legítimo em entender como o app é usado e
   corrigi-lo (artigo 6(1)(f)). Você pode se opor a qualquer momento desativando-os em Ajustes.
+- **Premium:** o necessário para entregar a assinatura que você comprou (artigo 6(1)(b)) e para guardar os
+  registros que a lei fiscal exige (artigo 6(1)(c)).
 
 ## 10. Por quanto tempo os dados são guardados {#retention}
 
@@ -163,6 +173,8 @@ respostas diárias nem o que você comeu, exceto a Supabase.
   registros se algo der errado. Cada cópia é apagada em até 30 dias, e até lá o que você exclui já sumiu de
   todas.
 - Dados de uso e relatórios de erros: até um ano.
+- Compras do Premium: a RevenueCat as guarda com o identificador da sua conta, mesmo depois que você a exclui.
+  Escreva para **support@auratics.app** para que sejam apagadas lá também.
 - Expo, Apple e Google guardam os dados que recebem de acordo com as próprias políticas.
 
 ## 11. Excluir seus dados {#deleting}
@@ -174,6 +186,7 @@ respostas diárias nem o que você comeu, exceto a Supabase.
 - **Dados de uso:** excluir a conta interrompe o envio, e o que já foi enviado deixa de estar ligado a uma
   conta. Para que sejam apagados antes do que diz a seção 10, escreva para nós, se possível antes de excluir a
   conta.
+- **Premium:** excluir sua conta não cancela a assinatura. Cancele na sua conta da App Store ou do Google Play.
 - **Sem o app:** escreva para **support@auratics.app** do e-mail da sua conta, e nós a excluímos em até 30
   dias.
 

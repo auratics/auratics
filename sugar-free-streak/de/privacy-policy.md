@@ -23,7 +23,7 @@ Recht deines Landes nichts anderes bestimmt.
 - Was du einträgst, wird mit deinem Konto auf unserem Server in der Europäischen Union
   gespeichert, damit du es auf einem neuen Handy zurückbekommst.
 - Es gibt keine Werbung, und wir verkaufen deine Daten nicht.
-- Versionen nach 2.1.0 senden Nutzungsdaten und Fehlerberichte, nie deine Einträge. Du kannst das
+- Ab Version 2.1.0 sendet die App Nutzungsdaten und Fehlerberichte, nie deine Einträge. Du kannst das
   in den Einstellungen ausschalten (Abschnitt 7).
 
 ---
@@ -69,6 +69,10 @@ Challenge.
 
 Mit deinem Konto speichern wir auch die Sprache der App, ob und für welche Uhrzeit die tägliche
 Erinnerung eingeschaltet ist, und die auf deinem Handy eingestellte Zeitzone.
+
+Ab Version 2.1.0 speichern wir außerdem, wann deine kostenlosen ersten Tage begonnen haben und ob dir
+die App den Rückblick auf deine erste Woche schon gezeigt hat, damit beides auf einem neuen Handy nicht
+von vorn beginnt.
 
 **Wofür:** Deine Einträge nur, um eine Kopie zu bewahren und auf jedem Handy, auf dem du dich
 anmeldest, dieselbe Serie zu zeigen. Die Sprache, damit E-Mails mit einem Code dich in ihr
@@ -117,7 +121,7 @@ deines Handys ausschalten.
 
 ## 7. Nutzungsdaten und Fehlerberichte {#usage-data}
 
-Das gilt für Versionen der App nach 2.1.0. Frühere Versionen senden nichts davon.
+Das gilt ab Version 2.1.0 der App. Frühere Versionen senden nichts davon.
 
 Um zu sehen, wie die App genutzt wird, und um Fehler zu beheben, sendet die App Nutzungsdaten an
 PostHog, ein US-Unternehmen, das sie für uns in der Europäischen Union speichert. Sie werden unter
@@ -148,10 +152,15 @@ funktioniert genauso.
 | Supabase, Inc. | Dein Konto und deine Einträge; Challenges mit Freunden, wenn du einer beitrittst; Prüfung, ob eine neuere Version der App nötig ist | Wie in den Abschnitten 2, 3 und 4 beschrieben | Deutschland (Frankfurt) |
 | PostHog, Inc. | Nutzungsdaten und Fehlerberichte, sofern du sie nicht ausschaltest | Wie in Abschnitt 7 beschrieben | Deutschland (Frankfurt) |
 | Expo (650 Industries, Inc.) | Herunterladen von App-Updates | Gerätetyp, App-Version und eine zufällige Installations-ID | USA |
-| Apple oder Google | Installation der App, Anzeige von Mitteilungen und Anmeldung mit Apple oder Google, wenn du sie wählst | Wie in Abschnitt 2 und in deren eigenen Richtlinien beschrieben | USA |
+| Apple oder Google | Installation der App, Anzeige von Mitteilungen, Anmeldung mit Apple oder Google, wenn du sie wählst, und Verkauf von Premium | Wie in Abschnitt 2 und in deren eigenen Richtlinien beschrieben | USA |
+| RevenueCat, Inc. | Ab Version 2.1.0: die Premium-Pläne anzeigen und wissen, ob dein Konto Premium hat | Deine Konto-ID, deine Premium-Käufe und ihr Stand sowie einfache Gerätedaten wie System und Systemversion, App-Version, Sprache und Land deines Stores | USA |
 
 Wie bei jeder Anfrage im Internet erhält jeder dieser Anbieter auch deine IP-Adresse. Deine täglichen
 Antworten und was du hattest erhält davon nur Supabase.
+
+**Wenn du Premium kaufst,** bezahlst du Apple oder Google. Deine Karten- und Zahlungsdaten sehen wir nie.
+Von RevenueCat erfahren wir, welchen Plan dein Konto hat und wann er begonnen hat, sich verlängert oder
+endet. RevenueCat erhält nichts, was du einträgst, und weder deinen Namen noch deine E-Mail-Adresse.
 
 ## 9. Rechtsgrundlagen (EWR und Vereinigtes Königreich) {#legal-bases}
 
@@ -167,6 +176,8 @@ Antworten und was du hattest erhält davon nur Supabase.
 - **Nutzungsdaten und Fehlerberichte:** unser berechtigtes Interesse daran, die Nutzung der App zu
   verstehen und Fehler zu beheben (Art. 6 Abs. 1 lit. f). Du kannst jederzeit widersprechen, indem du
   sie in den Einstellungen ausschaltest.
+- **Premium:** was nötig ist, um dir das gekaufte Abo zu geben (Art. 6 Abs. 1 lit. b) und die Nachweise
+  aufzubewahren, die das Steuerrecht verlangt (Art. 6 Abs. 1 lit. c).
 
 ## 10. Wie lange Daten gespeichert werden {#retention}
 
@@ -176,6 +187,8 @@ Antworten und was du hattest erhält davon nur Supabase.
   einem Problem wiederherstellen lassen. Jede Kopie wird innerhalb von 30 Tagen gelöscht, und was du
   löschst, ist bis dahin aus allen verschwunden.
 - Nutzungsdaten und Fehlerberichte: bis zu einem Jahr.
+- Premium-Käufe: RevenueCat speichert sie unter deiner Konto-ID, auch nachdem du das Konto gelöscht hast.
+  Schreib an **support@auratics.app**, damit sie auch dort gelöscht werden.
 - Expo, Apple und Google speichern die Daten, die sie erhalten, nach ihren eigenen Richtlinien.
 
 ## 11. Deine Daten löschen {#deleting}
@@ -188,6 +201,8 @@ Antworten und was du hattest erhält davon nur Supabase.
 - **Nutzungsdaten:** Wenn du dein Konto löschst, werden keine mehr gesendet, und bereits gesendete
   gehören zu keinem Konto mehr. Sollen sie früher gelöscht werden, als Abschnitt 10 sagt, schreib uns,
   möglichst bevor du das Konto löschst.
+- **Premium:** Das Löschen deines Kontos kündigt kein Abo. Kündige es in deinem Konto im App Store oder bei
+  Google Play.
 - **Ohne die App:** Schreib von der E-Mail-Adresse deines Kontos an **support@auratics.app**, und wir
   löschen es innerhalb von 30 Tagen.
 

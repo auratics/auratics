@@ -12,7 +12,20 @@ Bu koşullar, App Store ve Google Play’de **auratics** tarafından yayımlanan
 
 ## Uygulama
 
-Şekersiz Günler, şekersiz geçen günlerini takip etmene yardım eder. Ücretsizdir ve reklam içermez.
+Şekersiz Günler, şekersiz geçen günlerini takip etmene yardım eder. Ücretsizdir ve reklam içermez. Premium isteğe bağlıdır.
+
+## Premium
+
+2.1.0 sürümünden itibaren ilk 7 gün her şey açıktır ve ödeme alınmaz. Sonrasında ücretsiz planda günlük soru, serin, bir kural, içinde bulunduğun ayın takvimi ve istatistikleri ile tatlı isteği sayacı kalır. Premium bütün ayları, haftanın en iyi ve en kötü gününü, seni çeken her şeyi, en fazla 5 kuralı ve vücudun için 100 günlük zaman çizelgesinin tamamını ekler.
+
+- **Planlar.** Premium, App Store veya Google Play üzerinden satılan aylık ya da yıllık bir aboneliktir. Uygulama satın almadan önce fiyatı kendi para biriminde gösterir; ödeme mağaza hesabından alınır.
+- **İlk 7 gün** bir abonelik değildir. Kendiliğinden biter ve ücret alınmaz.
+- **Yenileme.** Abonelik, içinde bulunduğun dönem bitmeden en az 24 saat önce mağaza hesabının ayarlarından iptal etmediğin sürece aynı fiyatla ve aynı süreyle otomatik yenilenir. Ödediğin dönemin sonuna kadar Premium sende kalır.
+- **Premium bittiğinde** günlerin ve kuralların silinmez, saklanır. Ücretsiz planda olmayanlar, geri dönersen yeniden açılır.
+- **Uygulamayı veya hesabını silmek aboneliği iptal etmez.** Aboneliği mağaza hesabından iptal et.
+- **İadeler** App Store veya Google Play tarafından kendi kurallarına göre yapılır. Yaşadığın yerdeki tüketici hakların aynı kalır.
+
+Satın alımını Premium ekranından geri yükleyebilirsin.
 
 ## Tıbbi tavsiye değildir
 
@@ -34,7 +47,7 @@ App Store’dan alınan uygulamalar için bu koşulların yanında Apple’ın s
 
 ## Sona erme
 
-Uygulamayı kullanmayı istediğin zaman bırakabilir ve verilerini Ayarlar’dan silebilirsin.
+Uygulamayı kullanmayı istediğin zaman bırakabilir ve verilerini Ayarlar’dan silebilirsin. Premium’un varsa aboneliği mağaza hesabından da iptal et.
 
 ## Değişiklikler
 

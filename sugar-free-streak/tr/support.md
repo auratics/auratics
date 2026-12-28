@@ -26,7 +26,13 @@ Hayır. Ayrı sayılır, böylece kaç tanesini atlattığını görürsün.
 Evet. Kayıtların hesabınla saklanır; yeni telefonda aynı yolla giriş yap.
 
 **Ücretsiz mi?**
-Evet. Şekersiz Günler ücretsizdir ve reklam içermez.
+Evet. Günlük soru, serin, bir kural, bu ayın takvimi ve istatistikleri ile tatlı isteği sayacı ücretsiz ve reklamsız. 2.1 sürümünden itibaren ilk 7 gün her şey açık. Sonrasında isteğe bağlı aylık ya da yıllık Premium aboneliği bütün ayları, en iyi ve en kötü gününü, en fazla 5 kuralı ve vücudun için zaman çizelgesinin tamamını ekler.
+
+**Premium’u nasıl iptal ederim?**
+iPhone’da: Ayarlar → adın → Abonelikler. Android’de: Google Play → profil resmin → Ödemeler ve abonelikler. Dönem bitene kadar Premium sende kalır.
+
+**Ödeme yaptım ama Premium görünmüyor.**
+Satın aldığın hesapla giriş yap, Ayarlar → Premium’u aç ve **Satın alımı geri yükle**’ye dokun. Düzelmezse bize yaz.
 
 **Uygulamada veya mağazada “Sugar Free Streak” yazıyor.**
 Aynı uygulama. Şekersiz Günler onun Türkçe adıdır.

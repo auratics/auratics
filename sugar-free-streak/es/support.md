@@ -31,7 +31,15 @@ Sí. Tus registros se guardan con tu cuenta, así que inicia sesión de la misma
 teléfono nuevo.
 
 **¿Es gratis?**
-Sí. Racha Sin Azúcar es gratis y no tiene anuncios.
+Sí. La pregunta diaria, tu racha, una regla, el calendario y las estadísticas de este mes y el temporizador de antojos son gratis y sin anuncios. Desde la versión 2.1, todo está abierto durante tus primeros 7 días. Después, una suscripción Premium opcional, mensual o anual, añade todos los meses, tu mejor y peor día, hasta 5 reglas y la línea de tiempo completa de tu cuerpo.
+
+**¿Cómo cancelo Premium?**
+En iPhone: Ajustes → tu nombre → Suscripciones. En Android: Google Play → tu foto → Pagos y
+suscripciones. Conservas Premium hasta que termine el periodo.
+
+**Pagué, pero no veo Premium.**
+Inicia sesión con la cuenta con la que compraste, abre Ajustes → Premium y toca
+**Restaurar compra**. Si no funciona, escríbenos.
 
 **La app o la tienda dicen «Sugar Free Streak».**
 Es la misma app. Racha Sin Azúcar es su nombre en español.

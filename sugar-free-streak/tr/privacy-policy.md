@@ -17,7 +17,7 @@ Bu politika, Android ve iOS için **Şekersiz Günler** uygulaması için geçer
 - Uygulamayı kullanmak için ilk ekranlardan hemen sonra Apple, Google veya e-posta adresinle bir hesap oluşturursun.
 - Kaydettiklerin hesabınla birlikte Avrupa Birliği’ndeki sunucumuzda saklanır, böylece yeni bir telefonda geri gelir.
 - Reklam yoktur ve verilerini satmayız.
-- 2.1.0’dan sonraki sürümler kullanım verileri ve hata raporları gönderir, kaydettiklerini asla göndermez. Bunu Ayarlar’dan kapatabilirsin (7. bölüm).
+- Uygulama 2.1.0 sürümünden itibaren kullanım verileri ve hata raporları gönderir, kaydettiklerini asla göndermez. Bunu Ayarlar’dan kapatabilirsin (7. bölüm).
 
 ---
 
@@ -47,6 +47,8 @@ Kayıtların hesabınla birlikte saklanır, böylece giriş yaptığın her tele
 
 Hesabınla birlikte uygulamanın dilini, günlük hatırlatmanın açık olup olmadığını ve saatini, telefonunda ayarlı saat dilimini de saklarız.
 
+2.1.0 sürümünden itibaren, ücretsiz ilk günlerinin ne zaman başladığını ve uygulamanın sana ilk haftanın özetini gösterip göstermediğini de saklarız; böylece yeni bir telefonda bunlar baştan başlamaz.
+
 **Ne için:** kayıtlarını yalnızca bir kopyasını tutmak ve giriş yaptığın her telefonda aynı seriyi göstermek için. Dili, kod e-postaları o dilde gelsin diye; hatırlatmayı, yeni telefonun saatini bilsin diye saklarız. Hatırlatma ve saat dilimi ayrıca kaç kişinin hatırlatmayı kullandığını ve dünyanın hangi bölgelerinde olduklarını gösterir. Her hesap yalnızca kendi verilerini okuyabilir.
 
 Hesabını silene kadar hesabınla birlikte kalırlar (11. bölüm).
@@ -74,7 +76,7 @@ Akşam sorusu (“Bugün kuralına uydun mu?”) telefonunda zamanlanan bir bild
 
 ## 7. Kullanım verileri ve hata raporları {#usage-data}
 
-Bu bölüm uygulamanın 2.1.0’dan sonraki sürümleri için geçerlidir. Önceki sürümler bunların hiçbirini göndermez.
+Bu bölüm uygulamanın 2.1.0 sürümünden itibaren geçerlidir. Önceki sürümler bunların hiçbirini göndermez.
 
 Uygulamanın nasıl kullanıldığını görmek ve hataları düzeltmek için uygulama, ABD’li bir şirket olan PostHog’a kullanım verileri gönderir; PostHog bunları bizim için Avrupa Birliği’nde saklar. Veriler hesap kimliğinle gönderilir, adın ve e-posta adresin olmadan.
 
@@ -96,9 +98,12 @@ Uygulamanın nasıl kullanıldığını görmek ve hataları düzeltmek için uy
 | Supabase, Inc. | Hesabın ve kayıtların; katılırsan arkadaşlarla meydan okuma; uygulamanın daha yeni bir sürümü gerekip gerekmediğini kontrol etme | 2, 3 ve 4. bölümlerde anlatılanlar | Almanya (Frankfurt) |
 | PostHog, Inc. | Kapatmadıysan kullanım verileri ve hata raporları | 7. bölümde anlatılanlar | Almanya (Frankfurt) |
 | Expo (650 Industries, Inc.) | Uygulama güncellemelerini indirme | Cihaz türü, uygulama sürümü ve rastgele bir kurulum kimliği | Amerika Birleşik Devletleri |
-| Apple veya Google | Uygulamayı yükleme, bildirimleri gösterme ve seçersen Apple veya Google ile giriş | 2. bölümde ve kendi politikalarında anlatılanlar | Amerika Birleşik Devletleri |
+| Apple veya Google | Uygulamayı yükleme, bildirimleri gösterme, seçersen Apple veya Google ile giriş ve Premium satışı | 2. bölümde ve kendi politikalarında anlatılanlar | Amerika Birleşik Devletleri |
+| RevenueCat, Inc. | 2.1.0 sürümünden itibaren: Premium planlarını göstermek ve hesabında Premium olup olmadığını bilmek | Hesap kimliğin, Premium satın alımların ve durumları ile sistem ve sürümü, uygulama sürümü, dil ve mağazanın ülkesi gibi temel cihaz bilgileri | Amerika Birleşik Devletleri |
 
 İnternetteki her istekte olduğu gibi, bunların her birine IP adresin de ulaşır. Supabase dışında hiçbiri günlük cevaplarını veya ne yediğini almaz.
+
+**Premium satın alırsan** ödemeyi Apple’a veya Google’a yaparsın. Kart ve ödeme bilgilerini hiçbir zaman görmeyiz. Hesabının hangi planda olduğunu ve planın ne zaman başladığını, yenilendiğini veya bittiğini RevenueCat’ten öğreniriz. RevenueCat kaydettiklerini, adını ve e-posta adresini almaz.
 
 ## 9. Yasal dayanaklar (AEA ve Birleşik Krallık) {#legal-bases}
 
@@ -106,6 +111,7 @@ Uygulamanın nasıl kullanıldığını görmek ve hataları düzeltmek için uy
 - **Arkadaşlarla meydan okuma:** başlattığın veya katıldığın meydan okumayı sunmak için gerekenler (madde 6(1)(b)). Günlük cevabın yalnızca katılmayı seçtiğin için üyelerle paylaşılır; durdurmak için meydan okumadan ayrıl.
 - **Hesabın ve güncelleme kontrolleri:** istediğin uygulamayı sunmak için gerekenler (madde 6(1)(b)) ve onu çalışır ve güvenli tutmaktaki meşru menfaatimiz (madde 6(1)(f)).
 - **Kullanım verileri ve hata raporları:** uygulamanın nasıl kullanıldığını anlamak ve onu düzeltmekteki meşru menfaatimiz (madde 6(1)(f)). Ayarlar’dan kapatarak istediğin zaman itiraz edebilirsin.
+- **Premium:** satın aldığın aboneliği sana sunmak için gerekenler (madde 6(1)(b)) ve vergi yasalarının istediği kayıtları tutmak (madde 6(1)(c)).
 
 ## 10. Verilerin ne kadar saklandığı {#retention}
 
@@ -113,6 +119,7 @@ Uygulamanın nasıl kullanıldığını görmek ve hataları düzeltmek için uy
 - Sunucumuzdaki hesabın ve kayıtları: sen silene kadar.
 - Yedekler: bir sorun olursa kayıtların kurtarılabilsin diye sunucudaki veritabanının her gün bir kopyasını alırız. Her kopya 30 gün içinde silinir; sildiklerin de o zamana kadar hepsinden kalkmış olur.
 - Kullanım verileri ve hata raporları: en fazla bir yıl.
+- Premium satın alımları: RevenueCat bunları hesap kimliğinle, hesabını sildikten sonra da saklar. Orada da silinmesi için **support@auratics.app** adresine yaz.
 - Expo, Apple ve Google aldıkları verileri kendi politikalarına göre saklar.
 
 ## 11. Verilerini silme {#deleting}
@@ -120,6 +127,7 @@ Uygulamanın nasıl kullanıldığını görmek ve hataları düzeltmek için uy
 - **Bugünkü cevap:** ana ekranda **Değiştir**’e dokun.
 - **Hesabın ve onunla saklanan her şey:** Ayarlar → **Hesabı sil**. Hesap ve bütün kayıtlar sunucumuzdan ve telefondan hemen silinir. Apple ile giriş yaptıysan uygulamanın Apple kimliğine erişimi de sona erer. Yedeklerimizdeki kopyalar 30 gün içinde kalkar (10. bölüm).
 - **Kullanım verileri:** hesabını silmek gönderimi durdurur ve daha önce gönderilenler artık bir hesaba bağlı olmaz. 10. bölümdeki süreden önce silinmesini istersen bize yaz, mümkünse hesabı silmeden önce.
+- **Premium:** hesabını silmek aboneliği iptal etmez. Aboneliği App Store veya Google Play hesabından iptal et.
 - **Uygulama olmadan:** hesabının e-posta adresinden **support@auratics.app** adresine yaz; hesabını 30 gün içinde sileriz.
 
 Adım adım: [Verilerini silme](delete-account)

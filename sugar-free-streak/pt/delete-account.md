@@ -17,6 +17,9 @@ Sugar**), um app da **auratics**.
 
 Sua conta e todos os registros guardados com ela são apagados na hora do nosso servidor e do celular.
 
+**Se você tem Premium,** cancele também a assinatura na sua conta da App Store ou do Google Play. Excluir sua conta não
+a cancela.
+
 ## Sem o app
 
 Escreva para **support@auratics.app** do e-mail da sua conta, com o assunto “Excluir minha conta”. Nós excluímos sua
@@ -36,6 +39,10 @@ Nada em nosso servidor. Os dados de uso que o app enviou antes (quais telas fora
 nosso provedor de análise por até um ano, sob o identificador de uma conta que não existe mais. Escreva para nós, se possível
 antes de excluir a conta, e apagamos antes disso. Veja a
 [seção 7 da Política de privacidade](privacy-policy#usage-data).
+
+Se você comprou o Premium, o registro da compra continua com a Apple ou o Google e com a RevenueCat, que cuida da
+assinatura para nós, sob o identificador da conta excluída. Escreva para nós para que ele também seja apagado na
+RevenueCat.
 
 Fazemos uma cópia de segurança diária do banco de dados para o caso de algo dar errado, e cada uma é apagada em até 30 dias.
 Até lá, seus dados também já sumiram das cópias.

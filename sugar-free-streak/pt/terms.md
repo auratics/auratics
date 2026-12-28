@@ -15,7 +15,28 @@ país diga outra coisa.
 
 ## O app
 
-O Dias Sem Açúcar ajuda você a acompanhar os dias sem açúcar. É grátis e não tem anúncios.
+O Dias Sem Açúcar ajuda você a acompanhar os dias sem açúcar. É grátis e não tem anúncios. O Premium é opcional.
+
+## Premium
+
+A partir da versão 2.1.0, tudo fica liberado nos primeiros 7 dias, sem pagamento. Depois, o plano grátis mantém a
+pergunta diária, sua sequência, uma regra, o calendário e as estatísticas do mês atual e o timer. O Premium acrescenta
+todos os meses, seu melhor e seu pior dia da semana, tudo o que tenta você, até 5 regras e a linha do tempo completa do
+seu corpo, com 100 dias.
+
+- **Planos.** O Premium é uma assinatura mensal ou anual, vendida pela App Store ou pelo Google Play. O app mostra o
+  preço na sua moeda antes da compra, e o pagamento é cobrado na sua conta da loja.
+- **Os primeiros 7 dias** não são uma assinatura. Eles terminam sozinhos e nada é cobrado.
+- **Renovação.** A assinatura é renovada automaticamente pelo mesmo preço e pelo mesmo período até você cancelar, pelo
+  menos 24 horas antes do fim do período atual, nos ajustes da sua conta da loja. Você mantém o Premium até o fim do
+  período que pagou.
+- **Quando o Premium termina,** seus dias e suas regras são mantidos, não apagados. O que o plano grátis não inclui é
+  liberado de novo se você voltar.
+- **Apagar o app ou excluir sua conta não cancela a assinatura.** Cancele na sua conta da loja.
+- **Reembolsos** são tratados pela App Store ou pelo Google Play, segundo as regras deles. Seus direitos de consumidor
+  onde você mora continuam os mesmos.
+
+Você pode restaurar uma compra na tela do Premium.
 
 ## Não é orientação médica
 
@@ -46,7 +67,8 @@ pelo suporte dele.
 
 ## Encerramento
 
-Você pode parar de usar o app e excluir seus dados a qualquer momento em Ajustes.
+Você pode parar de usar o app e excluir seus dados a qualquer momento em Ajustes. Se você tem Premium,
+cancele também a assinatura na sua conta da loja.
 
 ## Mudanças
 

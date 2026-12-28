@@ -29,7 +29,15 @@ Não. Ela é contada à parte, para você ver quantas já venceu.
 Sim. Seus registros ficam com sua conta, então entre da mesma forma no celular novo.
 
 **É grátis?**
-Sim. O Dias Sem Açúcar é grátis e não tem anúncios.
+Sim. A pergunta diária, sua sequência, uma regra, o calendário e as estatísticas deste mês e o timer são grátis e sem anúncios. A partir da versão 2.1, tudo fica liberado nos seus primeiros 7 dias. Depois, uma assinatura Premium opcional, mensal ou anual, acrescenta todos os meses, seu melhor e pior dia, até 5 regras e a linha do tempo completa do seu corpo.
+
+**Como cancelo o Premium?**
+No iPhone: Ajustes → seu nome → Assinaturas. No Android: Google Play → sua foto → Pagamentos e assinaturas. Você mantém o
+Premium até o período terminar.
+
+**Paguei, mas não vejo o Premium.**
+Entre com a conta com que você comprou, abra Ajustes → Premium e toque em **Restaurar compra**. Se não resolver,
+escreva para nós.
 
 **O app ou a loja mostram “Sugar Free Streak”.**
 É o mesmo app. Dias Sem Açúcar é o nome dele em português.

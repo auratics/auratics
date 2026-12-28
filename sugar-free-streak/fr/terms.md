@@ -14,7 +14,24 @@ foi, sauf si la loi de ton pays en dispose autrement.
 
 ## L’app
 
-Jours Sans Sucre t’aide à suivre tes jours sans sucre. L’app est gratuite et sans publicité.
+Jours Sans Sucre t’aide à suivre tes jours sans sucre. L’app est gratuite et sans publicité. Premium est en option.
+
+## Premium
+
+À partir de la version 2.1.0, tout est ouvert pendant les 7 premiers jours, sans rien payer. Ensuite, la formule gratuite garde la question du soir, ta série, une
+règle, le calendrier et les stats du mois en cours et le minuteur contre les envies. Premium ajoute tous les mois, ton meilleur et ton pire jour de la semaine, tout
+ce qui te tente, jusqu’à 5 règles et toute la chronologie de ton corps, sur 100 jours.
+
+- **Offres.** Premium est un abonnement mensuel ou annuel, vendu sur l’App Store ou Google Play. L’app affiche le prix dans ta devise avant l’achat, et le paiement est
+  débité sur ton compte du store.
+- **Les 7 premiers jours** ne sont pas un abonnement. Ils se terminent d’eux-mêmes et rien n’est débité.
+- **Renouvellement.** L’abonnement se renouvelle automatiquement, au même prix et pour la même durée, jusqu’à ce que tu l’annules dans les réglages de ton compte du
+  store, au moins 24 heures avant la fin de la période en cours. Tu gardes Premium jusqu’à la fin de la période payée.
+- **Quand Premium se termine,** tes jours et tes règles sont conservés, pas supprimés. Ce que la formule gratuite n’inclut pas s’ouvre de nouveau si tu reviens.
+- **Supprimer l’app ou ton compte n’annule pas l’abonnement.** Annule-le dans ton compte du store.
+- **Les remboursements** sont gérés par l’App Store ou Google Play, selon leurs règles. Tes droits de consommateur là où tu vis restent les mêmes.
+
+Tu peux restaurer un achat sur l’écran Premium.
 
 ## Pas un avis médical
 
@@ -41,7 +58,8 @@ Pour les apps de l’App Store, la licence standard d’Apple s’applique en pl
 
 ## Fin
 
-Tu peux arrêter d’utiliser l’app et supprimer tes données à tout moment dans les Réglages.
+Tu peux arrêter d’utiliser l’app et supprimer tes données à tout moment dans les Réglages. Si tu as Premium, annule aussi l’abonnement dans
+ton compte du store.
 
 ## Modifications
 

@@ -28,7 +28,13 @@ Non. C’est compté à part, pour que tu voies combien tu en as surmonté.
 Oui. Tes notes sont liées à ton compte : connecte-toi de la même façon sur le nouveau téléphone.
 
 **Est-ce gratuit ?**
-Oui. Jours Sans Sucre est gratuit et sans publicité.
+Oui. La question du soir, ta série, une règle, le calendrier et les stats du mois en cours et le minuteur sont gratuits et sans publicité. À partir de la version 2.1, tout est ouvert pendant tes 7 premiers jours. Ensuite, un abonnement Premium facultatif, mensuel ou annuel, ajoute tous les mois, ton meilleur et ton pire jour, jusqu’à 5 règles et toute la chronologie de ton corps.
+
+**Comment annuler Premium ?**
+Sur iPhone : Réglages → ton nom → Abonnements. Sur Android : Google Play → ta photo → Paiements et abonnements. Tu gardes Premium jusqu’à la fin de la période.
+
+**J’ai payé, mais je ne vois pas Premium.**
+Connecte-toi avec le compte utilisé pour l’achat, ouvre Réglages → Premium et touche **Restaurer l’achat**. Si ça ne marche pas, écris-nous.
 
 **L’app ou le store affichent « Sugar Free Streak ».**
 C’est la même app. Jours Sans Sucre est son nom en français.

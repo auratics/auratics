@@ -17,7 +17,33 @@ Turkish and **砂糖断ちデイズ** in Japanese.
 ## The app
 
 Sugar Free Streak helps you keep track of days without sugar. It is free to
-use, with no ads.
+use, with no ads. Premium is optional.
+
+## Premium
+
+From version 2.1.0 on, everything in the app is open for the first 7 days, with
+no payment. After that the free plan keeps the daily question, your streak, one
+rule, the calendar and stats of the current month, and the craving timer.
+Premium adds every month, your best and worst day of the week, everything that
+tempts you, up to 5 rules and the full 100-day body timeline.
+
+- **Plans.** Premium is a subscription, by the month or by the year, sold
+  through the App Store or Google Play. The app shows the price in your
+  currency before you buy, and the payment is charged to your store account.
+- **The first 7 days** are not a subscription. They end by themselves and
+  nothing is charged.
+- **Renewal.** The subscription renews automatically at the same price and for
+  the same period until you cancel, at least 24 hours before the current period
+  ends, in your store account’s settings. You keep Premium until the end of the
+  period you paid for.
+- **When Premium ends,** your days and rules are kept, not deleted. What the
+  free plan leaves out opens again if you come back.
+- **Deleting the app or your account does not cancel the subscription.** Cancel
+  it in your store account.
+- **Refunds** are handled by the App Store or Google Play, under their rules.
+  Your rights as a consumer where you live stay the same.
+
+You can restore a purchase on the Premium screen.
 
 ## Not medical advice
 
@@ -52,6 +78,7 @@ terms, and Apple is not responsible for the app or its support.
 ## Ending
 
 You can stop using the app and delete your data at any time in Settings.
+If you have Premium, cancel the subscription in your store account too.
 
 ## Changes
 

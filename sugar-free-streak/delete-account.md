@@ -22,6 +22,9 @@ Turkish and **砂糖断ちデイズ** in Japanese.
 Your account and every log stored with it are deleted from our server and
 from the phone right away.
 
+**If you have Premium,** cancel the subscription in your App Store or Google
+Play account as well. Deleting your account does not cancel it.
+
 ## Without the app
 
 Email **support@auratics.app** from your account's email address, with the
@@ -44,6 +47,10 @@ used, never your answers) stays with our analytics provider for up to one
 year, under the ID of an account that no longer exists. Write to us, if
 possible before you delete the account, and we delete it earlier. See
 [section 7 of the Privacy Policy](privacy-policy#7-usage-data-and-error-reports).
+
+If you bought Premium, the record of the purchase stays with Apple or Google and
+with RevenueCat, which runs the subscription for us, under the ID of the deleted
+account. Write to us to have it deleted at RevenueCat too.
 
 We take a daily backup of the database in case
 something goes wrong, and each one is deleted within 30 days, so your data is

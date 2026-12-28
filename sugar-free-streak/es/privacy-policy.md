@@ -23,7 +23,7 @@ difieren, vale la versión en inglés, salvo que la ley de tu país diga otra co
 - Lo que registras se guarda con tu cuenta en nuestro servidor en la Unión
   Europea, para que lo recuperes en un teléfono nuevo.
 - No hay anuncios y no vendemos tus datos.
-- Las versiones posteriores a la 2.1.0 envían datos de uso e informes de
+- Desde la versión 2.1.0, la app envía datos de uso e informes de
   errores, nunca lo que registras. Puedes desactivarlo en Ajustes (sección 7).
 
 ---
@@ -73,6 +73,10 @@ elegiste y la duración de tu reto.
 También guardamos con tu cuenta el idioma de la app, si el recordatorio diario
 está activado y a qué hora, y la zona horaria de tu teléfono.
 
+Desde la versión 2.1.0 guardamos también cuándo empezaron tus primeros días gratis y
+si la app ya te mostró el resumen de tu primera semana, para que nada de eso empiece
+de nuevo en otro teléfono.
+
 **Para qué:** tus registros, solo para conservar una copia y mostrar la misma
 racha en cada teléfono en el que inicias sesión. El idioma sirve para que los
 correos con un código te lleguen en él, y el recordatorio para que un teléfono
@@ -121,8 +125,8 @@ Puedes desactivarla en Ajustes o en los ajustes de tu teléfono.
 
 ## 7. Datos de uso e informes de errores {#usage-data}
 
-Esto se aplica a las versiones de la app posteriores a la 2.1.0. Las anteriores
-no envían nada de esto.
+Esto se aplica desde la versión 2.1.0 de la app. Las anteriores no envían nada de
+esto.
 
 Para ver cómo se usa la app y corregir errores, la app envía datos de uso a
 PostHog, una empresa de EE. UU. que los guarda para nosotros en la Unión Europea.
@@ -153,11 +157,16 @@ de enviarlos y funciona igual sin ellos.
 | Supabase, Inc. | Tu cuenta y tus registros; los retos con amigos si te unes a uno; comprobar si hace falta una versión más nueva de la app | Lo descrito en las secciones 2, 3 y 4 | Alemania (Fráncfort) |
 | PostHog, Inc. | Datos de uso e informes de errores, salvo que los desactives | Lo descrito en la sección 7 | Alemania (Fráncfort) |
 | Expo (650 Industries, Inc.) | Descargar actualizaciones de la app | Tipo de dispositivo, versión de la app y un identificador de instalación aleatorio | Estados Unidos |
-| Apple o Google | Instalar la app, mostrar notificaciones e iniciar sesión con Apple o Google si lo eliges | Lo descrito en la sección 2 y en sus propias políticas | Estados Unidos |
+| Apple o Google | Instalar la app, mostrar notificaciones, iniciar sesión con Apple o Google si lo eliges y vender Premium | Lo descrito en la sección 2 y en sus propias políticas | Estados Unidos |
+| RevenueCat, Inc. | Desde la versión 2.1.0: mostrar los planes Premium y saber si tu cuenta tiene Premium | El identificador de tu cuenta, tus compras de Premium y su estado, y datos básicos del dispositivo como el sistema y su versión, la versión de la app, el idioma y el país de tu tienda | Estados Unidos |
 
 Como en cualquier solicitud por internet, cada proveedor recibe también tu
 dirección IP. Ninguno recibe tus respuestas diarias ni lo que comiste, excepto
 Supabase.
+
+**Si compras Premium,** pagas a Apple o a Google. Nunca vemos tu tarjeta ni tus datos de
+pago. RevenueCat nos dice qué plan tiene tu cuenta y cuándo empezó, se renueva o termina.
+RevenueCat no recibe nada de lo que registras, ni tu nombre ni tu correo.
 
 ## 9. Bases legales (EEE y Reino Unido) {#legal-bases}
 
@@ -173,6 +182,8 @@ Supabase.
 - **Datos de uso e informes de errores:** nuestro interés legítimo en entender cómo se
   usa la app y corregirla (artículo 6.1.f). Puedes oponerte en cualquier momento
   desactivándolos en Ajustes.
+- **Premium:** lo necesario para darte la suscripción que compraste (artículo 6.1.b) y para
+  conservar los registros que exige la ley fiscal (artículo 6.1.c).
 
 ## 10. Cuánto tiempo se guardan los datos {#retention}
 
@@ -182,6 +193,8 @@ Supabase.
   poder recuperar tus registros si algo falla. Cada copia se borra en un plazo de 30
   días, y para entonces lo que eliminas ha desaparecido de todas.
 - Datos de uso e informes de errores: hasta un año.
+- Compras de Premium: RevenueCat las guarda con el identificador de tu cuenta, también después
+  de que la elimines. Escribe a **support@auratics.app** para que se borren allí.
 - Expo, Apple y Google guardan los datos que reciben según sus propias políticas.
 
 ## 11. Eliminar tus datos {#deleting}
@@ -194,6 +207,8 @@ Supabase.
 - **Datos de uso:** al eliminar tu cuenta dejan de enviarse, y lo ya enviado deja de
   estar ligado a una cuenta. Para que se borren antes de lo que dice la sección 10,
   escríbenos, si puede ser antes de eliminar la cuenta.
+- **Premium:** eliminar tu cuenta no cancela la suscripción. Cancélala en tu cuenta del App
+  Store o de Google Play.
 - **Sin la app:** escribe a **support@auratics.app** desde el correo de tu cuenta y la
   eliminamos en un plazo de 30 días.
 

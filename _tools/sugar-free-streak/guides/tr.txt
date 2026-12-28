@@ -200,7 +200,7 @@ ABD puanı
 Son iPhone güncellemesi
 [Şekersiz Günler](1) (bizimki, Sugar Free Streak)
 Günde tek soru, kendi kuralın, takvim, seni en çok ne çekiyor, tatlı isteği sayacı
-Yok. Ücretsiz, reklamsız
+Ücretsiz, reklamsız. 2.1 sürümünden itibaren isteğe bağlı Premium: 7 ücretsiz günden sonra aylık $3.49 ya da yıllık $19.49
 Henüz puan yok
 Her alışkanlık
 Sade bir gün sayacı
@@ -227,7 +227,7 @@ Bir dakikada nasıl seçersin
 Hangisini kullanırsan kullan, kural uygulamadan daha önemli. [30 günlük planımız](1) hepsiyle ya da kâğıtla çalışır.
 Sorular
 Şekeri bırakmak için en iyi ücretsiz uygulama hangisi?
-Bizim yaptığımız Şekersiz Günler tamamen ücretsiz: reklam yok, satın alınacak bir şey yok. Günde tek soru, takvim, istatistikler ve tatlı isteği sayacı var. Buradaki diğer yedi uygulama ücretsiz indiriliyor ve ek özellik satıyor.
+Bizim yaptığımız Şekersiz Günler’de reklam yok; günlük soru, seri, bir kural, bu ayın takvimi ve istatistikleri ile tatlı isteği sayacı ücretsiz. 2.1 sürümünden itibaren isteğe bağlı Premium bütün geçmişini ve daha çok kuralı ekler. Buradaki diğer yedi uygulama ücretsiz indiriliyor ve ek özellik satıyor.
 Yemeğimde ne kadar şeker olduğunu hangi uygulama söyler?
 Foodnoms, her besin için hedefleri olan tam bir yemek günlüğü. Sugarfree ve No Sugar Challenge yapay zekâlı bir tarayıcı sunuyor. Şekersiz Günler gram saymıyor.
 Şekeri bırakmak için uygulama şart mı?

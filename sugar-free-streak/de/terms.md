@@ -16,7 +16,28 @@ Abweichungen gilt die englische Fassung, soweit das Recht deines Landes nichts a
 ## Die App
 
 Zuckerfreie Tage hilft dir, den Überblick über deine Tage ohne Zucker zu behalten. Sie ist kostenlos und
-ohne Werbung.
+ohne Werbung. Premium ist freiwillig.
+
+## Premium
+
+Ab Version 2.1.0 ist in den ersten 7 Tagen alles offen, ohne Zahlung. Danach bleiben im kostenlosen Plan die
+tägliche Frage, deine Serie, eine Regel, Kalender und Statistik des laufenden Monats und der
+Heißhunger-Timer. Premium bietet zusätzlich alle Monate, deinen besten und schwersten Wochentag, alles, was
+dich verführt, bis zu 5 Regeln und die ganze 100-Tage-Zeitleiste für deinen Körper.
+
+- **Pläne.** Premium ist ein Monats- oder Jahresabo, das über den App Store oder Google Play verkauft wird.
+  Die App zeigt dir vor dem Kauf den Preis in deiner Währung, und die Zahlung läuft über dein Store-Konto.
+- **Die ersten 7 Tage** sind kein Abo. Sie enden von selbst, und es wird nichts abgebucht.
+- **Verlängerung.** Das Abo verlängert sich automatisch zum gleichen Preis und um den gleichen Zeitraum, bis
+  du es in den Einstellungen deines Store-Kontos kündigst, spätestens 24 Stunden vor Ende des laufenden
+  Zeitraums. Premium bleibt dir bis zum Ende des bezahlten Zeitraums.
+- **Wenn Premium endet,** bleiben deine Tage und Regeln erhalten und werden nicht gelöscht. Was der kostenlose
+  Plan nicht enthält, ist wieder offen, wenn du zurückkommst.
+- **Das Löschen der App oder deines Kontos kündigt das Abo nicht.** Kündige es in deinem Store-Konto.
+- **Erstattungen** regeln der App Store oder Google Play nach ihren eigenen Regeln. Deine Rechte als
+  Verbraucherin oder Verbraucher an deinem Wohnort bleiben unberührt.
+
+Einen Kauf kannst du auf dem Premium-Bildschirm wiederherstellen.
 
 ## Keine medizinische Beratung
 
@@ -50,6 +71,7 @@ die App oder ihren Support verantwortlich.
 ## Beenden
 
 Du kannst jederzeit aufhören, die App zu nutzen, und deine Daten in den Einstellungen löschen.
+Wenn du Premium hast, kündige auch das Abo in deinem Store-Konto.
 
 ## Änderungen
 
