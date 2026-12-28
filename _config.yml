@@ -53,6 +53,9 @@ defaults:
   # The Spanish download link for the Spanish accounts: redirects only.
   - scope: { path: "sin-azucar" }
     values: { sitemap: false }
+  # The same for the Japanese accounts.
+  - scope: { path: "satodachi" }
+    values: { sitemap: false }
   # The cancelled app: its pages stay up for the stores.
   - scope: { path: "portfoy-takip" }
     values: { sitemap: false }
