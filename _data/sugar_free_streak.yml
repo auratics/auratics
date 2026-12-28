@@ -1,0 +1,9 @@
+# The words around Sugar Free Streak's legal and support pages, per language.
+# _layouts/sugar-free-streak.html reads them; a page picks one with `lang`.
+en: { name: Sugar Free Streak, self: English, home: Home, privacy: Privacy policy, terms: Terms of use, support: Support, delete: Delete your data, language: Language }
+es: { name: Racha Sin Azúcar, self: Español, home: Inicio, privacy: Política de privacidad, terms: Términos de uso, support: Ayuda, delete: Eliminar tus datos, language: Idioma }
+de: { name: Zuckerfreie Tage, self: Deutsch, home: Startseite, privacy: Datenschutz, terms: Nutzungsbedingungen, support: Support, delete: Daten löschen, language: Sprache }
+pt: { name: Dias Sem Açúcar, self: Português, home: Início, privacy: Política de privacidade, terms: Termos de uso, support: Suporte, delete: Excluir seus dados, language: Idioma }
+fr: { name: Jours Sans Sucre, self: Français, home: Accueil, privacy: Politique de confidentialité, terms: Conditions d’utilisation, support: Aide, delete: Supprimer tes données, language: Langue }
+tr: { name: Şekersiz Günler, self: Türkçe, home: Ana sayfa, privacy: Gizlilik politikası, terms: Kullanım koşulları, support: Destek, delete: Verilerini silme, language: Dil }
+ja: { name: 砂糖断ちデイズ, self: 日本語, home: ホーム, privacy: プライバシーポリシー, terms: 利用規約, support: サポート, delete: データの削除, language: 言語 }

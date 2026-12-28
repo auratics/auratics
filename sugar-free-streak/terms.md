@@ -5,11 +5,14 @@ title: Terms of Use
 
 # Sugar Free Streak Terms of Use
 
-Last updated: 26 December 2026
+Last updated: 28 December 2026
 
 These terms apply to the **Sugar Free Streak: Quit Sugar** app, published on
 the App Store and Google Play by **auratics**. By using the app you agree to
-them.
+them. In other languages the same app is called
+**Racha Sin Azúcar** in Spanish, **Zuckerfreie Tage** in German, **Dias Sem
+Açúcar** in Portuguese, **Jours Sans Sucre** in French, **Şekersiz Günler** in
+Turkish and **砂糖断ちデイズ** in Japanese.
 
 ## The app
 

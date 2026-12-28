@@ -33,6 +33,12 @@ phone.
 **Is it free?**
 Yes. Sugar Free Streak is free, with no ads.
 
+**The app has a different name on my phone or in the store.**
+It is the same app. It is called
+**Racha Sin Azúcar** in Spanish, **Zuckerfreie Tage** in German, **Dias Sem
+Açúcar** in Portuguese, **Jours Sans Sucre** in French, **Şekersiz Günler** in
+Turkish and **砂糖断ちデイズ** in Japanese.
+
 **The verification code did not arrive.**
 Look in your spam or junk folder, and check that the address on the screen is
 right. You can ask for a new code there after a minute.

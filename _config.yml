@@ -38,6 +38,21 @@ defaults:
     values: { sitemap: false }
   - scope: { path: "sugar-free-streak/delete-account.md" }
     values: { sitemap: false }
+  - scope: { path: "sugar-free-streak/es/delete-account.md" }
+    values: { sitemap: false }
+  - scope: { path: "sugar-free-streak/de/delete-account.md" }
+    values: { sitemap: false }
+  - scope: { path: "sugar-free-streak/pt/delete-account.md" }
+    values: { sitemap: false }
+  - scope: { path: "sugar-free-streak/fr/delete-account.md" }
+    values: { sitemap: false }
+  - scope: { path: "sugar-free-streak/tr/delete-account.md" }
+    values: { sitemap: false }
+  - scope: { path: "sugar-free-streak/ja/delete-account.md" }
+    values: { sitemap: false }
+  # The Spanish download link for the Spanish accounts: redirects only.
+  - scope: { path: "sin-azucar" }
+    values: { sitemap: false }
   # The cancelled app: its pages stay up for the stores.
   - scope: { path: "portfoy-takip" }
     values: { sitemap: false }

@@ -1,0 +1,381 @@
+{
+ "slugs": {
+  "es": {
+   "what": "que-pasa-cuando-dejas-el-azucar",
+   "cravings": "cuanto-duran-los-antojos-de-azucar",
+   "month": "30-dias-sin-azucar",
+   "apps": "apps-para-dejar-el-azucar"
+  },
+  "de": {
+   "what": "was-passiert-ohne-zucker",
+   "cravings": "wie-lange-dauert-heisshunger",
+   "month": "30-tage-ohne-zucker",
+   "apps": "zuckerfrei-apps-im-vergleich"
+  },
+  "pt": {
+   "what": "o-que-acontece-sem-acucar",
+   "cravings": "quanto-tempo-dura-a-vontade-de-doce",
+   "month": "30-dias-sem-acucar",
+   "apps": "apps-para-parar-com-o-acucar"
+  },
+  "fr": {
+   "what": "que-se-passe-t-il-sans-sucre",
+   "cravings": "combien-de-temps-dure-une-envie-de-sucre",
+   "month": "30-jours-sans-sucre",
+   "apps": "applis-pour-arreter-le-sucre"
+  },
+  "tr": {
+   "what": "sekeri-birakinca-ne-olur",
+   "cravings": "tatli-krizi-ne-kadar-surer",
+   "month": "30-gun-sekersiz",
+   "apps": "sekeri-birakma-uygulamalari"
+  },
+  "ja": {
+   "what": "what-happens-when-you-quit-sugar",
+   "cravings": "how-long-do-sugar-cravings-last",
+   "month": "30-days-without-sugar",
+   "apps": "quit-sugar-apps"
+  }
+ },
+ "sources": {
+  "World Health Organization: sugars guideline": {
+   "es": "Organización Mundial de la Salud: directriz sobre azúcares",
+   "de": "Weltgesundheitsorganisation: Leitlinie zu Zucker",
+   "pt": "Organização Mundial da Saúde: diretriz sobre açúcares",
+   "fr": "Organisation mondiale de la santé : directive sur les sucres",
+   "tr": "Dünya Sağlık Örgütü: şeker kılavuzu",
+   "ja": "世界保健機関（WHO）：糖類の指針"
+  },
+  "American Heart Association: added sugars": {
+   "es": "American Heart Association: azúcares añadidos",
+   "de": "American Heart Association: zugesetzter Zucker",
+   "pt": "American Heart Association: açúcares adicionados",
+   "fr": "American Heart Association : sucres ajoutés",
+   "tr": "American Heart Association: ilave şeker",
+   "ja": "米国心臓協会（AHA）：添加糖"
+  },
+  "FDA: added sugars on the Nutrition Facts label": {
+   "es": "FDA: azúcares añadidos en la etiqueta nutricional",
+   "de": "FDA: zugesetzter Zucker auf dem US-Nährwertetikett",
+   "pt": "FDA: açúcares adicionados no rótulo nutricional dos EUA",
+   "fr": "FDA : sucres ajoutés sur l’étiquette nutritionnelle américaine",
+   "tr": "FDA: ABD besin etiketinde ilave şeker",
+   "ja": "米国食品医薬品局（FDA）：栄養成分表示の添加糖"
+  },
+  "Harvard, The Nutrition Source: carbohydrates and blood sugar": {
+   "es": "Harvard, The Nutrition Source: carbohidratos y glucosa en sangre",
+   "de": "Harvard, The Nutrition Source: Kohlenhydrate und Blutzucker",
+   "pt": "Harvard, The Nutrition Source: carboidratos e açúcar no sangue",
+   "fr": "Harvard, The Nutrition Source : glucides et glycémie",
+   "tr": "Harvard, The Nutrition Source: karbonhidratlar ve kan şekeri",
+   "ja": "ハーバード大学 The Nutrition Source：炭水化物と血糖値"
+  },
+  "A 2018 review in the British Journal of Sports Medicine": {
+   "es": "Una revisión de 2018 en el British Journal of Sports Medicine",
+   "de": "Eine Übersichtsarbeit von 2018 im British Journal of Sports Medicine",
+   "pt": "Uma revisão de 2018 no British Journal of Sports Medicine",
+   "fr": "Une revue de 2018 dans le British Journal of Sports Medicine",
+   "tr": "British Journal of Sports Medicine’de 2018 tarihli bir derleme",
+   "ja": "British Journal of Sports Medicine 掲載の2018年のレビュー"
+  }
+ },
+ "es": {
+  "html": "es",
+  "locale": "es_ES",
+  "name": "Racha Sin Azúcar",
+  "get": "Descargar la app",
+  "about": "Una app para dejar el azúcar con una pregunta cada noche: tu propia regla, una racha sin azúcar, un calendario, estadísticas y un temporizador para los antojos.",
+  "date": "Por auratics, creadores de Racha Sin Azúcar. Actualizado el <time datetime=\"2026-12-28\">28 de diciembre de 2026</time>",
+  "next": "Sigue leyendo",
+  "sources": "Fuentes (en inglés)",
+  "medical": "Esta página ofrece información general, no consejo médico. Si tienes diabetes, tomas medicamentos que bajan la glucosa, estás embarazada o has tenido un trastorno alimentario, habla con tu médico antes de cambiar tu alimentación.",
+  "makers": "Creamos Racha Sin Azúcar (Sugar Free Streak), una app para dejar el azúcar. ¿Has visto un error? Escribe a support@auratics.app.",
+  "cta": "Empieza esta noche. <em>Cuenta los días.</em>",
+  "free": "Racha Sin Azúcar es gratis en iPhone y Android. En la tienda puede aparecer todavía como Sugar Free Streak.",
+  "home": "Inicio",
+  "privacy": "Política de privacidad",
+  "terms": "Términos de uso",
+  "support": "Ayuda",
+  "appstore": "Descárgalo en el App Store",
+  "play": "Disponible en Google Play",
+  "what": "Qué pasa cuando dejas el azúcar",
+  "cravings": "Cuánto duran los antojos de azúcar",
+  "month": "30 días sin azúcar",
+  "apps": "Comparativa de apps para dejar el azúcar",
+  "auto": {
+   "sugar": "Azúcar",
+   "decimal": ".",
+   "thousands": ",",
+   "date": "{d} {m} {y}",
+   "months": [
+    "jun",
+    "jul",
+    "sept",
+    "dic"
+   ],
+   "prices": {
+    "From ": "Desde ",
+    " a month": " al mes",
+    " a year": " al año",
+    " a week": " a la semana",
+    " once for the course": " una sola vez por el curso",
+    " once": " en un solo pago",
+    " or ": " o ",
+    ", and others": " y otras opciones"
+   }
+  }
+ },
+ "de": {
+  "html": "de",
+  "locale": "de_DE",
+  "name": "Zuckerfreie Tage",
+  "get": "App holen",
+  "about": "Eine App, um mit einer Frage am Abend vom Zucker loszukommen: deine eigene Regel, eine zuckerfreie Serie, ein Kalender, Statistik und ein Heißhunger-Timer.",
+  "date": "Von auratics, den Machern von Zuckerfreie Tage. Aktualisiert am <time datetime=\"2026-12-28\">28. Dezember 2026</time>",
+  "next": "Weiterlesen",
+  "sources": "Quellen (auf Englisch)",
+  "medical": "Diese Seite bietet allgemeine Informationen und keine medizinische Beratung. Wenn du Diabetes hast, blutzuckersenkende Medikamente nimmst, schwanger bist oder eine Essstörung hattest, sprich mit deinem Arzt oder deiner Ärztin, bevor du deine Ernährung umstellst.",
+  "makers": "Wir machen Zuckerfreie Tage (Sugar Free Streak), eine App für den Verzicht auf Zucker. Fehler entdeckt? Schreib an support@auratics.app.",
+  "cta": "Fang heute Abend an. <em>Zähl die Tage.</em>",
+  "free": "Zuckerfreie Tage ist kostenlos für iPhone und Android. Im Store kann die App noch Sugar Free Streak heißen.",
+  "home": "Startseite",
+  "privacy": "Datenschutz",
+  "terms": "Nutzungsbedingungen",
+  "support": "Support",
+  "appstore": "Laden im App Store",
+  "play": "Jetzt bei Google Play",
+  "what": "Was passiert, wenn du auf Zucker verzichtest",
+  "cravings": "Wie lange Heißhunger auf Süßes dauert",
+  "month": "30 Tage ohne Zucker",
+  "apps": "Zuckerfrei-Apps im Vergleich",
+  "auto": {
+   "sugar": "Zucker",
+   "decimal": ",",
+   "thousands": ".",
+   "date": "{d}. {m} {y}",
+   "months": [
+    "Juni",
+    "Juli",
+    "Sept.",
+    "Dez."
+   ],
+   "prices": {
+    "From ": "Ab ",
+    " a month": " im Monat",
+    " a year": " im Jahr",
+    " a week": " pro Woche",
+    " once for the course": " einmalig für den Kurs",
+    " once": " einmalig",
+    " or ": " oder ",
+    ", and others": " und weitere"
+   }
+  }
+ },
+ "pt": {
+  "html": "pt-BR",
+  "locale": "pt_BR",
+  "name": "Dias Sem Açúcar",
+  "get": "Baixar o app",
+  "about": "Um app para parar com o açúcar com uma pergunta por noite: sua própria regra, uma sequência sem açúcar, um calendário, estatísticas e um timer para a vontade de doce.",
+  "date": "Por auratics, criadores do Dias Sem Açúcar. Atualizado em <time datetime=\"2026-12-28\">28 de dezembro de 2026</time>",
+  "next": "Leia também",
+  "sources": "Fontes (em inglês)",
+  "medical": "Esta página traz informações gerais, não orientação médica. Se você tem diabetes, toma remédio que baixa o açúcar no sangue, está grávida ou já teve um transtorno alimentar, fale com seu médico antes de mudar a alimentação.",
+  "makers": "Nós criamos o Dias Sem Açúcar (Sugar Free Streak), um app para parar com o açúcar. Encontrou um erro? Escreva para support@auratics.app.",
+  "cta": "Comece hoje à noite. <em>Conte os dias.</em>",
+  "free": "O Dias Sem Açúcar é grátis no iPhone e no Android. Na loja, o app ainda pode aparecer como Sugar Free Streak.",
+  "home": "Início",
+  "privacy": "Política de privacidade",
+  "terms": "Termos de uso",
+  "support": "Suporte",
+  "appstore": "Baixar na App Store",
+  "play": "Disponível no Google Play",
+  "what": "O que acontece quando você para com o açúcar",
+  "cravings": "Quanto tempo dura a vontade de doce",
+  "month": "30 dias sem açúcar",
+  "apps": "Apps para parar com o açúcar, comparados",
+  "auto": {
+   "sugar": "Açúcar",
+   "decimal": ",",
+   "thousands": ".",
+   "date": "{d} {m} {y}",
+   "months": [
+    "jun.",
+    "jul.",
+    "set.",
+    "dez."
+   ],
+   "prices": {
+    "From ": "A partir de ",
+    " a month": " por mês",
+    " a year": " por ano",
+    " a week": " por semana",
+    " once for the course": " uma única vez pelo curso",
+    " once": " em pagamento único",
+    " or ": " ou ",
+    ", and others": " e outras opções"
+   }
+  }
+ },
+ "fr": {
+  "html": "fr",
+  "locale": "fr_FR",
+  "name": "Jours Sans Sucre",
+  "get": "Obtenir l’app",
+  "about": "Une app pour arrêter le sucre avec une question chaque soir : ta propre règle, une série sans sucre, un calendrier, des stats et un minuteur contre les envies.",
+  "date": "Par auratics, créateur de Jours Sans Sucre. Mis à jour le <time datetime=\"2026-12-28\">28 décembre 2026</time>",
+  "next": "À lire ensuite",
+  "sources": "Sources (en anglais)",
+  "medical": "Cette page donne des informations générales, pas un avis médical. Si tu as du diabète, si tu prends un médicament qui fait baisser la glycémie, si tu es enceinte ou si tu as eu un trouble alimentaire, parles-en à ton médecin avant de changer ton alimentation.",
+  "makers": "Nous créons Jours Sans Sucre (Sugar Free Streak), une app pour arrêter le sucre. Tu as repéré une erreur ? Écris à support@auratics.app.",
+  "cta": "Commence ce soir. <em>Compte les jours.</em>",
+  "free": "L’app Jours Sans Sucre est gratuite sur iPhone et Android. Dans le store, elle peut encore s’appeler Sugar Free Streak.",
+  "home": "Accueil",
+  "privacy": "Politique de confidentialité",
+  "terms": "Conditions d’utilisation",
+  "support": "Aide",
+  "appstore": "Télécharger dans l’App Store",
+  "play": "Disponible sur Google Play",
+  "what": "Que se passe-t-il quand on arrête le sucre",
+  "cravings": "Combien de temps dure une envie de sucre",
+  "month": "30 jours sans sucre",
+  "apps": "Les applis pour arrêter le sucre, comparées",
+  "auto": {
+   "sugar": "Sucre",
+   "decimal": ",",
+   "thousands": " ",
+   "date": "{d} {m} {y}",
+   "months": [
+    "juin",
+    "juil.",
+    "sept.",
+    "déc."
+   ],
+   "prices": {
+    "From ": "Dès ",
+    " a month": " par mois",
+    " a year": " par an",
+    " a week": " par semaine",
+    " once for the course": " en une fois pour le parcours",
+    " once": " en une fois",
+    " or ": " ou ",
+    ", and others": " et d’autres"
+   }
+  }
+ },
+ "tr": {
+  "html": "tr",
+  "locale": "tr_TR",
+  "name": "Şekersiz Günler",
+  "get": "Uygulamayı indir",
+  "about": "Her akşam tek bir soruyla şekeri bırakma uygulaması: kendi kuralın, şekersiz serin, takvim, istatistikler ve tatlı isteği sayacı.",
+  "date": "Şekersiz Günler’in geliştiricisi auratics’ten. Güncelleme: <time datetime=\"2026-12-28\">28 Aralık 2026</time>",
+  "next": "Bunları da oku",
+  "sources": "Kaynaklar (İngilizce)",
+  "medical": "Bu sayfa genel bilgi verir, tıbbi tavsiye değildir. Diyabetin varsa, kan şekerini düşüren ilaç kullanıyorsan, hamileysen ya da yeme bozukluğu yaşadıysan beslenmeni değiştirmeden önce doktoruna danış.",
+  "makers": "Şekeri bırakma uygulaması Şekersiz Günler’i (Sugar Free Streak) biz yapıyoruz. Bir hata mı gördün? support@auratics.app adresine yaz.",
+  "cta": "Bu akşam başla. <em>Günleri say.</em>",
+  "free": "Şekersiz Günler, iPhone ve Android’de ücretsiz. Mağazada adı hâlâ Sugar Free Streak olarak görünebilir.",
+  "home": "Ana sayfa",
+  "privacy": "Gizlilik politikası",
+  "terms": "Kullanım koşulları",
+  "support": "Destek",
+  "appstore": "App Store’dan indir",
+  "play": "Google Play’den alın",
+  "what": "Şekeri bırakınca ne olur?",
+  "cravings": "Tatlı krizi ne kadar sürer?",
+  "month": "30 gün şekersiz",
+  "apps": "Şekeri bırakma uygulamaları karşılaştırması",
+  "auto": {
+   "sugar": "Şeker",
+   "decimal": ",",
+   "thousands": ".",
+   "date": "{d} {m} {y}",
+   "months": [
+    "Haz",
+    "Tem",
+    "Eyl",
+    "Ara"
+   ],
+   "prices": {
+    "$29.99–39.99 a year": "yıllık $29.99–39.99",
+    "$19.99–39.99 a year": "yıllık $19.99–39.99",
+    "From $5.99 a month": "Aylık $5.99’dan başlar",
+    "$2.99–7.99 a month": "Aylık $2.99–7.99",
+    "$5.99 a month": "Aylık $5.99",
+    "$6.49 a month": "Aylık $6.49",
+    "$4.49 a month": "Aylık $4.49",
+    "$14.99 a month": "aylık $14.99",
+    "$6.99 a month": "Aylık $6.99",
+    "$6.99 a week": "Haftalık $6.99",
+    "$17.99–29.99 a year": "yıllık $17.99–29.99",
+    "$39.99 a year": "yıllık $39.99",
+    "$26.99 a year": "yıllık $26.99",
+    "$29.99 a year": "yıllık $29.99",
+    "$29.99 once for the course": "kurs için tek seferlik $29.99",
+    "$49.99 once": "tek seferlik $49.99",
+    "$89.99 once": "tek seferlik $89.99",
+    " or ": " ya da ",
+    ", and others": " ve başka seçenekler"
+   }
+  }
+ },
+ "ja": {
+  "html": "ja",
+  "locale": "ja_JP",
+  "name": "砂糖断ちデイズ",
+  "get": "アプリを入手",
+  "about": "毎晩ひとつの質問で甘いものをやめるアプリ。マイルール、連続記録、カレンダー、統計、食べたい気持ちをやりすごすタイマー付き。",
+  "date": "砂糖断ちデイズの開発元 auratics　<time datetime=\"2026-12-28\">2026年12月28日</time>更新",
+  "next": "あわせて読みたい",
+  "sources": "出典（英語）",
+  "medical": "このページは一般的な情報であり、医学的なアドバイスではありません。糖尿病の方、血糖値を下げる薬を飲んでいる方、妊娠中の方、摂食障害の経験がある方は、食生活を変える前に医師にご相談ください。",
+  "makers": "私たちは、甘いものをやめるためのアプリ「砂糖断ちデイズ（Sugar Free Streak）」を開発しています。間違いを見つけたら support@auratics.app までお知らせください。",
+  "cta": "今夜から始めよう。<em>日数を数えよう。</em>",
+  "free": "iPhoneでもAndroidでも無料で使えます。ストアではまだSugar Free Streakと表示されることがあります。",
+  "home": "ホーム",
+  "privacy": "プライバシーポリシー",
+  "terms": "利用規約",
+  "support": "サポート",
+  "appstore": "App Storeからダウンロード",
+  "play": "Google Playで手に入れよう",
+  "what": "砂糖をやめると体はどうなる？",
+  "cravings": "甘いものが食べたい気持ちはどれくらい続く？",
+  "month": "30日間の砂糖断ち",
+  "apps": "砂糖断ちアプリの比較",
+  "auto": {
+   "sugar": "砂糖",
+   "decimal": ".",
+   "thousands": ",",
+   "date": "{y}年{m}{d}日",
+   "months": [
+    "6月",
+    "7月",
+    "9月",
+    "12月"
+   ],
+   "prices": {
+    "From $5.99 a month": "月額$5.99から",
+    "$2.99–7.99 a month": "月額$2.99〜7.99",
+    "$17.99–29.99 a year": "年額$17.99〜29.99",
+    "$29.99–39.99 a year": "年額$29.99〜39.99",
+    "$19.99–39.99 a year": "年額$19.99〜39.99",
+    "$14.99 a month": "月額$14.99",
+    "$5.99 a month": "月額$5.99",
+    "$6.49 a month": "月額$6.49",
+    "$4.49 a month": "月額$4.49",
+    "$6.99 a month": "月額$6.99",
+    "$6.99 a week": "週額$6.99",
+    "$39.99 a year": "年額$39.99",
+    "$26.99 a year": "年額$26.99",
+    "$29.99 a year": "年額$29.99",
+    "$29.99 once for the course": "コースは買い切り$29.99",
+    "$49.99 once": "買い切り$49.99",
+    "$89.99 once": "買い切り$89.99",
+    " or ": "、または",
+    ", and others": "など",
+    ", ": "、"
+   }
+  }
+ }
+}

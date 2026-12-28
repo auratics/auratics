@@ -6,7 +6,11 @@ title: Deleting your data
 # Sugar Free Streak: deleting your account and data
 
 This page explains how to delete your account and data in **Sugar Free Streak:
-Quit Sugar** (Sugar Free on the home screen), an app by **auratics**.
+Quit Sugar** (Sugar Free on the home screen), an app by **auratics**. In other
+languages the same app is called
+**Racha Sin Azúcar** in Spanish, **Zuckerfreie Tage** in German, **Dias Sem
+Açúcar** in Portuguese, **Jours Sans Sucre** in French, **Şekersiz Günler** in
+Turkish and **砂糖断ちデイズ** in Japanese.
 
 ## In the app
 

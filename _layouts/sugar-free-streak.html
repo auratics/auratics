@@ -1,22 +1,31 @@
+{%- assign lang = page.lang | default: 'en' -%}
+{%- assign words = site.data.sugar_free_streak[lang] -%}
+{%- assign file = page.path | split: '/' | last | remove: '.md' -%}
+{%- if lang == 'en' %}{% assign app = '' %}{% else %}{% assign app = '../' %}{% endif -%}
+{%- assign codes = 'en,es,de,pt,fr,tr,ja' | split: ',' -%}
 <!doctype html>
-<html lang="en">
+<html lang="{% if lang == 'pt' %}pt-BR{% else %}{{ lang }}{% endif %}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title }} | Sugar Free Streak by auratics</title>
+  <title>{{ page.title }} | {{ words.name }} by auratics</title>
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+{%- for code in codes %}
+  <link rel="alternate" hreflang="{{ code }}" href="https://auratics.app/sugar-free-streak/{% unless code == 'en' %}{{ code }}/{% endunless %}{{ file }}.html">
+{%- endfor %}
+  <link rel="alternate" hreflang="x-default" href="https://auratics.app/sugar-free-streak/{{ file }}.html">
   <meta name="theme-color" content="#1C1033">
-  <link rel="icon" href="assets/favicon.png">
-  <link rel="apple-touch-icon" href="assets/icon-192.png">
-  <link rel="stylesheet" href="assets/site.css">
+  <link rel="icon" href="{{ app }}assets/favicon.png">
+  <link rel="apple-touch-icon" href="{{ app }}assets/icon-192.png">
+  <link rel="stylesheet" href="{{ app }}assets/site.css">
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4456f492a72d49e4a4ff403dd1aab6a4"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
 <body>
   <header class="masthead">
     <div class="wrap">
       <a class="brand" href="./">
-        <img src="assets/icon-192.png" alt="">
-        <span>Sugar Free Streak</span>
+        <img src="{{ app }}assets/icon-192.png" alt="">
+        <span>{{ words.name }}</span>
       </a>
     </div>
   </header>
@@ -28,13 +37,18 @@
   <footer>
     <div class="wrap">
       <nav>
-        <a href="./">Home</a>
-        <a href="privacy-policy">Privacy policy</a>
-        <a href="terms">Terms of use</a>
-        <a href="support">Support</a>
-        <a href="delete-account">Delete your data</a>
+        <a href="./">{{ words.home }}</a>
+        <a href="privacy-policy">{{ words.privacy }}</a>
+        <a href="terms">{{ words.terms }}</a>
+        <a href="support">{{ words.support }}</a>
+        <a href="delete-account">{{ words.delete }}</a>
       </nav>
-      <p>© 2026 <a href="../">auratics</a></p>
+      <nav aria-label="{{ words.language }}">
+{%- for code in codes %}
+        {% if code == lang %}<strong aria-current="page">{{ site.data.sugar_free_streak[code].self }}</strong>{% else %}<a href="{{ app }}{% unless code == 'en' %}{{ code }}/{% endunless %}{{ file }}" hreflang="{{ code }}" lang="{{ code }}">{{ site.data.sugar_free_streak[code].self }}</a>{% endif %}
+{%- endfor %}
+      </nav>
+      <p>© 2026 <a href="{{ app }}../">auratics</a></p>
     </div>
   </footer>
 </body>

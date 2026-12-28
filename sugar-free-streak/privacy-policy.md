@@ -5,11 +5,14 @@ title: Privacy Policy
 
 # Sugar Free Streak Privacy Policy
 
-Last updated: 27 December 2026
+Last updated: 28 December 2026
 
 This policy applies to the **Sugar Free Streak: Quit Sugar** app for Android
 and iOS, named Sugar Free on the home screen and published in the app stores
-by **auratics**.
+by **auratics**. In other languages the same app is called
+**Racha Sin Azúcar** in Spanish, **Zuckerfreie Tage** in German, **Dias Sem
+Açúcar** in Portuguese, **Jours Sans Sucre** in French, **Şekersiz Günler** in
+Turkish and **砂糖断ちデイズ** in Japanese.
 
 **Data controller:** Feyza Can\
 **Contact:** support@auratics.app
