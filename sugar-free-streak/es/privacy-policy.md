@@ -31,10 +31,10 @@ difieren, vale la versión en inglés, salvo que la ley de tu país diga otra co
 ## 1. Lo que se queda en tu teléfono {#on-your-phone}
 
 - Tu respuesta a la pregunta diaria («¿Cumpliste tu regla hoy?») y cada antojo
-  que superas, con el día y la hora; en un día con azúcar, qué comiste, si lo
-  anotas.
-- La regla que elegiste (por ejemplo «sin azúcar añadido», o con tus propias
-  palabras) y la duración de tu reto.
+  que superas, con el día y la hora; en un día con azúcar, qué comiste y en qué
+  momento del día, si lo anotas.
+- Las reglas que elegiste (por ejemplo «sin azúcar añadido», o con tus propias
+  palabras), las respuestas de cada una y la duración de tu reto.
 - Tus ajustes, como el tema, el idioma y el recordatorio diario. Tu idioma y tu
   recordatorio también se guardan en tu cuenta (sección 3).
 
@@ -65,9 +65,10 @@ Tus registros se guardan con tu cuenta, así que ves la misma racha en cada
 teléfono en el que inicias sesión.
 
 **Qué guardamos, en Supabase en Fráncfort, Alemania:** tu respuesta a la
-pregunta diaria y cada antojo que superas, con el día del calendario, la hora y
-cuándo llegó a nuestro servidor; qué comiste en un día con azúcar, si lo
-anotaste; y la regla que elegiste y la duración de tu reto.
+pregunta diaria para cada una de tus reglas y cada antojo que superas, con el día del calendario, la hora y
+cuándo llegó a nuestro servidor; qué comiste en un día con azúcar y en qué
+momento del día (mañana, mediodía, tarde o noche), si lo anotaste; y las reglas que
+elegiste y la duración de tu reto.
 
 También guardamos con tu cuenta el idioma de la app, si el recordatorio diario
 está activado y a qué hora, y la zona horaria de tu teléfono.

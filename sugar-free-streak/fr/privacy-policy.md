@@ -29,8 +29,9 @@ anglaise fait foi, sauf si la loi de ton pays en dispose autrement.
 ## 1. Ce qui reste sur ton téléphone {#on-your-phone}
 
 - Ta réponse à la question du jour (« As-tu tenu ta règle aujourd’hui ? ») et chaque envie surmontée, avec le jour et
-  l’heure ; un jour avec du sucre, ce que tu as mangé, si tu le notes.
-- La règle que tu as choisie (par exemple « pas de sucre ajouté », ou avec tes propres mots) et la durée de ton défi.
+  l’heure ; un jour avec du sucre, ce que tu as mangé et à quel moment de la journée, si tu le notes.
+- Les règles que tu as choisies (par exemple « pas de sucre ajouté », ou avec tes propres mots), les réponses pour chacune
+  et la durée de ton défi.
 - Tes réglages, comme le thème, la langue et le rappel quotidien. Ta langue et ton rappel sont aussi enregistrés dans ton
   compte (section 3).
 
@@ -55,9 +56,10 @@ d’autre de ces comptes.
 
 Tes notes sont enregistrées avec ton compte, pour que la même série s’affiche sur chaque téléphone où tu te connectes.
 
-**Ce que nous enregistrons, chez Supabase à Francfort, en Allemagne :** ta réponse à la question du jour et chaque envie
-surmontée, avec le jour du calendrier, l’heure et le moment où elle est arrivée sur notre serveur ; ce que tu as mangé un jour
-avec du sucre, si tu l’as noté ; et la règle choisie et la durée de ton défi.
+**Ce que nous enregistrons, chez Supabase à Francfort, en Allemagne :** ta réponse à la question du jour pour chacune de
+tes règles et chaque envie surmontée, avec le jour du calendrier, l’heure et le moment où elle est arrivée sur notre serveur ; ce que tu as mangé un jour
+avec du sucre et à quel moment de la journée (matin, midi, soir ou nuit), si tu l’as noté ; et les règles choisies et la durée
+de ton défi.
 
 Nous enregistrons aussi avec ton compte la langue de l’app, si le rappel quotidien est activé et à quelle heure, et le fuseau
 horaire de ton téléphone.

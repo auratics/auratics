@@ -29,9 +29,9 @@ diferença, vale a versão em inglês, a menos que a lei do seu país diga outra
 ## 1. O que fica no seu celular {#on-your-phone}
 
 - Sua resposta à pergunta diária (“Você cumpriu sua regra hoje?”) e cada vontade de doce que você vence,
-  com o dia e a hora; em um dia com açúcar, o que você comeu, se anotar.
-- A regra que você escolheu (por exemplo “sem açúcar adicionado”, ou com suas próprias palavras) e a
-  duração do seu desafio.
+  com o dia e a hora; em um dia com açúcar, o que você comeu e em que período do dia, se anotar.
+- As regras que você escolheu (por exemplo “sem açúcar adicionado”, ou com suas próprias palavras), as
+  respostas de cada uma e a duração do seu desafio.
 - Seus ajustes, como o tema, o idioma e o lembrete diário. O idioma e o lembrete também ficam salvos na
   sua conta (seção 3).
 
@@ -57,9 +57,10 @@ nada dessas contas.
 Seus registros ficam guardados com sua conta, então a mesma sequência aparece em todo celular em que você
 entrar.
 
-**O que guardamos, na Supabase em Frankfurt, Alemanha:** sua resposta à pergunta diária e cada vontade de
-doce que você vence, com o dia do calendário, a hora e quando chegou ao nosso servidor; o que você comeu em
-um dia com açúcar, se anotou; e a regra que escolheu e a duração do seu desafio.
+**O que guardamos, na Supabase em Frankfurt, Alemanha:** sua resposta à pergunta diária para cada uma das
+suas regras e cada vontade de doce que você vence, com o dia do calendário, a hora e quando chegou ao nosso servidor; o que você comeu em
+um dia com açúcar e em que período do dia (manhã, tarde, noite ou madrugada), se anotou; e as regras que
+escolheu e a duração do seu desafio.
 
 Também guardamos com sua conta o idioma do app, se o lembrete diário está ligado e em que horário, e o fuso
 horário do seu celular.

@@ -32,9 +32,9 @@ Turkish and **砂糖断ちデイズ** in Japanese.
 
 - Your answer to the daily question ("Did you keep your rule today?") and
   any craving you beat, with the day and time; on a day you had sugar, what
-  you had, if you write it down.
-- The rule you chose (for example "no added sugar", or your own words) and
-  your challenge length.
+  you had and at what time of day, if you tell the app.
+- The rules you chose (for example "no added sugar", or your own words), the
+  answers for each, and your challenge length.
 - Your settings, such as the theme, the language and the daily reminder.
   Your language and reminder are also saved to your account (section 3).
 
@@ -65,9 +65,10 @@ Your logs are stored with your account, so the same streak shows on every
 phone you sign in on.
 
 **What we store, on Supabase in Frankfurt, Germany:** your
-answer to the daily question and any craving you beat, each with the calendar
-day, the time and when it reached our server; what you had on a day you had
-sugar, if you wrote it down; and the rule you chose and your challenge
+answer to the daily question for each of your rules and any craving you beat,
+each with the calendar day, the time and when it reached our server; what you
+had on a day you had sugar and at what time of day (morning, afternoon, evening
+or night), if you told the app; and the rules you chose and your challenge
 length.
 
 We also store with your account the language of the app, whether the daily

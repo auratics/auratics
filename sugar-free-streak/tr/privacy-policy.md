@@ -23,8 +23,8 @@ Bu politika, Android ve iOS için **Şekersiz Günler** uygulaması için geçer
 
 ## 1. Telefonunda kalanlar {#on-your-phone}
 
-- Günlük soruya (“Bugün kuralına uydun mu?”) verdiğin cevap ve yendiğin her tatlı isteği, günü ve saatiyle; şeker yediğin bir günde, yazdıysan ne yediğin.
-- Seçtiğin kural (örneğin “ilave şeker yok” ya da kendi sözlerin) ve hedefinin süresi.
+- Günlük soruya (“Bugün kuralına uydun mu?”) verdiğin cevap ve yendiğin her tatlı isteği, günü ve saatiyle; şeker yediğin bir günde, belirttiysen ne yediğin ve günün hangi vaktinde yediğin.
+- Seçtiğin kurallar (örneğin “ilave şeker yok” ya da kendi sözlerin), her biri için verdiğin cevaplar ve hedefinin süresi.
 - Tema, dil ve günlük hatırlatma gibi ayarların. Dilin ve hatırlatman hesabına da kaydedilir (3. bölüm).
 
 Uygulamayı kaldırınca bunlar telefondan silinir.
@@ -43,7 +43,7 @@ Bunları yalnızca giriş yapman için kullanırız. Apple veya Google şifreni,
 
 Kayıtların hesabınla birlikte saklanır, böylece giriş yaptığın her telefonda aynı seriyi görürsün.
 
-**Frankfurt, Almanya’daki Supabase’de sakladıklarımız:** günlük soruya verdiğin cevap ve yendiğin her tatlı isteği, takvim günü, saati ve sunucumuza ulaştığı anla birlikte; yazdıysan şeker yediğin bir günde ne yediğin; seçtiğin kural ve hedefinin süresi.
+**Frankfurt, Almanya’daki Supabase’de sakladıklarımız:** günlük soruya her kuralın için verdiğin cevap ve yendiğin her tatlı isteği, takvim günü, saati ve sunucumuza ulaştığı anla birlikte; belirttiysen şeker yediğin bir günde ne yediğin ve günün hangi vaktinde (sabah, öğlen, akşam ya da gece) yediğin; seçtiğin kurallar ve hedefinin süresi.
 
 Hesabınla birlikte uygulamanın dilini, günlük hatırlatmanın açık olup olmadığını ve saatini, telefonunda ayarlı saat dilimini de saklarız.
 

@@ -31,10 +31,10 @@ Recht deines Landes nichts anderes bestimmt.
 ## 1. Was auf deinem Handy bleibt {#on-your-phone}
 
 - Deine Antwort auf die tägliche Frage („Hast du deine Regel heute eingehalten?“) und jeder
-  besiegte Heißhunger, mit Tag und Uhrzeit; an einem Tag mit Zucker auch, was du hattest, wenn du
-  es aufschreibst.
-- Die Regel, die du gewählt hast (zum Beispiel „kein zugesetzter Zucker“ oder in deinen eigenen
-  Worten), und die Länge deiner Challenge.
+  besiegte Heißhunger, mit Tag und Uhrzeit; an einem Tag mit Zucker auch, was du hattest und zu
+  welcher Tageszeit, wenn du es angibst.
+- Die Regeln, die du gewählt hast (zum Beispiel „kein zugesetzter Zucker“ oder in deinen eigenen
+  Worten), die Antworten zu jeder davon und die Länge deiner Challenge.
 - Deine Einstellungen, etwa Design, Sprache und die tägliche Erinnerung. Sprache und Erinnerung
   werden auch bei deinem Konto gespeichert (Abschnitt 3).
 
@@ -61,10 +61,11 @@ anderes aus diesen Konten erhalten wir nicht.
 Deine Einträge werden mit deinem Konto gespeichert, damit du auf jedem Handy, auf dem du dich
 anmeldest, dieselbe Serie siehst.
 
-**Was wir bei Supabase in Frankfurt speichern:** deine Antwort auf die tägliche Frage und jeden
-besiegten Heißhunger, jeweils mit Kalendertag, Uhrzeit und dem Zeitpunkt, zu dem sie unseren Server
-erreichten; was du an einem Tag mit Zucker hattest, wenn du es aufgeschrieben hast; außerdem deine
-Regel und die Länge deiner Challenge.
+**Was wir bei Supabase in Frankfurt speichern:** deine Antwort auf die tägliche Frage für jede
+deiner Regeln und jeden besiegten Heißhunger, jeweils mit Kalendertag, Uhrzeit und dem Zeitpunkt, zu dem sie unseren Server
+erreichten; was du an einem Tag mit Zucker hattest und zu welcher Tageszeit (morgens, mittags,
+abends oder nachts), wenn du es angegeben hast; außerdem deine Regeln und die Länge deiner
+Challenge.
 
 Mit deinem Konto speichern wir auch die Sprache der App, ob und für welche Uhrzeit die tägliche
 Erinnerung eingeschaltet ist, und die auf deinem Handy eingestellte Zeitzone.
