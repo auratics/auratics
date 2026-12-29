@@ -6,7 +6,7 @@ title: Términos de uso
 
 # Términos de uso de Racha Sin Azúcar
 
-Última actualización: 28 de diciembre de 2026
+Última actualización: 29 de diciembre de 2026
 
 Estos términos se aplican a la app **Racha Sin Azúcar**, que en inglés se llama
 **Sugar Free Streak: Quit Sugar**, publicada en el App Store y Google Play por
@@ -24,8 +24,7 @@ tiene anuncios. Premium es opcional.
 Desde la versión 2.1.0, todo está abierto durante los primeros 7 días, sin pagar nada. Después,
 el plan gratuito mantiene la pregunta diaria, tu racha, una regla, el calendario y las
 estadísticas del mes en curso y el temporizador de antojos. Premium añade todos los meses, tu
-mejor y tu peor día de la semana, todo lo que te tienta, hasta 5 reglas y la línea de tiempo
-completa de tu cuerpo, de 100 días.
+mejor y tu peor día de la semana, todo lo que te tienta y hasta 5 reglas.
 
 - **Planes.** Premium es una suscripción mensual o anual que se vende en el App Store o en Google
   Play. La app muestra el precio en tu moneda antes de comprar, y el pago se carga a tu cuenta de

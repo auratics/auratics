@@ -5,7 +5,7 @@ title: Terms of Use
 
 # Sugar Free Streak Terms of Use
 
-Last updated: 28 December 2026
+Last updated: 29 December 2026
 
 These terms apply to the **Sugar Free Streak: Quit Sugar** app, published on
 the App Store and Google Play by **auratics**. By using the app you agree to
@@ -25,7 +25,7 @@ From version 2.1.0 on, everything in the app is open for the first 7 days, with
 no payment. After that the free plan keeps the daily question, your streak, one
 rule, the calendar and stats of the current month, and the craving timer.
 Premium adds every month, your best and worst day of the week, everything that
-tempts you, up to 5 rules and the full 100-day body timeline.
+tempts you, and up to 5 rules.
 
 - **Plans.** Premium is a subscription, by the month or by the year, sold
   through the App Store or Google Play. The app shows the price in your

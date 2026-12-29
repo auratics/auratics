@@ -6,7 +6,7 @@ title: Nutzungsbedingungen
 
 # Nutzungsbedingungen von Zuckerfreie Tage
 
-Zuletzt aktualisiert: 28. Dezember 2026
+Zuletzt aktualisiert: 29. Dezember 2026
 
 Diese Bedingungen gelten für die App **Zuckerfreie Tage**, die auf Englisch **Sugar Free Streak:
 Quit Sugar** heißt und von **auratics** im App Store und bei Google Play veröffentlicht wird. Mit der
@@ -23,7 +23,7 @@ ohne Werbung. Premium ist freiwillig.
 Ab Version 2.1.0 ist in den ersten 7 Tagen alles offen, ohne Zahlung. Danach bleiben im kostenlosen Plan die
 tägliche Frage, deine Serie, eine Regel, Kalender und Statistik des laufenden Monats und der
 Heißhunger-Timer. Premium bietet zusätzlich alle Monate, deinen besten und schwersten Wochentag, alles, was
-dich verführt, bis zu 5 Regeln und die ganze 100-Tage-Zeitleiste für deinen Körper.
+dich verführt, und bis zu 5 Regeln.
 
 - **Pläne.** Premium ist ein Monats- oder Jahresabo, das über den App Store oder Google Play verkauft wird.
   Die App zeigt dir vor dem Kauf den Preis in deiner Währung, und die Zahlung läuft über dein Store-Konto.

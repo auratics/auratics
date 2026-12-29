@@ -6,7 +6,7 @@ title: Termos de uso
 
 # Termos de uso do Dias Sem Açúcar
 
-Última atualização: 28 de dezembro de 2026
+Última atualização: 29 de dezembro de 2026
 
 Estes termos valem para o app **Dias Sem Açúcar**, que em inglês se chama **Sugar Free Streak: Quit Sugar**,
 publicado na App Store e no Google Play pela **auratics**. Ao usar o app, você concorda com eles. Esta é uma
@@ -21,8 +21,7 @@ O Dias Sem Açúcar ajuda você a acompanhar os dias sem açúcar. É grátis e 
 
 A partir da versão 2.1.0, tudo fica liberado nos primeiros 7 dias, sem pagamento. Depois, o plano grátis mantém a
 pergunta diária, sua sequência, uma regra, o calendário e as estatísticas do mês atual e o timer. O Premium acrescenta
-todos os meses, seu melhor e seu pior dia da semana, tudo o que tenta você, até 5 regras e a linha do tempo completa do
-seu corpo, com 100 dias.
+todos os meses, seu melhor e seu pior dia da semana, tudo o que tenta você e até 5 regras.
 
 - **Planos.** O Premium é uma assinatura mensal ou anual, vendida pela App Store ou pelo Google Play. O app mostra o
   preço na sua moeda antes da compra, e o pagamento é cobrado na sua conta da loja.

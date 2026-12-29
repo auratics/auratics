@@ -6,7 +6,7 @@ title: Kullanım koşulları
 
 # Şekersiz Günler kullanım koşulları
 
-Son güncelleme: 28 Aralık 2026
+Son güncelleme: 29 Aralık 2026
 
 Bu koşullar, App Store ve Google Play’de **auratics** tarafından yayımlanan ve İngilizce adı **Sugar Free Streak: Quit Sugar** olan **Şekersiz Günler** uygulaması için geçerlidir. Uygulamayı kullanarak bunları kabul edersin. Bu metin [İngilizce sürümün](../terms) çevirisidir; fark olursa, ülkendeki yasalar başka bir şey söylemedikçe İngilizce sürüm geçerlidir.
 
@@ -16,7 +16,7 @@ Bu koşullar, App Store ve Google Play’de **auratics** tarafından yayımlanan
 
 ## Premium
 
-2.1.0 sürümünden itibaren ilk 7 gün her şey açıktır ve ödeme alınmaz. Sonrasında ücretsiz planda günlük soru, serin, bir kural, içinde bulunduğun ayın takvimi ve istatistikleri ile tatlı isteği sayacı kalır. Premium bütün ayları, haftanın en iyi ve en kötü gününü, seni çeken her şeyi, en fazla 5 kuralı ve vücudun için 100 günlük zaman çizelgesinin tamamını ekler.
+2.1.0 sürümünden itibaren ilk 7 gün her şey açıktır ve ödeme alınmaz. Sonrasında ücretsiz planda günlük soru, serin, bir kural, içinde bulunduğun ayın takvimi ve istatistikleri ile tatlı isteği sayacı kalır. Premium bütün ayları, haftanın en iyi ve en kötü gününü, seni çeken her şeyi ve en fazla 5 kuralı ekler.
 
 - **Planlar.** Premium, App Store veya Google Play üzerinden satılan aylık ya da yıllık bir aboneliktir. Uygulama satın almadan önce fiyatı kendi para biriminde gösterir; ödeme mağaza hesabından alınır.
 - **İlk 7 gün** bir abonelik değildir. Kendiliğinden biter ve ücret alınmaz.

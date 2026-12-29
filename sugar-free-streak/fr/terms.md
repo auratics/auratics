@@ -6,7 +6,7 @@ title: Conditions d’utilisation
 
 # Conditions d’utilisation de Jours Sans Sucre
 
-Dernière mise à jour : 28 décembre 2026
+Dernière mise à jour : 29 décembre 2026
 
 Ces conditions s’appliquent à l’app **Jours Sans Sucre**, qui s’appelle **Sugar Free Streak: Quit Sugar** en anglais, publiée sur l’App Store et Google Play par
 **auratics**. En utilisant l’app, tu les acceptes. Ceci est une traduction de la [version anglaise](../terms) ; en cas de différence, la version anglaise fait
@@ -20,7 +20,7 @@ Jours Sans Sucre t’aide à suivre tes jours sans sucre. L’app est gratuite e
 
 À partir de la version 2.1.0, tout est ouvert pendant les 7 premiers jours, sans rien payer. Ensuite, la formule gratuite garde la question du soir, ta série, une
 règle, le calendrier et les stats du mois en cours et le minuteur contre les envies. Premium ajoute tous les mois, ton meilleur et ton pire jour de la semaine, tout
-ce qui te tente, jusqu’à 5 règles et toute la chronologie de ton corps, sur 100 jours.
+ce qui te tente et jusqu’à 5 règles.
 
 - **Offres.** Premium est un abonnement mensuel ou annuel, vendu sur l’App Store ou Google Play. L’app affiche le prix dans ta devise avant l’achat, et le paiement est
   débité sur ton compte du store.

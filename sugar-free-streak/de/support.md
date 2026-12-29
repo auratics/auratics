@@ -30,7 +30,7 @@ Nein. Er wird extra gezählt, damit du siehst, wie viele du überstanden hast.
 Ja. Deine Einträge gehören zu deinem Konto. Melde dich auf dem neuen Handy einfach genauso an.
 
 **Ist die App kostenlos?**
-Ja. Die tägliche Frage, deine Serie, eine Regel, Kalender und Statistik dieses Monats und der Heißhunger-Timer sind kostenlos und ohne Werbung. Ab Version 2.1 ist in deinen ersten 7 Tagen alles offen. Danach bietet ein freiwilliges Premium-Abo, monatlich oder jährlich, alle Monate, deinen besten und schwersten Tag, bis zu 5 Regeln und die ganze Zeitleiste für deinen Körper.
+Ja. Die tägliche Frage, deine Serie, eine Regel, Kalender und Statistik dieses Monats und der Heißhunger-Timer sind kostenlos und ohne Werbung. Ab Version 2.1 ist in deinen ersten 7 Tagen alles offen. Danach bietet ein freiwilliges Premium-Abo, monatlich oder jährlich, alle Monate, deinen besten und schwersten Tag und bis zu 5 Regeln.
 
 **Wie kündige ich Premium?**
 Auf dem iPhone: Einstellungen → dein Name → Abonnements. Auf Android: Google Play → dein Bild → Zahlungen und

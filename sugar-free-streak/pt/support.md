@@ -29,7 +29,7 @@ Não. Ela é contada à parte, para você ver quantas já venceu.
 Sim. Seus registros ficam com sua conta, então entre da mesma forma no celular novo.
 
 **É grátis?**
-Sim. A pergunta diária, sua sequência, uma regra, o calendário e as estatísticas deste mês e o timer são grátis e sem anúncios. A partir da versão 2.1, tudo fica liberado nos seus primeiros 7 dias. Depois, uma assinatura Premium opcional, mensal ou anual, acrescenta todos os meses, seu melhor e pior dia, até 5 regras e a linha do tempo completa do seu corpo.
+Sim. A pergunta diária, sua sequência, uma regra, o calendário e as estatísticas deste mês e o timer são grátis e sem anúncios. A partir da versão 2.1, tudo fica liberado nos seus primeiros 7 dias. Depois, uma assinatura Premium opcional, mensal ou anual, acrescenta todos os meses, seu melhor e pior dia, e até 5 regras.
 
 **Como cancelo o Premium?**
 No iPhone: Ajustes → seu nome → Assinaturas. No Android: Google Play → sua foto → Pagamentos e assinaturas. Você mantém o
