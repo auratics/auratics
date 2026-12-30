@@ -31,7 +31,7 @@ Yes. Your logs are kept with your account, so sign in the same way on the new
 phone.
 
 **Is it free?**
-Yes. The daily question, your streak, one rule, this month’s calendar and stats, and the craving timer are free, with no ads. From version 2.1, everything is open for your first 7 days. After that, an optional Premium subscription, monthly or yearly, adds every month, your best and worst day, and up to 5 rules.
+Yes. The daily question, your streak, one rule, the calendar and stats of every month, and the craving timer are free, with no ads. From version 2.1, everything is open for your first 7 days. After that, an optional Premium subscription, monthly or yearly, adds your best and worst day, and up to 5 rules.
 
 **How do I cancel Premium?**
 On iPhone: Settings → your name → Subscriptions. On Android: Google Play → your

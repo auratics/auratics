@@ -227,7 +227,7 @@ Bir dakikada nasıl seçersin
 Hangisini kullanırsan kullan, kural uygulamadan daha önemli. [30 günlük planımız](1) hepsiyle ya da kâğıtla çalışır.
 Sorular
 Şekeri bırakmak için en iyi ücretsiz uygulama hangisi?
-Bizim yaptığımız Şekersiz Günler’de reklam yok; günlük soru, seri, bir kural, bu ayın takvimi ve istatistikleri ile tatlı isteği sayacı ücretsiz. 2.1 sürümünden itibaren isteğe bağlı Premium bütün geçmişini ve daha çok kuralı ekler. Buradaki diğer yedi uygulama ücretsiz indiriliyor ve ek özellik satıyor.
+Bizim yaptığımız Şekersiz Günler’de reklam yok; günlük soru, seri, bir kural, bütün ayların takvimi ve istatistikleri ile tatlı isteği sayacı ücretsiz. 2.1 sürümünden itibaren isteğe bağlı Premium en iyi ve en kötü gününü ve daha çok kuralı ekler. Buradaki diğer yedi uygulama ücretsiz indiriliyor ve ek özellik satıyor.
 Yemeğimde ne kadar şeker olduğunu hangi uygulama söyler?
 Foodnoms, her besin için hedefleri olan tam bir yemek günlüğü. Sugarfree ve No Sugar Challenge yapay zekâlı bir tarayıcı sunuyor. Şekersiz Günler gram saymıyor.
 Şekeri bırakmak için uygulama şart mı?

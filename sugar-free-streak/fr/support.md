@@ -28,7 +28,7 @@ Non. C’est compté à part, pour que tu voies combien tu en as surmonté.
 Oui. Tes notes sont liées à ton compte : connecte-toi de la même façon sur le nouveau téléphone.
 
 **Est-ce gratuit ?**
-Oui. La question du soir, ta série, une règle, le calendrier et les stats du mois en cours et le minuteur sont gratuits et sans publicité. À partir de la version 2.1, tout est ouvert pendant tes 7 premiers jours. Ensuite, un abonnement Premium facultatif, mensuel ou annuel, ajoute tous les mois, ton meilleur et ton pire jour, et jusqu’à 5 règles.
+Oui. La question du soir, ta série, une règle, le calendrier et les stats de tous les mois et le minuteur sont gratuits et sans publicité. À partir de la version 2.1, tout est ouvert pendant tes 7 premiers jours. Ensuite, un abonnement Premium facultatif, mensuel ou annuel, ajoute ton meilleur et ton pire jour, et jusqu’à 5 règles.
 
 **Comment annuler Premium ?**
 Sur iPhone : Réglages → ton nom → Abonnements. Sur Android : Google Play → ta photo → Paiements et abonnements. Tu gardes Premium jusqu’à la fin de la période.
