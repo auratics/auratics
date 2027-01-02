@@ -26,7 +26,7 @@ Hayır. Ayrı sayılır, böylece kaç tanesini atlattığını görürsün.
 Evet. Kayıtların hesabınla saklanır; yeni telefonda aynı yolla giriş yap.
 
 **Ücretsiz mi?**
-Evet. Günlük soru, serin, bir kural, bütün ayların takvimi ve istatistikleri ile tatlı isteği sayacı ücretsiz ve reklamsız. 2.1 sürümünden itibaren ilk 7 gün her şey açık. Sonrasında isteğe bağlı aylık ya da yıllık Premium aboneliği en iyi ve en kötü gününü ve en fazla 5 kuralı ekler.
+Evet. Günlük soru, serin, bir kural, bütün ayların takvimi ve istatistikleri ile tatlı isteği sayacı ücretsiz ve reklamsız. İlk 7 gün her şey açık. Sonrasında isteğe bağlı aylık ya da yıllık Premium aboneliği en iyi ve en kötü gününü ve en fazla 5 kuralı ekler.
 
 **Premium’u nasıl iptal ederim?**
 iPhone’da: Ayarlar → adın → Abonelikler. Android’de: Google Play → profil resmin → Ödemeler ve abonelikler. Dönem bitene kadar Premium sende kalır.

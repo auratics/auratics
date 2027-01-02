@@ -86,12 +86,13 @@
   "get": "Descargar la app",
   "about": "Una app para dejar el azúcar con una pregunta cada noche: tu propia regla, una racha sin azúcar, un calendario, estadísticas y un temporizador para los antojos.",
   "date": "Por auratics, creadores de Racha Sin Azúcar. Actualizado el <time datetime=\"2026-12-28\">28 de diciembre de 2026</time>",
+  "date_apps": "Por auratics, creadores de Racha Sin Azúcar. Actualizado el <time datetime=\"2027-01-02\">2 de enero de 2027</time>",
   "next": "Sigue leyendo",
   "sources": "Fuentes (en inglés)",
   "medical": "Esta página ofrece información general, no consejo médico. Si tienes diabetes, tomas medicamentos que bajan la glucosa, estás embarazada o has tenido un trastorno alimentario, habla con tu médico antes de cambiar tu alimentación.",
   "makers": "Creamos Racha Sin Azúcar (Sugar Free Streak), una app para dejar el azúcar. ¿Has visto un error? Escribe a support@auratics.app.",
   "cta": "Empieza esta noche. <em>Cuenta los días.</em>",
-  "free": "Racha Sin Azúcar es gratis en iPhone y Android. En la tienda puede aparecer todavía como Sugar Free Streak.",
+  "free": "Racha Sin Azúcar es gratis en iPhone y Android.",
   "home": "Inicio",
   "privacy": "Política de privacidad",
   "terms": "Términos de uso",
@@ -111,7 +112,8 @@
     "jun",
     "jul",
     "sept",
-    "dic"
+    "dic",
+    "ene"
    ],
    "prices": {
     "From ": "Desde ",
@@ -132,12 +134,13 @@
   "get": "App holen",
   "about": "Eine App, um mit einer Frage am Abend vom Zucker loszukommen: deine eigene Regel, eine zuckerfreie Serie, ein Kalender, Statistik und ein Heißhunger-Timer.",
   "date": "Von auratics, den Machern von Zuckerfreie Tage. Aktualisiert am <time datetime=\"2026-12-28\">28. Dezember 2026</time>",
+  "date_apps": "Von auratics, den Machern von Zuckerfreie Tage. Aktualisiert am <time datetime=\"2027-01-02\">2. Januar 2027</time>",
   "next": "Weiterlesen",
   "sources": "Quellen (auf Englisch)",
   "medical": "Diese Seite bietet allgemeine Informationen und keine medizinische Beratung. Wenn du Diabetes hast, blutzuckersenkende Medikamente nimmst, schwanger bist oder eine Essstörung hattest, sprich mit deinem Arzt oder deiner Ärztin, bevor du deine Ernährung umstellst.",
   "makers": "Wir machen Zuckerfreie Tage (Sugar Free Streak), eine App für den Verzicht auf Zucker. Fehler entdeckt? Schreib an support@auratics.app.",
   "cta": "Fang heute Abend an. <em>Zähl die Tage.</em>",
-  "free": "Zuckerfreie Tage ist kostenlos für iPhone und Android. Im Store kann die App noch Sugar Free Streak heißen.",
+  "free": "Zuckerfreie Tage ist kostenlos für iPhone und Android.",
   "home": "Startseite",
   "privacy": "Datenschutz",
   "terms": "Nutzungsbedingungen",
@@ -157,7 +160,8 @@
     "Juni",
     "Juli",
     "Sept.",
-    "Dez."
+    "Dez.",
+    "Jan."
    ],
    "prices": {
     "From ": "Ab ",
@@ -178,12 +182,13 @@
   "get": "Baixar o app",
   "about": "Um app para parar com o açúcar com uma pergunta por noite: sua própria regra, uma sequência sem açúcar, um calendário, estatísticas e um timer para a vontade de doce.",
   "date": "Por auratics, criadores do Dias Sem Açúcar. Atualizado em <time datetime=\"2026-12-28\">28 de dezembro de 2026</time>",
+  "date_apps": "Por auratics, criadores do Dias Sem Açúcar. Atualizado em <time datetime=\"2027-01-02\">2 de janeiro de 2027</time>",
   "next": "Leia também",
   "sources": "Fontes (em inglês)",
   "medical": "Esta página traz informações gerais, não orientação médica. Se você tem diabetes, toma remédio que baixa o açúcar no sangue, está grávida ou já teve um transtorno alimentar, fale com seu médico antes de mudar a alimentação.",
   "makers": "Nós criamos o Dias Sem Açúcar (Sugar Free Streak), um app para parar com o açúcar. Encontrou um erro? Escreva para support@auratics.app.",
   "cta": "Comece hoje à noite. <em>Conte os dias.</em>",
-  "free": "O Dias Sem Açúcar é grátis no iPhone e no Android. Na loja, o app ainda pode aparecer como Sugar Free Streak.",
+  "free": "O Dias Sem Açúcar é grátis no iPhone e no Android.",
   "home": "Início",
   "privacy": "Política de privacidade",
   "terms": "Termos de uso",
@@ -203,7 +208,8 @@
     "jun.",
     "jul.",
     "set.",
-    "dez."
+    "dez.",
+    "jan."
    ],
    "prices": {
     "From ": "A partir de ",
@@ -224,12 +230,13 @@
   "get": "Obtenir l’app",
   "about": "Une app pour arrêter le sucre avec une question chaque soir : ta propre règle, une série sans sucre, un calendrier, des stats et un minuteur contre les envies.",
   "date": "Par auratics, créateur de Jours Sans Sucre. Mis à jour le <time datetime=\"2026-12-28\">28 décembre 2026</time>",
+  "date_apps": "Par auratics, créateur de Jours Sans Sucre. Mis à jour le <time datetime=\"2027-01-02\">2 janvier 2027</time>",
   "next": "À lire ensuite",
   "sources": "Sources (en anglais)",
   "medical": "Cette page donne des informations générales, pas un avis médical. Si tu as du diabète, si tu prends un médicament qui fait baisser la glycémie, si tu es enceinte ou si tu as eu un trouble alimentaire, parles-en à ton médecin avant de changer ton alimentation.",
   "makers": "Nous créons Jours Sans Sucre (Sugar Free Streak), une app pour arrêter le sucre. Tu as repéré une erreur ? Écris à support@auratics.app.",
   "cta": "Commence ce soir. <em>Compte les jours.</em>",
-  "free": "L’app Jours Sans Sucre est gratuite sur iPhone et Android. Dans le store, elle peut encore s’appeler Sugar Free Streak.",
+  "free": "L’app Jours Sans Sucre est gratuite sur iPhone et Android.",
   "home": "Accueil",
   "privacy": "Politique de confidentialité",
   "terms": "Conditions d’utilisation",
@@ -249,7 +256,8 @@
     "juin",
     "juil.",
     "sept.",
-    "déc."
+    "déc.",
+    "janv."
    ],
    "prices": {
     "From ": "Dès ",
@@ -270,12 +278,13 @@
   "get": "Uygulamayı indir",
   "about": "Her akşam tek bir soruyla şekeri bırakma uygulaması: kendi kuralın, şekersiz serin, takvim, istatistikler ve tatlı isteği sayacı.",
   "date": "Şekersiz Günler’in geliştiricisi auratics’ten. Güncelleme: <time datetime=\"2026-12-28\">28 Aralık 2026</time>",
+  "date_apps": "Şekersiz Günler’in geliştiricisi auratics’ten. Güncelleme: <time datetime=\"2027-01-02\">2 Ocak 2027</time>",
   "next": "Bunları da oku",
   "sources": "Kaynaklar (İngilizce)",
   "medical": "Bu sayfa genel bilgi verir, tıbbi tavsiye değildir. Diyabetin varsa, kan şekerini düşüren ilaç kullanıyorsan, hamileysen ya da yeme bozukluğu yaşadıysan beslenmeni değiştirmeden önce doktoruna danış.",
   "makers": "Şekeri bırakma uygulaması Şekersiz Günler’i (Sugar Free Streak) biz yapıyoruz. Bir hata mı gördün? support@auratics.app adresine yaz.",
   "cta": "Bu akşam başla. <em>Günleri say.</em>",
-  "free": "Şekersiz Günler, iPhone ve Android’de ücretsiz. Mağazada adı hâlâ Sugar Free Streak olarak görünebilir.",
+  "free": "Şekersiz Günler, iPhone ve Android’de ücretsiz.",
   "home": "Ana sayfa",
   "privacy": "Gizlilik politikası",
   "terms": "Kullanım koşulları",
@@ -295,7 +304,8 @@
     "Haz",
     "Tem",
     "Eyl",
-    "Ara"
+    "Ara",
+    "Oca"
    ],
    "prices": {
     "$29.99–39.99 a year": "yıllık $29.99–39.99",
@@ -327,12 +337,13 @@
   "get": "アプリを入手",
   "about": "毎晩ひとつの質問で甘いものをやめるアプリ。マイルール、連続記録、カレンダー、統計、食べたい気持ちをやりすごすタイマー付き。",
   "date": "砂糖断ちデイズの開発元 auratics　<time datetime=\"2026-12-28\">2026年12月28日</time>更新",
+  "date_apps": "砂糖断ちデイズの開発元 auratics　<time datetime=\"2027-01-02\">2027年1月2日</time>更新",
   "next": "あわせて読みたい",
   "sources": "出典（英語）",
   "medical": "このページは一般的な情報であり、医学的なアドバイスではありません。糖尿病の方、血糖値を下げる薬を飲んでいる方、妊娠中の方、摂食障害の経験がある方は、食生活を変える前に医師にご相談ください。",
   "makers": "私たちは、甘いものをやめるためのアプリ「砂糖断ちデイズ（Sugar Free Streak）」を開発しています。間違いを見つけたら support@auratics.app までお知らせください。",
   "cta": "今夜から始めよう。<em>日数を数えよう。</em>",
-  "free": "iPhoneでもAndroidでも無料で使えます。ストアではまだSugar Free Streakと表示されることがあります。",
+  "free": "iPhoneでもAndroidでも無料で使えます。",
   "home": "ホーム",
   "privacy": "プライバシーポリシー",
   "terms": "利用規約",
@@ -352,7 +363,8 @@
     "6月",
     "7月",
     "9月",
-    "12月"
+    "12月",
+    "1月"
    ],
    "prices": {
     "From $5.99 a month": "月額$5.99から",

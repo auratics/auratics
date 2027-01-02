@@ -81,8 +81,8 @@ def mechanical(text, language, common):
     if m := re.fullmatch(r'(\d)\.(\d) \(([\d,]+)\)', text):
         return text if not a else f'{m[1]}{a["decimal"]}{m[2]} ({m[3].replace(",", a["thousands"])})'
     if m := re.fullmatch(r'([A-Z][a-z]{2}) (\d+), (\d{4})', text):
-        return text if not a else a['date'].format(d=m[2], m=a['months'][['Jun', 'Jul', 'Sep', 'Dec'].index(m[1])], y=m[3])
-    if '$' in text and re.search(r'a (month|week|year)', text) and len(text) < 90 and '**' not in text:
+        return text if not a else a['date'].format(d=m[2], m=a['months'][['Jun', 'Jul', 'Sep', 'Dec', 'Jan'].index(m[1])], y=m[3])
+    if '$' in text and re.search(r'a (month|week|year)', text) and len(text) < 90 and '**' not in text and 'Premium' not in text:
         for old, new in (a['prices'] if a else {}).items():
             text = text.replace(old, new)
         return text
@@ -128,7 +128,7 @@ def build(guide, language, lines, common, slugs):
     def texts_in(part):
         def one(m):
             if 'g-date' in m.group(1):
-                return m.group(1) + c['date'] + m.group(4)
+                return m.group(1) + c.get(f'date_{guide}', c['date']) + m.group(4)
             return m.group(1) + from_mark(next(new_texts), to_mark(m.group(3))[1]) + m.group(4)
         return BLOCK.sub(one, part)
 
