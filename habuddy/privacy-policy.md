@@ -5,7 +5,7 @@ title: Privacy Policy
 
 # Habuddy Privacy Policy
 
-Last updated: December 12, 2026
+Last updated: January 2, 2027
 
 This policy applies to the **Habuddy** app. The app is published on the App Store and Google Play under the developer name **auratics**.
 
@@ -62,9 +62,9 @@ Some of these companies are based in the United States and may process data ther
 ## How long we keep it
 
 - **Your account, profile, habits and check-ins:** until you delete them or your account.
-- **Check-in photos:** without Premium, 30 days from the check-in, then deleted with their caption (the check-in stays); with Premium, until you delete them or your account.
+- **Check-in photos:** without Premium, 14 days from when you add the photo, or 30 days if, when the free plan changed on January 2, 2027, your account was more than 7 days old or had two or more active habits of its own, then deleted with its caption (the check-in stays). Photos you have or add while you have Premium stay until you delete them or your account, also after Premium ends.
 - **A photo, habit or comment you remove:** deleted for good at once, with its caption and comments.
-- **Leaving a shared habit:** your check-ins and photos in it are deleted.
+- **Leaving a shared habit:** the others no longer see your check-ins and photos in it. They move to a habit of your own, which goes to your archive when your plan has no room for it.
 - **A photo that fails the automatic check:** deleted at once.
 - **An invite link opened before installing:** deleted as soon as the app picks it up, and after one hour at most.
 - **Sent notifications:** deleted from our queue 30 days after they are sent.
